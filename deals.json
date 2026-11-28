@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-28T21:15",
- "fingerabdruck": "f9dd1ee19d972a2f",
+ "stand": "2026-11-28T21:47",
+ "fingerabdruck": "30ffaca05bdb5682",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -23171,6 +23171,28 @@
    "versand_offen": null
   },
   {
+   "titel": "SteelSeries Apex 3 TKL, Gaming-Tastatur, Schwarz",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_steelseries-64833-apex-3-tkl-de-2770361.html",
+   "preis_jetzt": 35.99,
+   "preis_vorher": 47.98,
+   "rabatt_prozent": 25,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich mit Alternate (Aktionspreis 39,99 € + 7,99 € Versand)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kompakte Rubberdome-Tastatur ohne Ziffernblock, versandkostenfrei.",
+   "quelle": "https://www.alternate.de/listing.xhtml?q=steelseries",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/338dc95762.webp",
+   "neu_seit": "2026-11-27T10:43",
+   "stufe": "25-50",
+   "versand_offen": true
+  },
+  {
    "titel": "Roborock Qrevo Curv 2 ProX Saug- und Wischroboter, weiß",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -23939,28 +23961,6 @@
    "neu_seit": "2026-11-27T10:15",
    "stufe": "25-50",
    "versand_offen": null
-  },
-  {
-   "titel": "SteelSeries Apex 3 TKL Gaming-Tastatur (QWERTZ, schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "Gaming-Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_steelseries-64833-apex-3-tkl-de-2770361.html",
-   "preis_jetzt": 35.99,
-   "preis_vorher": 47.98,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf eingesehen; nächster Preis laut idealo 47,98 € bei Alternate (mydealz)",
-   "gilt_bis": "30.11.2026",
-   "kurz": "Kompakte, spritzwassergeschützte Rubberdome-Tastatur deutlich unter anderen Shops, versandkostenfrei.",
-   "quelle": "https://www.mydealz.de/deals/steelseries-apex-3-tkl-gaming-tastatur-rubberdome-kabelgebunden-rgb-beleuchtung-ip32-qwertz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/338dc95762.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": true
   },
   {
    "titel": "Tefal Dolci Eismaschine",
@@ -29419,6 +29419,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Corsair K70 Core, mechanische Gaming-Tastatur, kabelgebunden",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_corsair-k70-core-gaming-tastatur-mechanisch-kabelgebunden-schwarz-2964288.html",
+   "preis_jetzt": 79.99,
+   "preis_vorher": 102.0,
+   "rabatt_prozent": 22,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise-Preischeck nennt 102 € als Vergleichspreis für die K70 Core",
+   "gilt_bis": "unbekannt",
+   "kurz": "Mechanische Tastatur mit linearen MLX-Red-Schaltern, versandkostenfrei.",
+   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/0c13df3726.webp",
+   "neu_seit": "2026-11-27T13:08",
+   "stufe": "15-25",
+   "versand_offen": true
+  },
+  {
    "titel": "Nothing Headphone (a), Weiß",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -30761,28 +30783,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Corsair K70 Core, mechanische Gaming-Tastatur (kabelgebunden, schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "Gaming-Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_corsair-k70-core-gaming-tastatur-mechanisch-kabelgebunden-schwarz-2964288.html",
-   "preis_jetzt": 79.99,
-   "preis_vorher": 102.0,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; heise nennt 102 € als Vergleichspreis (dort 70 € bei anderem Angebot)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Full-Size-Tastatur versandkostenfrei; Tastaturlayout vor dem Kauf prüfen.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/0c13df3726.webp",
-   "neu_seit": "2026-11-27T13:08",
-   "stufe": "15-25",
-   "versand_offen": true
-  },
-  {
    "titel": "Converse Chuck Taylor Herrenschuh braun (A21459C), EU 41–46",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -30869,28 +30869,6 @@
    "neu_seit": "2026-11-27T13:45",
    "stufe": "15-25",
    "versand_offen": true
-  },
-  {
-   "titel": "Razer DeathAdder Essential Gaming-Maus, kabelgebunden, schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_razer-deathadder-essential-2731735.html",
-   "preis_jetzt": 13.99,
-   "preis_vorher": 17.99,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Geizhals: Alternate 16,99 €, Cyberport 17,99 €, viele Shops um 20 € (Amazon aktuell ebenfalls 13,99 €)",
-   "gilt_bis": "30.11.2026",
-   "kurz": "Bekannte Einsteiger-Gaming-Maus für unter 14 € mit kostenloser Lieferung.",
-   "quelle": "https://www.mydealz.de/gruppe/gaming-maus",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/e56a6809b2.webp",
-   "neu_seit": "2026-11-27T22:00",
-   "stufe": "15-25",
-   "versand_offen": null
   },
   {
    "titel": "Mammotion LUBA mini 2 AWD 1500 Mähroboter",
@@ -31131,6 +31109,28 @@
    "preis_geprueft": "2026-11-27T15:25",
    "bild": "bilder/0d16db1169.webp",
    "neu_seit": "2026-11-27T13:33",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "Keychron V6 Max, kabellose mechanische Tastatur (DE)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_keychron-v6-max-qmkvia-kabellose-full-size-macwinlinux-deutsches-layout-tastatur-mechanisch-kabelgebunden-und-kabellos-schwarz-3026471.html",
+   "preis_jetzt": 109.99,
+   "preis_vorher": 140.0,
+   "rabatt_prozent": 21,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise-Preischeck nennt 140 € als Vergleichspreis",
+   "gilt_bis": "unbekannt",
+   "kurz": "Frei programmierbare Full-Size-Tastatur mit Funk und deutschem Layout, versandkostenfrei.",
+   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/8d3c619d6d.webp",
+   "neu_seit": "2026-11-27T16:18",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -32433,28 +32433,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Keychron V6 Max, kabellose mechanische Full-Size-Tastatur (DE)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_keychron-v6-max-qmkvia-kabellose-full-size-macwinlinux-deutsches-layout-tastatur-mechanisch-kabelgebunden-und-kabellos-schwarz-3026471.html",
-   "preis_jetzt": 109.99,
-   "preis_vorher": 140.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Preis-Check mit Geizhals-Durchschnittspreis von 140 €",
-   "gilt_bis": "voraussichtlich 30.11.2026, solange Vorrat",
-   "kurz": "Frei programmierbare Funk-Tastatur rund 30 € unter dem Durchschnittspreis, versandkostenfrei.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/ueber-400-black-friday-deals-im-preis-check-echte-rabatte-bei-amazon-und-co/1sv4",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/8d3c619d6d.webp",
-   "neu_seit": "2026-11-27T16:18",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "DxO ViewPoint 6 (Neulizenz, Einmalkauf)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -32871,6 +32849,50 @@
    "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": null
+  },
+  {
+   "titel": "Keychron K2 HE, kabellose 75-%-Tastatur mit Magnetschaltern (DE)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_keychron-k2-he-kabellose-75percent-mit-magnetschalter-qmkvia-macwinlinux-deutsches-layout-tastatur-mechanisch-kabelgebunden-und-kabellos-schwarz-3026466.html",
+   "preis_jetzt": 127.99,
+   "preis_vorher": 160.0,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise-Preischeck nennt 160 € als Vergleichspreis, allerdings für die Variante K2 HE Special Edition",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kompakte Hall-Effekt-Tastatur, versandkostenfrei.",
+   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/494c8f3cba.webp",
+   "neu_seit": "2026-11-27T16:18",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "SteelSeries Apex Pro Mini Gen 3, Gaming-Tastatur, Schwarz",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_steelseries-apex-pro-mini-gen3-gaming-tastatur-mechanisch-sonstiges-kabelgebunden-schwarz-2984677.html",
+   "preis_jetzt": 119.0,
+   "preis_vorher": 147.98,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich mit Alternate (Aktionspreis 139,99 € + 7,99 € Versand)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kompakte Tastatur der Apex-Pro-Reihe, rund 29 € günstiger als bei Alternate.",
+   "quelle": "https://www.alternate.de/listing.xhtml?q=steelseries",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/7b21effb44.webp",
+   "neu_seit": "2026-11-27T16:18",
+   "stufe": "15-25",
+   "versand_offen": true
   },
   {
    "titel": "Shokz OpenFit Air 2 Open-Ear-Kopfhörer, Schwarz",
@@ -35401,50 +35423,6 @@
    "neu_seit": "2026-11-27T13:08",
    "stufe": "15-25",
    "versand_offen": null
-  },
-  {
-   "titel": "Keychron K2 HE, kabellose 75-%-Tastatur mit Magnetschaltern (DE)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_keychron-k2-he-kabellose-75percent-mit-magnetschalter-qmkvia-macwinlinux-deutsches-layout-tastatur-mechanisch-kabelgebunden-und-kabellos-schwarz-3026466.html",
-   "preis_jetzt": 127.99,
-   "preis_vorher": 160.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Preis-Check mit Geizhals-Durchschnittspreis von 160 € (dort Special Edition)",
-   "gilt_bis": "voraussichtlich 30.11.2026, solange Vorrat",
-   "kurz": "Hall-Effekt-Tastatur mit einstellbarem Auslösepunkt gut 30 € günstiger.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/ueber-400-black-friday-deals-im-preis-check-echte-rabatte-bei-amazon-und-co/1sv4",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/494c8f3cba.webp",
-   "neu_seit": "2026-11-27T16:18",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "SteelSeries Apex Pro Mini Gen 3, kabelgebundene 60-%-Tastatur",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_steelseries-apex-pro-mini-gen3-gaming-tastatur-mechanisch-sonstiges-kabelgebunden-schwarz-2984677.html",
-   "preis_jetzt": 119.0,
-   "preis_vorher": 147.98,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf einsehbar; nächstbester Vergleichspreis 147,98 € (Alternate, laut idealo-Angabe zum mydealz-Deal)",
-   "gilt_bis": "voraussichtlich 30.11.2026, solange Vorrat",
-   "kurz": "Tastatur mit verstellbarem Auslöseweg rund 29 € unter dem nächsten Anbieter.",
-   "quelle": "https://www.mydealz.de/deals/steelseries-apex-pro-mini-gen-3-gaming-tastatur-mechanisch-omnipoint-30-rapid-trigger-rgb-k",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/7b21effb44.webp",
-   "neu_seit": "2026-11-27T16:18",
-   "stufe": "15-25",
-   "versand_offen": true
   },
   {
    "titel": "Epson EcoTank ET-1910, Tintentank-Drucker",
@@ -40199,6 +40177,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Corsair Ironclaw Wireless SE, kabellose Gaming-Maus, Schwarz",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_corsair-ironclaw-wireless-se-maus-schwarz-3031709.html",
+   "preis_jetzt": 67.98,
+   "preis_vorher": 82.0,
+   "rabatt_prozent": 17,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise-Preischeck nennt 82 € als Vergleichspreis",
+   "gilt_bis": "unbekannt",
+   "kurz": "64,99 € plus 2,99 € Versand für eine Funkmaus mit langer Akkulaufzeit.",
+   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "bilder/be42d760ca.webp",
+   "neu_seit": "2026-11-27T13:08",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "ASUS Vivobook 16 M1605NAQ (16 Zoll WUXGA, Ryzen 5 150, 16 GB, 512 GB SSD, Windows 11)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -41647,28 +41647,6 @@
    "preis_geprueft": "2026-11-28T21:47",
    "bild": "bilder/0874e93a79.webp",
    "neu_seit": "2026-11-27T13:19",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Corsair Ironclaw Wireless SE, Gaming-Maus, Schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_corsair-ironclaw-wireless-se-maus-schwarz-3031709.html",
-   "preis_jetzt": 67.98,
-   "preis_vorher": 82.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Preischeck nennt 82 € als bisherigen Preis",
-   "gilt_bis": "unbekannt",
-   "kurz": "Funkmaus für 64,99 € plus 2,99 € Versand, spürbar unter dem bisherigen Preis.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/be42d760ca.webp",
-   "neu_seit": "2026-11-27T13:08",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -61155,12 +61133,12 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2768,
+ "bisher_gezeigt": 2767,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 1002
+   "anzahl": 1001
   },
   {
    "kurz": "25-50",
@@ -61177,7 +61155,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 525,
+   "anzahl": 526,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -61187,7 +61165,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 196
+     "anzahl": 197
     },
     {
      "name": "TV & Heimkino",
@@ -61268,12 +61246,12 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 185,
+   "anzahl": 183,
    "unter": [
     {
      "name": "Gaming-Zubehör",
      "kurz": "gaming-zubehoer",
-     "anzahl": 43
+     "anzahl": 41
     },
     {
      "name": "PlayStation",
