@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-28T22:54",
- "fingerabdruck": "8b3b10d541f79802",
+ "fingerabdruck": "ee7fab3a55b885e4",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -25393,28 +25393,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Braun Series 9 9325s Rasierer",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Körperpflege",
-   "shop": "Joybuy",
-   "link": "https://mydealz.de/deals/joybuy-blitzangebot-braun-series-9-9325s-elektrischer-rasierer-graphite-2882572",
-   "preis_jetzt": 187.99,
-   "preis_vorher": 249.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleichspreis laut monsterdealz (249 €, Stand 17.11.)",
-   "gilt_bis": "06.12.2026",
-   "kurz": "Series-9-Rasierer rund 61 € unter dem Vergleichspreis; Versandkosten vor dem Kauf im Warenkorb prüfen.",
-   "quelle": "mydealz und monsterdealz; Preis und Versand nicht im Shop geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T21:47",
-   "bild": "bilder/ea672ac39d.webp",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Bosch Professional GSH 14 C Abbruchhammer, 1.750 W, im Koffer",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -42289,28 +42267,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Sonos Ace Over-Ear (Schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_sonos-sonos-ace-over-ear-sonos-ace-bluetooth-schwarz-2935155.html",
-   "preis_jetzt": 177.99,
-   "preis_vorher": 215.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Geizhals Anfang Oktober 2026: Schwarz ab ca. 292 €, Weiß ab 215 €; bisheriger Tiefstwert 199 € (07.10.)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Unter dem bisherigen Tiefstwert und günstiger als bei Sonos selbst (199 €), versandkostenfrei.",
-   "quelle": "https://www.monsterdealz.de/magazin/sonos-black-friday",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T22:17",
-   "bild": "bilder/dcd5648a7c.webp",
-   "neu_seit": "2026-11-27T12:15",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Lenovo IdeaPad Slim 3 15,6 Zoll (Ryzen 5 40, 8 GB, 512 GB SSD, Windows 11)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -55672,6 +55628,29 @@
    "grund": "Aktion beendet"
   },
   {
+   "titel": "Sonos Ace Over-Ear (Schwarz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Audio & Kopfhörer",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_sonos-sonos-ace-over-ear-sonos-ace-bluetooth-schwarz-2935155.html",
+   "preis_jetzt": 177.99,
+   "preis_vorher": 215.0,
+   "rabatt_prozent": 17,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Geizhals Anfang Oktober 2026: Schwarz ab ca. 292 €, Weiß ab 215 €; bisheriger Tiefstwert 199 € (07.10.)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Unter dem bisherigen Tiefstwert und günstiger als bei Sonos selbst (199 €), versandkostenfrei.",
+   "quelle": "https://www.monsterdealz.de/magazin/sonos-black-friday",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T22:17",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:15",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "ausverkauft"
+  },
+  {
    "titel": "Levi's Authentic Crew Sweatshirt Herren",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -55693,6 +55672,29 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Braun Series 9 9325s Rasierer",
+   "kategorie": "Sonstiges",
+   "abteilung": "Drogerie & Gesundheit",
+   "unterkategorie": "Körperpflege",
+   "shop": "Joybuy",
+   "link": "https://mydealz.de/deals/joybuy-blitzangebot-braun-series-9-9325s-elektrischer-rasierer-graphite-2882572",
+   "preis_jetzt": 187.99,
+   "preis_vorher": 249.0,
+   "rabatt_prozent": 25,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Vergleichspreis laut monsterdealz (249 €, Stand 17.11.)",
+   "gilt_bis": "06.12.2026",
+   "kurz": "Series-9-Rasierer rund 61 € unter dem Vergleichspreis; Versandkosten vor dem Kauf im Warenkorb prüfen.",
+   "quelle": "mydealz und monsterdealz; Preis und Versand nicht im Shop geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T21:47",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "ausverkauft"
   },
   {
    "titel": "PUMA ST Runner v4 L Leder-Sneaker (Unisex)",
@@ -61565,12 +61567,12 @@
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 1007
+   "anzahl": 1006
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 1048
+   "anzahl": 1047
   },
   {
    "kurz": "ueber-50",
@@ -61582,7 +61584,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 543,
+   "anzahl": 542,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -61602,7 +61604,7 @@
     {
      "name": "Audio & Kopfhörer",
      "kurz": "audio-kopfhoerer",
-     "anzahl": 129
+     "anzahl": 128
     },
     {
      "name": "Smart Home",
@@ -61820,12 +61822,12 @@
   {
    "name": "Drogerie & Gesundheit",
    "kurz": "drogerie",
-   "anzahl": 159,
+   "anzahl": 158,
    "unter": [
     {
      "name": "Körperpflege",
      "kurz": "koerperpflege",
-     "anzahl": 100
+     "anzahl": 99
     },
     {
      "name": "Gesundheit",
