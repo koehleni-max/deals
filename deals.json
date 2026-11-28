@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-28T18:07",
- "fingerabdruck": "ed1ab3f207c2b2f9",
+ "stand": "2026-11-28T18:37",
+ "fingerabdruck": "28184ae7f762bb48",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -17381,28 +17381,6 @@
    "preis_geprueft": "2026-11-27T15:25",
    "bild": "bilder/b2418e968d.webp",
    "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Corsair Sabre V2 Pro Ultralight Wireless, Gaming-Maus (schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "Gaming-Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_corsair-sabre-v2-pro-ultralight-wireless-gaming-maus-schwarz-3014537.html",
-   "preis_jetzt": 62.98,
-   "preis_vorher": 89.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; heise nennt 89 € als Vergleichspreis, Alternate verlangt für die weiße Version 64,99 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Sehr leichte Funkmaus; Lieferung 5,99 € (65,98 €) oder Abholung für 2,99 €.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T18:37",
-   "bild": "bilder/a4f6db5212.webp",
-   "neu_seit": "2026-11-27T08:39",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -56809,29 +56787,6 @@
    "grund": "ausverkauft"
   },
   {
-   "titel": "Acer Nitro V 17 AI (17,3 Zoll FHD 144 Hz, Ryzen 7 260, RTX 5070, 32 GB RAM, 1 TB SSD, Windows 11)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_acer-nitro-v-17-ai-anv17-41-r54s-mit-144-hz-display-and-tastaturbeleuchtung-173-zoll-amd-ryzentm-7-260-32-gb-1-tb-nvidia-geforce-rtxtm-5070-windows-11-home-3031891.html",
-   "preis_jetzt": 1499.0,
-   "preis_vorher": 1899.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Preischeck nennt 1.899 € als bisherigen Preis (entspricht zugleich der UVP)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Gaming-Notebook mit RTX 5070 und 32 GB RAM 400 € günstiger, versandkostenfrei.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/ueber-400-black-friday-deals-im-check-diese-angebote-lohnen-sich/1sv4gfy",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T21:47",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "ausverkauft"
-  },
-  {
    "titel": "Einhell Professional GP-LC 36/35 Li Akku-Kettensäge (ohne Akkus und Ladegerät)",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -61064,7 +61019,7 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2765,
+ "bisher_gezeigt": 2763,
  "stufen": [
   {
    "kurz": "15-25",
@@ -61074,7 +61029,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 1051
+   "anzahl": 1050
   },
   {
    "kurz": "ueber-50",
@@ -61177,12 +61132,12 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 186,
+   "anzahl": 185,
    "unter": [
     {
      "name": "Gaming-Zubehör",
      "kurz": "gaming-zubehoer",
-     "anzahl": 44
+     "anzahl": 43
     },
     {
      "name": "PlayStation",
