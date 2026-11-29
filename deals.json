@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-29T20:21",
- "fingerabdruck": "40e88bb33b1af1a6",
+ "fingerabdruck": "f052d87f74f8f4e1",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -19295,28 +19295,6 @@
    "preis_geprueft": "2026-11-27T21:15",
    "bild": "bilder/b2b978b9ac.webp",
    "neu_seit": "2026-11-27T12:38",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Puma Fade Sneaker schwarz/dunkelgrau",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Zalando",
-   "link": "https://mydealz.de/deals/zalando-puma-fade-unisex-sneaker-low-in-blackcool-dark-gray-gr-36-48-fur-3495eur-idealo-ab-4895eur-2883412",
-   "preis_jetzt": 34.95,
-   "preis_vorher": 48.95,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - idealo-Vergleich laut mydealz; Versandkosten nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Größen 36 bis 48 unter dem idealo-Bestpreis.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T13:07",
-   "bild": "bilder/29f2ea4e12.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -62429,6 +62407,29 @@
    "grund": "ausverkauft"
   },
   {
+   "titel": "Puma Fade Sneaker schwarz/dunkelgrau",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Schuhe",
+   "shop": "Zalando",
+   "link": "https://mydealz.de/deals/zalando-puma-fade-unisex-sneaker-low-in-blackcool-dark-gray-gr-36-48-fur-3495eur-idealo-ab-4895eur-2883412",
+   "preis_jetzt": 34.95,
+   "preis_vorher": 48.95,
+   "rabatt_prozent": 29,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - idealo-Vergleich laut mydealz; Versandkosten nicht geprüft",
+   "gilt_bis": "unbekannt",
+   "kurz": "Größen 36 bis 48 unter dem idealo-Bestpreis.",
+   "quelle": "mydealz",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-27T13:07",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
+  },
+  {
    "titel": "Dove body+mind Serum Duschgel oder Duschschaum gratis testen (ab 30.11.)",
    "kategorie": "Sonstiges",
    "abteilung": "Gratis & zu verschenken",
@@ -62784,7 +62785,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 1053
+   "anzahl": 1052
   },
   {
    "kurz": "ueber-50",
@@ -63002,12 +63003,12 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 337,
+   "anzahl": 336,
    "unter": [
     {
      "name": "Schuhe",
      "kurz": "schuhe",
-     "anzahl": 148
+     "anzahl": 147
     },
     {
      "name": "Uhren & Accessoires",
