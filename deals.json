@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-28T22:54",
- "fingerabdruck": "1e3a8316ac565c49",
+ "fingerabdruck": "f1ba043e2f7ef1eb",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -7899,6 +7899,28 @@
    "preis_geprueft": "2026-11-28T13:20",
    "bild": "",
    "neu_seit": "2026-11-27T13:12",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "GL.iNet Flint 3e (GL-BE6500) Wi-Fi-7-Router ohne Modem",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon (Verkäufer GL.iNet)",
+   "link": "https://amazon.de/dp/B0FX9C5QVJ",
+   "preis_jetzt": 120.24,
+   "preis_vorher": 194.0,
+   "rabatt_prozent": 38,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - idealo: 38 % unter dem 90-Tage-Durchschnitt",
+   "gilt_bis": "30.11.2026",
+   "kurz": "Wi-Fi-7-Router mit OpenWrt deutlich unter dem Durchschnitt, laut Shopseite mit kostenloser Lieferung.",
+   "quelle": "https://www.mydealz.de (Deal 2877717) und idealo",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T22:17",
+   "bild": "",
+   "neu_seit": "2026-11-27T13:08",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -33071,6 +33093,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Glorious GMMK 3 HE 65 % Tastatur, deutsches Layout",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B0DFYGLXYP",
+   "preis_jetzt": 79.99,
+   "preis_vorher": 100.0,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise Tastatur-Übersicht",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kompakte Hall-Effekt-Tastatur für rund 80 €.",
+   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-28T22:17",
+   "bild": "",
+   "neu_seit": "2026-11-28T10:08",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "Shokz OpenFit Air 2 Open-Ear-Kopfhörer, Schwarz",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -36077,28 +36121,6 @@
    "gilt_bis": "30.11.2026",
    "kurz": "Wi-Fi-7-Router mit drei Bändern deutlich unter dem Preis im Shopvergleich.",
    "quelle": "https://www.idealo.de/preisvergleich/OffersOfProduct/207399850_-gl-be9300-flint-3-gl-inet.html",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T22:17",
-   "bild": "",
-   "neu_seit": "2026-11-28T10:08",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Glorious GMMK 3 HE 65 % Gaming-Tastatur, deutsch, schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0DFYGLXYP",
-   "preis_jetzt": 79.99,
-   "preis_vorher": 100.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise nennt 100 € als Vergleichspreis; Amazon-Preis vor dem Kauf prüfen",
-   "gilt_bis": "unbekannt",
-   "kurz": "Kompakte Tastatur mit Hall-Effect-Schaltern für rund 80 Euro.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-28T22:17",
    "bild": "",
@@ -42329,28 +42351,6 @@
    "preis_geprueft": "2026-11-28T22:17",
    "bild": "bilder/c41452187a.webp",
    "neu_seit": "2026-11-27T13:03",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "GL.iNet Flint 3e (GL-BE6500) WLAN-7-Router",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon (Verkäufer GL.iNet)",
-   "link": "https://amazon.de/dp/B0FX9C5QVJ",
-   "preis_jetzt": 120.24,
-   "preis_vorher": 144.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; 144 € aus der heise-Angabe 98 € bei -32 % errechnet, monsterdealz nennt 184,99 €; Preis Stand 21.11., Amazon-Seite nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "WLAN-7-Router unter Vergleichspreis; heise nennt aktuell sogar 98 €, daher den Preis vor dem Kauf prüfen.",
-   "quelle": "monsterdealz, heise Bestenlisten",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T22:17",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:08",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -61567,12 +61567,12 @@
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 1006
+   "anzahl": 1005
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 1047
+   "anzahl": 1048
   },
   {
    "kurz": "ueber-50",
