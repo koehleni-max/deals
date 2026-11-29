@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-29T09:12",
- "fingerabdruck": "6cb97f6787d4d3a2",
+ "stand": "2026-11-29T09:43",
+ "fingerabdruck": "2c56b3dd54dbb53b",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -42465,28 +42465,6 @@
    "versand_offen": null
   },
   {
-   "titel": "SteelSeries Aerox 5, kabelgebundene Gaming-Maus, Schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_steelseries-aerox-5-gaming-maus-mattschwarz-2805949.html",
-   "preis_jetzt": 43.98,
-   "preis_vorher": 52.98,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich mit Alternate (Aktionspreis 44,99 € + 7,99 € Versand)",
-   "gilt_bis": "unbekannt",
-   "kurz": "38,99 € plus 4,99 € Versand, 9 € günstiger als der Aktionspreis bei Alternate.",
-   "quelle": "https://www.alternate.de/listing.xhtml?q=steelseries",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T09:43",
-   "bild": "bilder/312cf01665.webp",
-   "neu_seit": "2026-11-28T22:08",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Logitech MX Keys S Tastatur, Graphit, QWERTZ",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -44573,28 +44551,6 @@
    "preis_geprueft": "2026-11-29T09:43",
    "bild": "bilder/09326f0c2a.webp",
    "neu_seit": "2026-11-27T13:07",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Keychron V6 Max, kabellose Full-Size-Tastatur (DE, Gateron Jupiter Red)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "Gaming-Zubehör",
-   "shop": "Alternate",
-   "link": "https://alternate.de/Keychron/V6-Max-Gaming-Tastatur/html/product/100072847",
-   "preis_jetzt": 117.98,
-   "preis_vorher": 140.0,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; heise nennt 140 € als Vergleichspreis (dort 105 € bei anderem Angebot)",
-   "gilt_bis": "ca. 3 Tage, solange Vorrat",
-   "kurz": "Mechanische Hot-Swap-Tastatur mit deutschem Layout; zzgl. Versand ab 7,99 € (ab 117,98 €).",
-   "quelle": "https://www.heise.de/bestenlisten/deals/black-friday-deals-tastaturen-maeuse-und-gaming-zubehoer-bis-40-prozent-reduzier",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T09:43",
-   "bild": "bilder/b047717c19.webp",
-   "neu_seit": "2026-11-27T13:08",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -55714,29 +55670,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "Acer Nitro V 17 AI Gaming-Notebook (Ryzen 7 260, RTX 5070, 32 GB RAM, 1 TB SSD, 17,3 Zoll Full HD 144 Hz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_acer-nitro-v-17-ai-anv17-41-r54s-mit-144-hz-display-and-tastaturbeleuchtung-173-zoll-amd-ryzentm-7-260-32-gb-1-tb-nvidia-geforce-rtxtm-5070-windows-11-home-3031891.html",
-   "preis_jetzt": 1499.0,
-   "preis_vorher": 1899.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - heise nennt 1.899 €, das entspricht aber der UVP; der Shopvergleich stützt den Rabatt (heise-Preisvergleich: nur zwei andere Angebote, ab 2.011,48 €)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 500 € günstiger als das nächste gefundene Angebot, allerdings zeigte die Shopseite beim Abruf \"keine Lieferung möglich\", also vorher Lieferung oder Abholung im Markt prüfen.",
-   "quelle": "https://winfuture.de/news,1629213.html",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T08:40",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "ausverkauft"
-  },
-  {
    "titel": "Shark Detect Clean & Empty Akkusauger mit Absaugstation, weiß",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -62016,12 +61949,12 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2806,
+ "bisher_gezeigt": 2803,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 1014
+   "anzahl": 1012
   },
   {
    "kurz": "25-50",
@@ -62038,7 +61971,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 559,
+   "anzahl": 558,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -62048,7 +61981,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 233
+     "anzahl": 232
     },
     {
      "name": "TV & Heimkino",
@@ -62129,12 +62062,12 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 183,
+   "anzahl": 182,
    "unter": [
     {
      "name": "Gaming-Zubehör",
      "kurz": "gaming-zubehoer",
-     "anzahl": 41
+     "anzahl": 40
     },
     {
      "name": "PlayStation",
