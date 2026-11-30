@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-30T18:19",
- "fingerabdruck": "deab1ff581e5c65c",
+ "stand": "2026-11-30T18:49",
+ "fingerabdruck": "7d57f58278786b53",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -36877,6 +36877,28 @@
    "versand_offen": null
   },
   {
+   "titel": "MSI MAG 342CQRDE E2, 34 Zoll UWQHD Curved-Monitor, 180 Hz",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
+   "preis_jetzt": 199.0,
+   "preis_vorher": 243.0,
+   "rabatt_prozent": 18,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - testbericht.de: 30-Tage-Schnitt 243 €, Hoch 279 €; andere Händler (Quelle, OTTO) 239,90 €",
+   "gilt_bis": "unbekannt",
+   "kurz": "Höhenverstellbarer 34-Zoll-Ultrawide für 199 € inklusive Versand, auf der Shopseite bestätigt.",
+   "quelle": "https://www.mydealz.de/deals/msi-mag-342cqr-e2-34-zoll-uwqhd-curved-gaming-monitor-mit-180-hz-hohenverstellbar-2882591",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-11-30T18:49",
+   "bild": "bilder/c905c90d07.webp",
+   "neu_seit": "2026-11-27T12:16",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "Corsair K65 Plus Wireless, 75-%-Tastatur (DE)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -39691,28 +39713,6 @@
    "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": true
-  },
-  {
-   "titel": "MSI MAG 342CQRDE E2, 34 Zoll UWQHD Curved-Monitor, 180 Hz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
-   "preis_jetzt": 199.0,
-   "preis_vorher": 239.9,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Shopvergleich (nächster Preis laut idealo 239,90 €); zuvor wurde auch ein Aktionspreis von 219 € gemeldet",
-   "gilt_bis": "unbekannt",
-   "kurz": "Großer Ultrawide-Monitor rund 40 € unter dem nächsten Angebot, Lieferung kostenlos.",
-   "quelle": "https://snipz.de/dealstore/mediamarkt/",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-11-30T18:49",
-   "bild": "bilder/c905c90d07.webp",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "15-25",
-   "versand_offen": null
   },
   {
    "titel": "Lenovo IdeaPad Slim 3 15,6 Zoll (Ryzen 5 40, 8 GB, 512 GB SSD, Windows 11)",
