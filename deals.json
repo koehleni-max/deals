@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-30T15:14",
- "fingerabdruck": "2c91cbb84b248d15",
+ "fingerabdruck": "049c90a3a2351ab2",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -6803,28 +6803,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Nike Sportswear Air Force 1 '07 (white/black)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Zalando",
-   "link": "https://zalando.de/nike-sportswear-air-force-1-sneaker-low-whiteblack-ni112o0h3-a11.html",
-   "preis_jetzt": 71.95,
-   "preis_vorher": 119.95,
-   "rabatt_prozent": 40,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Air Force 1 in Weiß/Schwarz, 20 % unter dem Monatsmedianpreis.",
-   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/52537cd205.webp",
-   "neu_seit": "2026-11-27T09:04",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Turtle Beach Afterglow Wave, kabelloser Controller für Switch 2 (lila, TMR-Sticks)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -9702,6 +9680,28 @@
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T15:46",
    "bild": "bilder/8610735b81.webp",
+   "neu_seit": "2026-11-27T09:04",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Converse Chuck Taylor All Star Schnürstiefelette (schwarz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Schuhe",
+   "shop": "Zalando",
+   "link": "https://zalando.de/converse-chuck-taylor-all-star-unisex-sneaker-high-black-co415p0c2-q11.html",
+   "preis_jetzt": 51.95,
+   "preis_vorher": 79.95,
+   "rabatt_prozent": 35,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Unisex-Schnürstiefelette, Startpreis 40 % unter dem Monatsmedianpreis.",
+   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T15:46",
+   "bild": "bilder/a3fb8f1fe9.webp",
    "neu_seit": "2026-11-27T09:04",
    "stufe": "25-50",
    "versand_offen": null
@@ -13381,50 +13381,6 @@
    "versand_offen": true
   },
   {
-   "titel": "Therme Erding \"Black Friday Special - Therme für Zwei\" (2 x 4 Stunden)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Erlebnisse & Tickets",
-   "shop": "Therme Erding",
-   "link": "https://shop.therme-erding.de/black-friday-special-therme",
-   "preis_jetzt": 50.0,
-   "preis_vorher": 74.0,
-   "rabatt_prozent": 32,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf; Vergleich mit dem Streichpreis des Anbieters",
-   "gilt_bis": "unbekannt",
-   "kurz": "Zwei Thermenbesuche, einlösbar bis 19.03.2027, als Print@Home-Gutschein; der Shop weist Versandkosten gesondert aus.",
-   "quelle": "Websuche, Anbieterseite geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T07:00",
-   "bild": "bilder/1bc3846afb.webp",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "PUMATECH SENSE Hose Damen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Damen",
-   "shop": "Eu",
-   "link": "https://eu.puma.com/de/de/pd/pumatech-sense-hose-damen/694036",
-   "preis_jetzt": 24.95,
-   "preis_vorher": 36.95,
-   "rabatt_prozent": 32,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Funktionshose 30 % unter dem 30-Tage-Bestpreis.",
-   "quelle": "Puma Black-Friday-Seite, Produktseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/ef0335a184.webp",
-   "neu_seit": "2026-11-27T09:31",
-   "stufe": "25-50",
-   "versand_offen": true
-  },
-  {
    "titel": "Safety 1st Flat Step Treppen- und Türschutzgitter",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -16367,7 +16323,7 @@
    "quelle": "LEGO-Angebotsseite, brickmerge",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-29T22:52",
-   "bild": "",
+   "bild": "bilder/0639e01fa2.webp",
    "neu_seit": "2026-11-27T13:08",
    "stufe": "25-50",
    "versand_offen": true
@@ -24491,50 +24447,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Converse Chuck Taylor All Star Schnürstiefelette (schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Zalando",
-   "link": "https://zalando.de/converse-chuck-taylor-all-star-unisex-sneaker-high-black-co415p0c2-q11.html",
-   "preis_jetzt": 59.95,
-   "preis_vorher": 79.95,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Unisex-Schnürstiefelette, Startpreis 40 % unter dem Monatsmedianpreis.",
-   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/a3fb8f1fe9.webp",
-   "neu_seit": "2026-11-27T09:04",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "BMW M Motorsport MT7 Hose Herren",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Herren",
-   "shop": "Eu",
-   "link": "https://eu.puma.com/de/de/pd/bmw-m-motorsport-mt7-hose-herren/637178",
-   "preis_jetzt": 51.95,
-   "preis_vorher": 68.95,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Motorsport-Hose 25 % unter dem 30-Tage-Bestpreis.",
-   "quelle": "Puma Black-Friday-Seite, Produktseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/ac733186df.webp",
-   "neu_seit": "2026-11-27T09:31",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "De'Longhi Magnifica Evo Next ECAM31280 Kaffeevollautomat",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -26647,28 +26559,6 @@
    "versand_offen": null
   },
   {
-   "titel": "BMW M Motorsport Caven III Sneakers Kinder (Schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Kinder",
-   "shop": "Puma (AT-Shop)",
-   "link": "https://eu.puma.com/de/de/pd/bmw-m-motorsport-caven-iii-sneakers-kinder/309479",
-   "preis_jetzt": 30.95,
-   "preis_vorher": 40.95,
-   "rabatt_prozent": 24,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Puma-Produktseite nennt 30-Tage-Bestpreis 40,95 €; Streichpreis 49,95 € ist nicht der übliche Preis.",
-   "gilt_bis": "unbekannt",
-   "kurz": "Kindersneaker deutlich unter dem 30-Tage-Tiefstpreis; ab 50 € Bestellwert versandkostenfrei.",
-   "quelle": "Puma-Shop Black-Friday-Bereich (Produktseite, AT-Shop)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/62f3c4df5d.webp",
-   "neu_seit": "2026-11-27T09:31",
-   "stufe": "15-25",
-   "versand_offen": true
-  },
-  {
    "titel": "Sonos Ray Soundbar",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -26995,6 +26885,28 @@
    "preis_geprueft": "2026-11-30T15:46",
    "bild": "bilder/37494d75a0.webp",
    "neu_seit": "2026-11-27T09:28",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "BMW M Motorsport MT7 Hose Herren",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Herren",
+   "shop": "Eu",
+   "link": "https://eu.puma.com/de/de/pd/bmw-m-motorsport-mt7-hose-herren/637178",
+   "preis_jetzt": 52.95,
+   "preis_vorher": 68.95,
+   "rabatt_prozent": 23,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Motorsport-Hose 25 % unter dem 30-Tage-Bestpreis.",
+   "quelle": "Puma Black-Friday-Seite, Produktseite",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T15:46",
+   "bild": "bilder/ac733186df.webp",
+   "neu_seit": "2026-11-27T09:31",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -30189,28 +30101,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Eduscho Filterkaffee Klassisch, 500 g gemahlen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Lebensmittel & Getränke",
-   "shop": "Tchibo",
-   "link": "https://tchibo.de/products/232440620918/eduscho-filterkaffee-klassisch",
-   "preis_jetzt": 6.99,
-   "preis_vorher": 8.99,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Tchibo-Produktseite nennt 8,99 € als 30-Tage-Bestpreis (Shop-Angabe)",
-   "gilt_bis": "unbekannt",
-   "kurz": "13,98 € je kg; lohnt als Beipack, da unter 29 € Bestellwert Versand dazukommt.",
-   "quelle": "Tchibo Sale Kaffee",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/f8c2da7823.webp",
-   "neu_seit": "2026-11-27T12:53",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Teufel AIRY TWS 2 In-Ear-Kopfhörer",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -32274,6 +32164,28 @@
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T15:46",
    "bild": "bilder/070bce552a.webp",
+   "neu_seit": "2026-11-27T09:04",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "Nike Sportswear Air Force 1 '07 (white/black)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Schuhe",
+   "shop": "Zalando",
+   "link": "https://zalando.de/nike-sportswear-air-force-1-sneaker-low-whiteblack-ni112o0h3-a11.html",
+   "preis_jetzt": 95.95,
+   "preis_vorher": 119.95,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Air Force 1 in Weiß/Schwarz, 20 % unter dem Monatsmedianpreis.",
+   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T15:46",
+   "bild": "bilder/52537cd205.webp",
    "neu_seit": "2026-11-27T09:04",
    "stufe": "15-25",
    "versand_offen": null
@@ -43609,28 +43521,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Puma Catch Sneakers Unisex",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Eu",
-   "link": "https://eu.puma.com/de/de/pd/puma-catch-sneakers-unisex/402679",
-   "preis_jetzt": 30.95,
-   "preis_vorher": 36.95,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Sneaker 16 % unter dem 30-Tage-Bestpreis.",
-   "quelle": "Puma Black-Friday-Seite, Produktseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/e9504e76c1.webp",
-   "neu_seit": "2026-11-27T09:31",
-   "stufe": "15-25",
-   "versand_offen": true
-  },
-  {
    "titel": "Sennheiser HD 660S2 Over-Ear-Kopfhörer (offen, kabelgebunden)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -52587,6 +52477,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Südspeicher an der Schlei (Kappeln), 1 Nacht für 2 mit Frühstück",
+   "kategorie": "Sonstiges",
+   "abteilung": "Reisen",
+   "unterkategorie": "Urlaub & Hotel",
+   "shop": "Travelcircus",
+   "link": "https://travelcircus.de/hotel-suedspeicher",
+   "preis_jetzt": 98.0,
+   "preis_vorher": 136.0,
+   "rabatt_prozent": 28,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf; t-online (27.10.) nennt 136 € auf der Hotel-Website für 15.–16.11.",
+   "gilt_bis": "unbekannt",
+   "kurz": "49 € pro Person im Zimmer mit Landblick, Parkplatz inklusive nach Verfügbarkeit, Kurtaxe extra.",
+   "quelle": "t-online, Travelcircus",
+   "aktion": "",
+   "preis_geprueft": "2026-11-30T15:46",
+   "bild": "bilder/4b6757259d.webp",
+   "neu_seit": "2026-11-27T13:20",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Hotel Schwarzbrunn Stans (Tirol), 2 Nächte für 2 All-inclusive mit Wellness",
    "kategorie": "Sonstiges",
    "abteilung": "Reisen",
@@ -53639,6 +53551,28 @@
    "preis_geprueft": "2026-11-30T15:46",
    "bild": "bilder/461a67e04a.webp",
    "neu_seit": "2026-11-27T13:14",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "Romantik Hotel Freund & Spa-Resort (Sauerland), 1 Nacht für 2 mit Frühstück und Spa",
+   "kategorie": "Sonstiges",
+   "abteilung": "Reisen",
+   "unterkategorie": "Urlaub & Hotel",
+   "shop": "Travelcircus",
+   "link": "https://travelcircus.de/romantik-hotel-freund-spa-resort",
+   "preis_jetzt": 123.5,
+   "preis_vorher": 148.0,
+   "rabatt_prozent": 17,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf; travel-dealz (10.10.) nennt bei anderen Anbietern mindestens 143 € plus 5 € Gebühr (13.–14.12.)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Ab 59,50 € pro Person plus Energiepauschale und Kurtaxe, mit 2.700 m² Spa.",
+   "quelle": "travel-dealz, Travelcircus",
+   "aktion": "",
+   "preis_geprueft": "2026-11-30T15:46",
+   "bild": "bilder/66661c8fdc.webp",
+   "neu_seit": "2026-11-27T13:20",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -54875,6 +54809,29 @@
    "grund": "ausverkauft"
   },
   {
+   "titel": "Therme Erding \"Black Friday Special - Therme für Zwei\" (2 x 4 Stunden)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Erlebnisse & Tickets",
+   "shop": "Therme Erding",
+   "link": "https://shop.therme-erding.de/black-friday-special-therme",
+   "preis_jetzt": 50.0,
+   "preis_vorher": 74.0,
+   "rabatt_prozent": 32,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; Vergleich mit dem Streichpreis des Anbieters",
+   "gilt_bis": "unbekannt",
+   "kurz": "Zwei Thermenbesuche, einlösbar bis 19.03.2027, als Print@Home-Gutschein; der Shop weist Versandkosten gesondert aus.",
+   "quelle": "Websuche, Anbieterseite geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T07:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "ausverkauft"
+  },
+  {
    "titel": "Hisense WD3S8043BB3 Waschtrockner 8/5 kg",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -55450,6 +55407,29 @@
    "grund": "Preis gestiegen"
   },
   {
+   "titel": "PUMATECH SENSE Hose Damen",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Damen",
+   "shop": "Eu",
+   "link": "https://eu.puma.com/de/de/pd/pumatech-sense-hose-damen/694036",
+   "preis_jetzt": 24.95,
+   "preis_vorher": 36.95,
+   "rabatt_prozent": 32,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Funktionshose 30 % unter dem 30-Tage-Bestpreis.",
+   "quelle": "Puma Black-Friday-Seite, Produktseite",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-29T22:52",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:31",
+   "stufe": "25-50",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
+  },
+  {
    "titel": "Essentials Wattierte Kapuzenjacke Damen",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -55542,6 +55522,52 @@
    "grund": "Preis gestiegen"
   },
   {
+   "titel": "BMW M Motorsport Caven III Sneakers Kinder (Schwarz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Kinder",
+   "shop": "Puma (AT-Shop)",
+   "link": "https://eu.puma.com/de/de/pd/bmw-m-motorsport-caven-iii-sneakers-kinder/309479",
+   "preis_jetzt": 30.95,
+   "preis_vorher": 40.95,
+   "rabatt_prozent": 24,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Puma-Produktseite nennt 30-Tage-Bestpreis 40,95 €; Streichpreis 49,95 € ist nicht der übliche Preis.",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kindersneaker deutlich unter dem 30-Tage-Tiefstpreis; ab 50 € Bestellwert versandkostenfrei.",
+   "quelle": "Puma-Shop Black-Friday-Bereich (Produktseite, AT-Shop)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-29T22:52",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:31",
+   "stufe": "15-25",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Eduscho Filterkaffee Klassisch, 500 g gemahlen",
+   "kategorie": "Sonstiges",
+   "abteilung": "Haushalt & Küche",
+   "unterkategorie": "Lebensmittel & Getränke",
+   "shop": "Tchibo",
+   "link": "https://tchibo.de/products/232440620918/eduscho-filterkaffee-klassisch",
+   "preis_jetzt": 6.99,
+   "preis_vorher": 8.99,
+   "rabatt_prozent": 22,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Tchibo-Produktseite nennt 8,99 € als 30-Tage-Bestpreis (Shop-Angabe)",
+   "gilt_bis": "unbekannt",
+   "kurz": "13,98 € je kg; lohnt als Beipack, da unter 29 € Bestellwert Versand dazukommt.",
+   "quelle": "Tchibo Sale Kaffee",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-29T22:52",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:53",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
+  },
+  {
    "titel": "Puma Easy Rider Vintage Sneakers Unisex (Schwarz/Weiß)",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -55629,6 +55655,29 @@
    "preis_geprueft": "2026-11-29T22:52",
    "bild": "",
    "neu_seit": "2026-11-27T10:07",
+   "stufe": "15-25",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Puma Catch Sneakers Unisex",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Schuhe",
+   "shop": "Eu",
+   "link": "https://eu.puma.com/de/de/pd/puma-catch-sneakers-unisex/402679",
+   "preis_jetzt": 30.95,
+   "preis_vorher": 36.95,
+   "rabatt_prozent": 16,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Puma-Produktseite, Omnibus-Angabe \"30 Tage Bestpreis\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Sneaker 16 % unter dem 30-Tage-Bestpreis.",
+   "quelle": "Puma Black-Friday-Seite, Produktseite",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-29T22:52",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:31",
    "stufe": "15-25",
    "versand_offen": true,
    "grund": "Preis gestiegen"
@@ -62992,124 +63041,9 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "ausverkauft"
-  },
-  {
-   "titel": "Denon DP-29 Plattenspieler",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0918YQ3BL",
-   "preis_jetzt": 99.09,
-   "preis_vorher": 140.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - PCGH/Keepa: Dreimonatsmittel 140 €; Preis nicht im Shop geprüft",
-   "gilt_bis": "30.11.2026",
-   "kurz": "Unter 100 € und fast 30 % unter dem Dreimonatsmittel.",
-   "quelle": "pcgameshardware.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T14:42",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:43",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Christopeit WP 5000 Wasser-Rudergerät aus Holz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Lidl",
-   "link": "https://lidl.de/p/christopeit-holz-wasser-rudergerat-wp-5000/p100383495",
-   "preis_jetzt": 649.0,
-   "preis_vorher": 799.0,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich laut Suchtreffern: Otto und Lidl früher 799 €, günstigstes anderes Angebot 749 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Klappbares Rudergerät rund 100 € unter dem günstigsten gefundenen Vergleich; Lieferkosten kommen laut Shop hinzu.",
-   "quelle": "mydealz Lidl-Black-Week-Übersicht",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T14:42",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:28",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "ausverkauft"
-  },
-  {
-   "titel": "NIVEA Creme Dose 400 ml (Spar-Abo-Preis)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Körperpflege",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0CT3WRFD9",
-   "preis_jetzt": 4.74,
-   "preis_vorher": 5.95,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Vergleich mit dm (5,95 €) laut DealDoktor; Amazon-Seite nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "Günstiger als bei dm, aber nur mit Spar-Abo.",
-   "quelle": "DealDoktor",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T14:42",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:08",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Zumub Kreatin 1 kg, neutral",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Gesundheit",
-   "shop": "Zumub",
-   "link": "https://zumub.com/DE/creatin-monohydrate/kreatin-1-kg",
-   "preis_jetzt": 10.38,
-   "preis_vorher": 12.98,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - ProteinDB: üblich 12,98 €, in 90 Tagen vorher nie unter 10,81 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Sehr niedriger Kilopreis, Versand laut Shop aber erst in 10 Tagen.",
-   "quelle": "ProteinDB, Zumub",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T14:42",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:45",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Puppenhaus mit Puppen und Zubehör (Durmersheim)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Kleinanzeigen",
-   "link": "https://kleinanzeigen.de/s-anzeige/puppenhaus-zu-verschenken/3583727359-192-8165",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - private Verschenk-Anzeige ohne Preisverlauf",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Älteres Modell, das etwas hergerichtet werden müsste, nur Abholung.",
-   "quelle": "Kleinanzeigen, Zu verschenken Durmersheim",
-   "aktion": "",
-   "preis_geprueft": "2026-11-27T14:42",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:24",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 2887,
+ "bisher_gezeigt": 2889,
  "stufen": [
   {
    "kurz": "15-25",
@@ -63119,7 +63053,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 1031
+   "anzahl": 1028
   },
   {
    "kurz": "ueber-50",
@@ -63254,7 +63188,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 302,
+   "anzahl": 301,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -63274,7 +63208,7 @@
     {
      "name": "Lebensmittel & Getränke",
      "kurz": "lebensmittel-getraenke",
-     "anzahl": 7
+     "anzahl": 6
     }
    ]
   },
@@ -63337,12 +63271,12 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 298,
+   "anzahl": 295,
    "unter": [
     {
      "name": "Schuhe",
      "kurz": "schuhe",
-     "anzahl": 130
+     "anzahl": 129
     },
     {
      "name": "Uhren & Accessoires",
@@ -63352,7 +63286,7 @@
     {
      "name": "Damen",
      "kurz": "damen",
-     "anzahl": 19
+     "anzahl": 18
     },
     {
      "name": "Herren",
@@ -63362,7 +63296,7 @@
     {
      "name": "Kinder",
      "kurz": "kinder",
-     "anzahl": 11
+     "anzahl": 10
     }
    ]
   },
@@ -63386,7 +63320,7 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 239,
+   "anzahl": 238,
    "unter": [
     {
      "name": "Spielzeug",
@@ -63396,7 +63330,7 @@
     {
      "name": "Erlebnisse & Tickets",
      "kurz": "erlebnisse-tickets",
-     "anzahl": 22
+     "anzahl": 21
     },
     {
      "name": "Bücher & Filme",
@@ -63408,7 +63342,7 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 36,
+   "anzahl": 38,
    "unter": [
     {
      "name": "Bahn & Bus",
@@ -63418,7 +63352,7 @@
     {
      "name": "Urlaub & Hotel",
      "kurz": "urlaub-hotel",
-     "anzahl": 32
+     "anzahl": 34
     }
    ]
   }
