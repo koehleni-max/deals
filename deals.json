@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-30T12:45",
- "fingerabdruck": "a3cb59163dae4e87",
+ "stand": "2026-11-30T13:17",
+ "fingerabdruck": "2035b78baf529f54",
  "mindest": 15,
  "black_week": true,
  "oben": [
@@ -34435,28 +34435,6 @@
    "versand_offen": null
   },
   {
-   "titel": "NZXT H7 Flow (2024) PC-Gehäuse, Schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Alternate",
-   "link": "https://www.alternate.de/NZXT/H7-Flow-2024-Tower-Geh%C3%A4use/html/product/100037689",
-   "preis_jetzt": 67.89,
-   "preis_vorher": 84.9,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Verlaufskurve nicht abrufbar; heise-Preisvergleich führt als niedrigsten Preis 84,90 € (Amazon), danach 93,58 € (Mindfactory)",
-   "gilt_bis": "30.11.2026",
-   "kurz": "59,90 € plus ab 7,99 € Versand; die Seite enthielt auch den Text „Aktion beendet“, den Preis daher im Warenkorb prüfen.",
-   "quelle": "https://www.alternate.de/BlackNovember/Gehaeuse",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T12:45",
-   "bild": "bilder/ea84441ca1.webp",
-   "neu_seit": "2026-11-29T22:09",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "HIKMICRO Mini2 V3 Wärmebildkamera zum Anstecken ans Smartphone",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -56865,29 +56843,6 @@
    "grund": "ausverkauft"
   },
   {
-   "titel": "Acer Nitro V 17 AI Gaming-Notebook (Ryzen 7 260, RTX 5070, 32 GB RAM, 1 TB SSD, 17,3 Zoll Full HD 144 Hz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_acer-nitro-v-17-ai-anv17-41-r54s-mit-144-hz-display-and-tastaturbeleuchtung-173-zoll-amd-ryzentm-7-260-32-gb-1-tb-nvidia-geforce-rtxtm-5070-windows-11-home-3031891.html",
-   "preis_jetzt": 1499.0,
-   "preis_vorher": 1899.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - heise nennt 1.899 €, das entspricht aber der UVP; der Shopvergleich stützt den Rabatt (heise-Preisvergleich: nur zwei andere Angebote, ab 2.011,48 €)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 500 € günstiger als das nächste gefundene Angebot, allerdings zeigte die Shopseite beim Abruf \"keine Lieferung möglich\", also vorher Lieferung oder Abholung im Markt prüfen.",
-   "quelle": "https://winfuture.de/news,1629213.html",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T08:40",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "ausverkauft"
-  },
-  {
    "titel": "Shark Detect Clean & Empty Akkusauger mit Absaugstation, weiß",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -62843,14 +62798,37 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Nubert nuBoxx AS-425 max Soundbar (Weiß)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "TV & Heimkino",
+   "shop": "Nubert",
+   "link": "https://nubert.de/nuboxx-as-425-max/a041763",
+   "preis_jetzt": 505.9,
+   "preis_vorher": 668.0,
+   "rabatt_prozent": 24,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise-Preischeck führt das Modell mit -25 %",
+   "gilt_bis": "unbekannt",
+   "kurz": "Mit 6,90 € Versand 505,90 €; laut Shop sind Teile des Sets derzeit nicht verfügbar.",
+   "quelle": "heise.de, nubert.de",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-27T13:55",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 2863,
+ "bisher_gezeigt": 2861,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 974
+   "anzahl": 973
   },
   {
    "kurz": "25-50",
@@ -62867,7 +62845,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 594,
+   "anzahl": 593,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -62877,7 +62855,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 260
+     "anzahl": 259
     },
     {
      "name": "TV & Heimkino",
