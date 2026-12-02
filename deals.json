@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-01T16:00",
- "fingerabdruck": "5aeab4edf6a79ffa",
+ "fingerabdruck": "c28208236e20150d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -5946,6 +5946,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Reason Studios Reason 14 Complete Upgrade (nur für Besitzer einer früheren Reason-Lizenz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/reason_studios_reason_14_complete_upgrade.htm",
+   "preis_jetzt": 249.0,
+   "preis_vorher": 639.0,
+   "rabatt_prozent": 61,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Thomann weist 639 € als niedrigsten Preis der 30 Tage vor der Reduzierung aus (nur dieser Shop, kein Vergleich mit anderen)",
+   "gilt_bis": "07.01.2027",
+   "kurz": "Wer schon Reason 1 bis 14 oder Reason Rack 13/14 besitzt, bekommt das Upgrade auf das Komplettpaket mit Dauerlizenz deutlich günstiger.",
+   "quelle": "https://www.thomann.de/de/reason_studios_reason_14_complete_upgrade.htm",
+   "aktion": "",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/ed7c9ac03d.webp",
+   "neu_seit": "2026-12-01T16:04",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Hock Ledergewichte Robusto",
    "kategorie": "Sonstiges",
    "abteilung": "Sport & Fahrrad",
@@ -6232,6 +6254,50 @@
    "versand_offen": null
   },
   {
+   "titel": "Steinberg WaveLab Pro 13 (Mastering-Software, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_wavelab_pro_13.htm",
+   "preis_jetzt": 215.0,
+   "preis_vorher": 495.0,
+   "rabatt_prozent": 57,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; 495 € ist der in Aktionsübersichten genannte frühere Preis, im Steinberg-Aktionspreis 249,50 € (regulär 499 €)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Mastering-Software deutlich unter dem regulären Preis und unter dem genannten Steinberg-Aktionspreis.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/c92204e047.webp",
+   "neu_seit": "2026-12-01T19:06",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Steinberg Absolute 7 (Paket virtueller Instrumente, Dauerlizenz, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_absolute_7.htm",
+   "preis_jetzt": 215.0,
+   "preis_vorher": 499.0,
+   "rabatt_prozent": 57,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; 499 € ist der reguläre Preis bzw. die UVP, im Steinberg-Aktionspreis 249,50 €",
+   "gilt_bis": "09.12.2026",
+   "kurz": "Instrumentenpaket mit unbegrenzt gültiger Lizenz, günstiger als im genannten Steinberg-Aktionspreis.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/e871311772.webp",
+   "neu_seit": "2026-12-01T19:06",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
    "titel": "freenet Allnet Flat 50 GB (max. 50 Mbit/s), 24 Monate",
    "kategorie": "Sonstiges",
    "abteilung": "Handy-Verträge & Tarife",
@@ -6276,6 +6342,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Steinberg SpectraLayers Pro 13 (Audio-Reparatur und Spektralbearbeitung, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_spectralayers_pro_13.htm",
+   "preis_jetzt": 155.0,
+   "preis_vorher": 349.0,
+   "rabatt_prozent": 56,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; Vergleich mit dem früher genannten Preis von 349 € und dem Steinberg-Aktionspreis von 179,50 € (regulär 359 €), der Straßenpreis kann niedriger gewesen sein",
+   "gilt_bis": "09.12.2026",
+   "kurz": "Günstiger als der genannte Steinberg-Aktionspreis und weit unter dem regulären Preis.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/dae777097f.webp",
+   "neu_seit": "2026-12-01T19:06",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
    "titel": "freenet Allnet Flat 100 GB (Telekom-Netz, monatlich kündbar)",
    "kategorie": "Sonstiges",
    "abteilung": "Handy-Verträge & Tarife",
@@ -6294,6 +6382,28 @@
    "preis_geprueft": "2026-12-01T10:30",
    "bild": "bilder/839c9e4c3f.webp",
    "neu_seit": "2026-11-27T10:21",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Steinberg Dorico Pro 6 (Notationssoftware, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_dorico_pro_6.htm",
+   "preis_jetzt": 245.0,
+   "preis_vorher": 544.0,
+   "rabatt_prozent": 55,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; 544 € stammt aus einer Angebotstabelle in den Suchergebnissen, der reguläre Preis laut tonstudio-wissen ist 579 €, im Steinberg-Aktionspreis 289,50 €",
+   "gilt_bis": "09.12.2026",
+   "kurz": "Liegt auch unter dem Aktionspreis, den die Quelle für die Steinberg-Aktion nennt.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/46df5e326e.webp",
+   "neu_seit": "2026-12-01T19:06",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -6430,6 +6540,50 @@
    "versand_offen": null
   },
   {
+   "titel": "Reason Studios Reason 14 Complete (Dauerlizenz, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/reason_studios_reason_14_complete.htm",
+   "preis_jetzt": 329.0,
+   "preis_vorher": 699.0,
+   "rabatt_prozent": 53,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Thomann weist 699 € als niedrigsten Preis der 30 Tage vor der Reduzierung aus (nur dieser Shop, kein Vergleich mit anderen)",
+   "gilt_bis": "07.01.2027",
+   "kurz": "Das Komplettpaket mit unbefristeter Lizenz kostet weniger als die Hälfte des bisherigen 30-Tage-Bestpreises.",
+   "quelle": "https://www.thomann.de/de/reason_studios_reason_14_complete.htm",
+   "aktion": "",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/9699911ff4.webp",
+   "neu_seit": "2026-12-01T16:04",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Steinberg WaveLab Elements 13 (Audio-Editor, Dauerlizenz, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_wavelab_elements_13.htm",
+   "preis_jetzt": 45.0,
+   "preis_vorher": 95.0,
+   "rabatt_prozent": 53,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Thomann nennt 95 € als niedrigsten Preis der 30 Tage vor der Reduzierung",
+   "gilt_bis": "09.12.2026",
+   "kurz": "Audio-Editor mit unbegrenzt gültiger Lizenz für weniger als die Hälfte des bisherigen Preises.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/0efec132b9.webp",
+   "neu_seit": "2026-12-01T19:06",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Ultimea Poseidon D80 Boom 7.1 Soundsystem mit Dolby Atmos",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -6514,6 +6668,28 @@
    "preis_geprueft": "2026-12-02T03:00",
    "bild": "bilder/1acb6c4d93a0.webp",
    "neu_seit": "2026-11-28T16:05",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Steinberg Dorico Elements 6 (Notationssoftware, Dauerlizenz, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/steinberg_dorico_elements_6.htm",
+   "preis_jetzt": 45.0,
+   "preis_vorher": 92.0,
+   "rabatt_prozent": 51,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Thomann nennt 92 € als niedrigsten Preis der 30 Tage vor der Reduzierung",
+   "gilt_bis": "09.12.2026",
+   "kurz": "Notationsprogramm mit unbegrenzt gültiger Lizenz zum etwa halben bisherigen Preis, Lieferung per E-Mail.",
+   "quelle": "https://tonstudio-wissen.de/steinberg-sale-2026-50-rabatt/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/b78c0c9aa8.webp",
+   "neu_seit": "2026-12-01T19:06",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -7658,6 +7834,28 @@
    "preis_geprueft": "2026-12-02T03:00",
    "bild": "bilder/ca4f543f83.webp",
    "neu_seit": "2026-11-27T13:33",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Reason Studios Reason 14 (Musikproduktions-Software, Dauerlizenz, Download)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Thomann",
+   "link": "https://www.thomann.de/de/reason_studios_reason_14.htm",
+   "preis_jetzt": 149.0,
+   "preis_vorher": 269.0,
+   "rabatt_prozent": 45,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; 269 € ist der reguläre Preis im Herstellershop, der selbst gerade reduziert 179 € verlangt (Thomann liegt rund 17 % darunter)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Die Dauerlizenz kostet als Download 149 € und damit weniger als im derzeit reduzierten Herstellershop.",
+   "quelle": "https://www.reasonstudios.com/shop",
+   "aktion": "",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "bilder/5f5ee06e1d.webp",
+   "neu_seit": "2026-12-01T16:04",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -16656,6 +16854,28 @@
    "preis_geprueft": "2026-12-02T03:00",
    "bild": "bilder/905d0e9c38.webp",
    "neu_seit": "2026-11-29T07:05",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "ViewSonic VA3208-4K-HD, 31,5 Zoll 4K-Monitor (VA, 60 Hz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "notebooksbilliger",
+   "link": "https://www.notebooksbilliger.de/viewsonic+va3208+4k+hd+monitor+858745",
+   "preis_jetzt": 204.99,
+   "preis_vorher": 273.31,
+   "rabatt_prozent": 25,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; laut heise-Preisvergleich vom 01.12. bei anderen Händlern 273,31 € und 279,00 € (Conrad), derselbe Händler verlangt über eBay aber nur 224,99 €",
+   "gilt_bis": "06.12.2026",
+   "kurz": "Großer 4K-Büromonitor für 199 € plus 5,99 € Versand; gegenüber dem eBay-Angebot desselben Händlers ist der Vorteil allerdings kleiner.",
+   "quelle": "https://winfuture.de/special/notebooksbilliger/angebote",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-01T13:04",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -27418,6 +27638,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Seasonic G12 GM-850, 850-W-Netzteil (80 Plus Gold, teilmodular)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "notebooksbilliger",
+   "link": "https://www.notebooksbilliger.de/seasonic+g12+gm+850+pc+netzteil+863588",
+   "preis_jetzt": 85.89,
+   "preis_vorher": 100.99,
+   "rabatt_prozent": 15,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; laut heise-Preisvergleich vom 01.12. liegt das nächste Angebot bei 100,99 €, Galaxus bei 105,87 €",
+   "gilt_bis": "06.12.2026",
+   "kurz": "850-W-Netzteil mit 5 Jahren Garantie deutlich unter den anderen Angeboten, mit 5,99 € Versand 85,89 € (je nach Zahlart).",
+   "quelle": "https://winfuture.de/special/notebooksbilliger/angebote",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-01T13:04",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "HP EliteDisplay E27d G4, 27 Zoll QHD Docking-Monitor mit Webcam (refurbished, Exzellent)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -36994,29 +37236,29 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2939,
+ "bisher_gezeigt": 2950,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 469
+   "anzahl": 470
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 479
+   "anzahl": 481
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 315
+   "anzahl": 323
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 266,
+   "anzahl": 277,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -37026,7 +37268,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 108
+     "anzahl": 110
     },
     {
      "name": "TV & Heimkino",
@@ -37051,7 +37293,7 @@
     {
      "name": "Software",
      "kurz": "software",
-     "anzahl": 7
+     "anzahl": 16
     }
    ]
   },
