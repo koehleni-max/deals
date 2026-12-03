@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-03T03:00",
- "fingerabdruck": "4e389d2eba8819bb",
+ "fingerabdruck": "0581c5351d3df428",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -28854,29 +28854,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "SteelSeries Aerox 5 Gaming-Maus (kabelgebunden), mattschwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_steelseries-aerox-5-gaming-maus-mattschwarz-2805949.html",
-   "preis_jetzt": 43.98,
-   "preis_vorher": 55.99,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Geizhals-Stand von Mitte Oktober ab 55,99 €; aktuell Saturn 44,99 €, Galaxus 72,90 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Leichte Gaming-Maus rund 30 % unter dem Oktoberpreis.",
-   "quelle": "https://geizhals.de/steelseries-aerox-5-schwarz-62401-a2713323.html",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:02",
-   "bild": "",
-   "neu_seit": "2026-11-28T22:08",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Die Insel der Mookies (Kinderspiel des Jahres 2026)",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -33912,9 +33889,32 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Fiskars PowerGear X Bypass-Astschere LX98, 80 cm",
+   "kategorie": "Sonstiges",
+   "abteilung": "Werkzeug & Baumarkt",
+   "unterkategorie": "Garten",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B017D2JA6W",
+   "preis_jetzt": 54.99,
+   "preis_vorher": 68.89,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Vergleichspreis laut MonsterDealz (19.11.); Shopseite nicht abrufbar",
+   "gilt_bis": "unbekannt",
+   "kurz": "Lange Astschere rund 14 € günstiger; aktuellen Preis vor dem Kauf prüfen.",
+   "quelle": "MonsterDealz",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:50",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2949,
+ "bisher_gezeigt": 2947,
  "stufen": [
   {
    "kurz": "15-25",
