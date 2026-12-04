@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "eae37235afa368cd",
+ "fingerabdruck": "f477e56e98adc6c1",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3808,28 +3808,6 @@
    "preis_geprueft": "2026-11-29T15:44",
    "bild": "bilder/128edd5cf2.webp",
    "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Whiskas Junior Gratisprobe (Katzenfutter)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Whiskas",
-   "link": "https://dealdoktor.de/user-deals/whiskas-junior-gratis-probe-anfordern",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Gratisprobe ohne Verkaufspreis",
-   "gilt_bis": "31.12.2026, solange Vorrat",
-   "kurz": "Futterprobe für junge Katzen, eine pro Haushalt; Verfügbarkeit nicht bestätigt.",
-   "quelle": "DealDoktor",
-   "aktion": "",
-   "preis_geprueft": "2026-11-27T21:47",
-   "bild": "bilder/19b70355c5.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -32616,7 +32594,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2954,
+ "bisher_gezeigt": 2953,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32631,7 +32609,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 272
+   "anzahl": 271
   }
  ],
  "abteilungen": [
@@ -32680,7 +32658,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 177,
+   "anzahl": 176,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -32690,7 +32668,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 50
+     "anzahl": 49
     },
     {
      "name": "Zu verschenken",
