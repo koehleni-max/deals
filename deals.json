@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "178f09e6714bd833",
+ "fingerabdruck": "8274d4f638480ebd",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -20444,28 +20444,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Dreame X60 Pro Ultra Complete Saug- und Wischroboter",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "MediaMarkt",
-   "link": "https://pvn.mediamarkt.de/trck/eclick/0e7beb560f76d9473f19e6417fa167ef",
-   "preis_jetzt": 899.0,
-   "preis_vorher": 1099.0,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Bestenliste (27.11.2026): Vergleich mit dem Preis der letzten drei Monate, 200 € unter dem Vorabpreis; mydealz nennt Amazon 899 € statt 1.116,57 € (nächstbester Preis)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Der Preis liegt unter dem Niveau der letzten Monate und deutlich unter dem nächstbesten Shop.",
-   "quelle": "heise-Bestenliste Saugroboter (27.11.2026); mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T10:10",
-   "bild": "bilder/ea7a2baf94.webp",
-   "neu_seit": "2026-11-27T09:30",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Einhell PXC Starter-Kit 18 V 2,5 Ah Akku mit Ladegerät",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -32968,12 +32946,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2971,
+ "bisher_gezeigt": 2970,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 412
+   "anzahl": 411
   },
   {
    "kurz": "25-50",
@@ -33113,7 +33091,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 85,
+   "anzahl": 84,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -33123,7 +33101,7 @@
     {
      "name": "Haushaltsgeräte",
      "kurz": "haushaltsgeraete",
-     "anzahl": 17
+     "anzahl": 16
     },
     {
      "name": "Wohnen",
