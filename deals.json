@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "f9290ad733f6d33e",
+ "fingerabdruck": "c0ce161d45142124",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3830,28 +3830,6 @@
    "preis_geprueft": "2026-11-27T21:47",
    "bild": "bilder/19b70355c5.webp",
    "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "WRC Generations (PC, Prime Gaming, Epic-Code)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Amazon Prime Gaming",
-   "link": "https://amazongamestudios.com/en-us/news/articles/luna-november-2026",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 39.99,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - regulärer Steam-Preis, kein Verlauf geprüft; bei Steam derzeit im Angebot für 9,99 €",
-   "gilt_bis": "09.12.2026",
-   "kurz": "Rallye-Spiel zum Behalten, nur mit Prime-Mitgliedschaft; Einlösen über die Claim-Seite von Amazon Luna.",
-   "quelle": "Amazon Game Studios (Monatsliste), nerdzap.com",
-   "aktion": "leer",
-   "preis_geprueft": "2026-11-27T11:05",
-   "bild": "bilder/0a4c2cc4e0.webp",
-   "neu_seit": "2026-11-27T10:09",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -32836,7 +32814,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2965,
+ "bisher_gezeigt": 2964,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32851,7 +32829,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 273
+   "anzahl": 272
   }
  ],
  "abteilungen": [
@@ -32900,12 +32878,12 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 178,
+   "anzahl": 177,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
      "kurz": "gratis-spiele-apps",
-     "anzahl": 9
+     "anzahl": 8
     },
     {
      "name": "Gratisproben & Freebies",
