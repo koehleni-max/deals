@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "8024886ac21bae1b",
+ "fingerabdruck": "a76f2453463e6d39",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8890,28 +8890,6 @@
    "preis_geprueft": "2026-11-29T11:55",
    "bild": "bilder/9ecc299c17.webp",
    "neu_seit": "2026-11-27T13:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Corsair MP700 PRO 4 TB SSD (PCIe 5.0, TLC, mit Lüfter-Kühler)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://preisvergleich.heise.de/corsair-force-series-mp700-pro-4tb-cssd-f4000gbmp700pro-a3145223.html",
-   "preis_jetzt": 506.18,
-   "preis_vorher": 787.0,
-   "rabatt_prozent": 36,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; heise heute: nächstes Angebot 787 €, mydealz-Vergleichspreis 828,56 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "4-TB-PCIe-5.0-SSD mit TLC-Speicher weit unter dem Marktpreis, noch einmal 50 € günstiger als der Deal letzte Woche.",
-   "quelle": "mydealz-Magazin Gaming-PC; Preis und Datenblatt über heise-Preisvergleich bestätigt",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T18:17",
-   "bild": "bilder/2d1d446ee6.webp",
-   "neu_seit": "2026-11-27T09:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32682,7 +32660,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2957,
+ "bisher_gezeigt": 2956,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32692,7 +32670,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 389
+   "anzahl": 388
   },
   {
    "kurz": "ueber-50",
@@ -32704,7 +32682,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 267,
+   "anzahl": 266,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -32714,7 +32692,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 113
+     "anzahl": 112
     },
     {
      "name": "TV & Heimkino",
