@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "16381af6b52befc8",
+ "fingerabdruck": "49b42f7d0b33ce3a",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7328,28 +7328,6 @@
    "preis_geprueft": "2026-11-27T16:17",
    "bild": "bilder/8baffa15ac.webp",
    "neu_seit": "2026-11-27T12:47",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "adidas Superstar EG4957 schwarz (wenige Größen)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Outlet46",
-   "link": "https://schnaeppchenfuchs.com/angebote/adidas-originals-superstar",
-   "preis_jetzt": 46.98,
-   "preis_vorher": 79.95,
-   "rabatt_prozent": 41,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Preisvergleich laut Schnäppchenfuchs; Shopseite nicht geprüft",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Klassiker inklusive 6,99 € Versand, nur noch Größen 37⅓ bis 38⅔.",
-   "quelle": "Schnäppchenfuchs",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T15:25",
-   "bild": "bilder/8818116028.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -18922,28 +18900,6 @@
    "preis_geprueft": "2026-11-29T07:39",
    "bild": "bilder/e44c41c4f9.webp",
    "neu_seit": "2026-11-27T09:10",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Garmin Venu 3 GPS-Sportuhr, Slate/Black",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "MediaMarkt",
-   "link": "https://pvn.mediamarkt.de/trck/eclick/0e7beb560f76d9473cb14d2c3d9ce00b",
-   "preis_jetzt": 249.0,
-   "preis_vorher": 312.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - heise nennt 312 € statt 249 € ohne klare Vergleichsbasis; Händler aus dem Angebotslink abgeleitet, Shopseite und Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Fitness-Smartwatch mit GPS rund ein Fünftel unter dem Vergleichspreis.",
-   "quelle": "https://www.heise.de/bestenlisten/deals/20-prozent-rabatt-auf-garmin-black-friday-deals-zu-wearables-und-smartphones/770",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T15:25",
-   "bild": "bilder/c3ab1549ff.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -32770,17 +32726,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2962,
+ "bisher_gezeigt": 2960,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 408
+   "anzahl": 407
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 391
+   "anzahl": 390
   },
   {
    "kurz": "ueber-50",
@@ -32976,7 +32932,7 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 101,
+   "anzahl": 100,
    "unter": [
     {
      "name": "Fahrrad",
@@ -32986,7 +32942,7 @@
     {
      "name": "Fitness & Gym",
      "kurz": "fitness-gym",
-     "anzahl": 28
+     "anzahl": 27
     },
     {
      "name": "Outdoor",
@@ -32998,12 +32954,12 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 132,
+   "anzahl": 131,
    "unter": [
     {
      "name": "Schuhe",
      "kurz": "schuhe",
-     "anzahl": 59
+     "anzahl": 58
     },
     {
      "name": "Uhren & Accessoires",
