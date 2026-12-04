@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "9c2737489829cf92",
+ "fingerabdruck": "bb1cd75450c77f26",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -23478,28 +23478,6 @@
    "neu_seit": "2026-11-28T07:07",
    "stufe": "15-25",
    "versand_offen": null
-  },
-  {
-   "titel": "Philips Sonicare 4100 HX4042/46 Schallzahnbürste",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Körperpflege",
-   "shop": "Amazon",
-   "link": "https://testbericht.de/produkte/philips-sonicare-4100-hx4042-46",
-   "preis_jetzt": 55.3,
-   "preis_vorher": 65.29,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - testbericht.de-Preisverlauf 30 Tage (Stand 27.11.2026, 09:09): Tiefst 54,60 € (24.11.), Höchst 69,99 € (28.10.), Schnitt 65,29 €; Amazon 55,30 € inkl. Versand",
-   "gilt_bis": "unbekannt",
-   "kurz": "Schallzahnbürste rund 15 % unter dem 30-Tage-Schnitt, knapp über dem Tiefstpreis der letzten Woche, Versand kostenfrei.",
-   "quelle": "testbericht.de (Preisverlauf)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T17:47",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:04",
-   "stufe": "15-25",
-   "versand_offen": null
   }
  ],
  "abgelaufen": [
@@ -32704,12 +32682,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2959,
+ "bisher_gezeigt": 2958,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 407
+   "anzahl": 406
   },
   {
    "kurz": "25-50",
@@ -32964,12 +32942,12 @@
   {
    "name": "Drogerie & Gesundheit",
    "kurz": "drogerie",
-   "anzahl": 40,
+   "anzahl": 39,
    "unter": [
     {
      "name": "Körperpflege",
      "kurz": "koerperpflege",
-     "anzahl": 27
+     "anzahl": 26
     },
     {
      "name": "Gesundheit",
