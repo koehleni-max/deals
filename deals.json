@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "c0ce161d45142124",
+ "fingerabdruck": "16381af6b52befc8",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14592,28 +14592,6 @@
    "versand_offen": null
   },
   {
-   "titel": "soundcore AeroFit Pro Open-Ear-Kopfhörer",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0CCRSQG8K",
-   "preis_jetzt": 49.99,
-   "preis_vorher": 67.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - dealdoktor nennt 67 € im Preisvergleich (Stand 20.11.); Amazon-Seite nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Offene Kopfhörer ein Viertel unter dem Vergleichspreis.",
-   "quelle": "dealdoktor",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T13:55",
-   "bild": "bilder/2ecbec28a2.webp",
-   "neu_seit": "2026-11-27T12:53",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Saros (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -23586,28 +23564,6 @@
    "preis_geprueft": "2026-11-27T17:47",
    "bild": "",
    "neu_seit": "2026-11-27T09:04",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Call of Duty: Modern Warfare 4 Steelbook (PS5), Abholpreis",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "MediaMarkt",
-   "link": "https://mydealz.de/deals/call-of-duty-modern-warfare-4-steelbook-edition-playstation-5-2881893",
-   "preis_jetzt": 54.98,
-   "preis_vorher": 64.94,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleichspreis laut mydealz; Shopseite nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Bei Abholung im Markt rund 15 € günstiger; mit Versand kommen 4,99 € dazu.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T13:55",
-   "bild": "bilder/f7c6a35ef1.webp",
-   "neu_seit": "2026-11-27T08:39",
    "stufe": "15-25",
    "versand_offen": null
   }
@@ -32814,17 +32770,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2964,
+ "bisher_gezeigt": 2962,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 409
+   "anzahl": 408
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 392
+   "anzahl": 391
   },
   {
    "kurz": "ueber-50",
@@ -32836,7 +32792,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 268,
+   "anzahl": 267,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -32856,7 +32812,7 @@
     {
      "name": "Audio & Kopfhörer",
      "kurz": "audio-kopfhoerer",
-     "anzahl": 74
+     "anzahl": 73
     },
     {
      "name": "Smart Home",
@@ -32927,7 +32883,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 50,
+   "anzahl": 49,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -32937,7 +32893,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 25
+     "anzahl": 24
     },
     {
      "name": "Xbox",
