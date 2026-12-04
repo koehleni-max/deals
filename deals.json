@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-03T03:00",
- "fingerabdruck": "1192f9f89f0c3c6c",
+ "stand": "2026-12-04T03:00",
+ "fingerabdruck": "178f09e6714bd833",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -5128,28 +5128,6 @@
    "preis_geprueft": "2026-12-01T10:02",
    "bild": "bilder/c507ac1014.webp",
    "neu_seit": "2026-11-27T09:11",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Liebeskind Berlin Uhr (Damen)",
-   "kategorie": "Kleidung/Accessoires",
-   "abteilung": "Mode",
-   "unterkategorie": "Uhren & Accessoires",
-   "shop": "About You",
-   "link": "https://aboutyou.de/c/frauen/black-friday-341495",
-   "preis_jetzt": 67.96,
-   "preis_vorher": 169.9,
-   "rabatt_prozent": 60,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "ungeprüft (umstritten, wie beim JDY-Kleid)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ohne Modellnummer ist kein Marktvergleich möglich.",
-   "quelle": "",
-   "aktion": "",
-   "preis_geprueft": "2026-11-27T07:03",
-   "bild": "",
-   "neu_seit": "2026-11-27T06:30",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -32990,7 +32968,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2972,
+ "bisher_gezeigt": 2971,
  "stufen": [
   {
    "kurz": "15-25",
@@ -33005,7 +32983,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 275
+   "anzahl": 274
   }
  ],
  "abteilungen": [
@@ -33218,7 +33196,7 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 133,
+   "anzahl": 132,
    "unter": [
     {
      "name": "Schuhe",
@@ -33228,7 +33206,7 @@
     {
      "name": "Uhren & Accessoires",
      "kurz": "uhren-accessoires",
-     "anzahl": 11
+     "anzahl": 10
     },
     {
      "name": "Damen",
