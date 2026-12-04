@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "f477e56e98adc6c1",
+ "fingerabdruck": "7c0daae8c8bb5465",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2531,28 +2531,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-01T14:00",
    "bild": "bilder/a613a950bc.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "World of Warships Black-Friday-Paket für neue Spieler",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "World of Warships",
-   "link": "https://gamerpower.com/world-of-warships-black-friday-giveaway",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Spielinhalte ohne Preisverlauf; Wertangabe von etwa 300 US-Dollar nicht prüfbar",
-   "gilt_bis": "04.12.2026",
-   "kurz": "Premiumschiff, Premiumzeit und Container für neu registrierte Spieler.",
-   "quelle": "GamerPower",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:31",
-   "bild": "bilder/6f937bca10.webp",
    "neu_seit": "2026-11-27T10:43",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -11200,28 +11178,6 @@
    "preis_geprueft": "2026-12-01T10:02",
    "bild": "bilder/af9cf4e9d7.webp",
    "neu_seit": "2026-11-27T09:32",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Slagharen Saisonpass Platinum 2027 (Niederlande)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Erlebnisse & Tickets",
-   "shop": "Slagharen",
-   "link": "https://slagharen.com/de/black-friday",
-   "preis_jetzt": 82.53,
-   "preis_vorher": 117.9,
-   "rabatt_prozent": 30,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf; Vergleich mit dem regulären Preis des Anbieters",
-   "gilt_bis": "04.12.2026",
-   "kurz": "30 % auf den größten Saisonpass, gültig bis 09.01.2028.",
-   "quelle": "Anbieterseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:02",
-   "bild": "bilder/f70a005ecf.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -26476,6 +26432,29 @@
    "grund": "Preis gestiegen"
   },
   {
+   "titel": "World of Warships Black-Friday-Paket für neue Spieler",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Spiele & Apps",
+   "shop": "World of Warships",
+   "link": "https://gamerpower.com/world-of-warships-black-friday-giveaway",
+   "preis_jetzt": 0.0,
+   "preis_vorher": null,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Spielinhalte ohne Preisverlauf; Wertangabe von etwa 300 US-Dollar nicht prüfbar",
+   "gilt_bis": "04.12.2026",
+   "kurz": "Premiumschiff, Premiumzeit und Container für neu registrierte Spieler.",
+   "quelle": "GamerPower",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T13:31",
+   "bild": "",
+   "neu_seit": "2026-11-27T10:43",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Finnlines große Minikreuzfahrt nach Helsinki: 2 reisen, 1 zahlt (A4-Außenkabine)",
    "kategorie": "Sonstiges",
    "abteilung": "Reisen",
@@ -28475,6 +28454,29 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Slagharen Saisonpass Platinum 2027 (Niederlande)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Erlebnisse & Tickets",
+   "shop": "Slagharen",
+   "link": "https://slagharen.com/de/black-friday",
+   "preis_jetzt": 82.53,
+   "preis_vorher": 117.9,
+   "rabatt_prozent": 30,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf; Vergleich mit dem regulären Preis des Anbieters",
+   "gilt_bis": "04.12.2026",
+   "kurz": "30 % auf den größten Saisonpass, gültig bis 09.01.2028.",
+   "quelle": "Anbieterseite",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T10:02",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   },
   {
    "titel": "Karl Kani 89 Moc Toe Herrenschuh beige",
@@ -32546,52 +32548,6 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Spiel Future Energy",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Spielzeug",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0CBCQVF67",
-   "preis_jetzt": 23.99,
-   "preis_vorher": 49.99,
-   "rabatt_prozent": 52,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - boardgamez.de: üblich etwa 49,99 €",
-   "gilt_bis": "30.11.2026 oder solange Vorrat",
-   "kurz": "Etwa halber Preis; Preis und Versand vor dem Kauf prüfen.",
-   "quelle": "boardgamez.de; Amazon-Seite nicht abrufbar, Preis nicht selbst geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Brettspiel Betrayal at Baldur's Gate",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Spielzeug",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0FNY148XP",
-   "preis_jetzt": 21.99,
-   "preis_vorher": 39.95,
-   "rabatt_prozent": 45,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - boardgamez.de: üblich etwa 39,95 €",
-   "gilt_bis": "30.11.2026 oder solange Vorrat",
-   "kurz": "Abenteuerspiel deutlich unter üblich; Preis und Versand vor dem Kauf prüfen.",
-   "quelle": "boardgamez.de; Amazon-Seite nicht abrufbar, Preis nicht selbst geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
  "bisher_gezeigt": 2953,
@@ -32604,12 +32560,12 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 388
+   "anzahl": 387
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 271
+   "anzahl": 270
   }
  ],
  "abteilungen": [
@@ -32658,12 +32614,12 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 176,
+   "anzahl": 175,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
      "kurz": "gratis-spiele-apps",
-     "anzahl": 8
+     "anzahl": 7
     },
     {
      "name": "Gratisproben & Freebies",
@@ -32871,17 +32827,12 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 106,
+   "anzahl": 105,
    "unter": [
     {
      "name": "Spielzeug",
      "kurz": "spielzeug",
      "anzahl": 73
-    },
-    {
-     "name": "Erlebnisse & Tickets",
-     "kurz": "erlebnisse-tickets",
-     "anzahl": 1
     },
     {
      "name": "Bücher & Filme",
