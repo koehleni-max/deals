@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "49b42f7d0b33ce3a",
+ "fingerabdruck": "9c2737489829cf92",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7306,28 +7306,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/c8cb21fde3.webp",
    "neu_seit": "2026-11-27T12:38",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "TOM TAILOR Basic Piqué-Poloshirt (Herren)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Herren",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0FFVTNYF5",
-   "preis_jetzt": 9.45,
-   "preis_vorher": 15.89,
-   "rabatt_prozent": 41,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; günstigster anderer Shop laut idealo 15,89 € (via Snipz)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Poloshirt für unter 10 €, ausgewählte Größen und Farben.",
-   "quelle": "Snipz (27.11.)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T16:17",
-   "bild": "bilder/8baffa15ac.webp",
-   "neu_seit": "2026-11-27T12:47",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32726,7 +32704,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2960,
+ "bisher_gezeigt": 2959,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32736,7 +32714,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 390
+   "anzahl": 389
   },
   {
    "kurz": "ueber-50",
@@ -32954,7 +32932,7 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 131,
+   "anzahl": 130,
    "unter": [
     {
      "name": "Schuhe",
@@ -32974,7 +32952,7 @@
     {
      "name": "Herren",
      "kurz": "herren",
-     "anzahl": 52
+     "anzahl": 51
     },
     {
      "name": "Kinder",
