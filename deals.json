@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04T03:00",
- "fingerabdruck": "a76f2453463e6d39",
+ "fingerabdruck": "8109c998e65c7077",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -21742,28 +21742,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Oral-B iO Aufsteckbürsten Sanfte Reinigung, 10er (Spar-Abo)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Körperpflege",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0FNLWV3MC",
-   "preis_jetzt": 39.15,
-   "preis_vorher": 47.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf eingesehen; idealo-Vergleich laut Schnäppchenfuchs 47 €; Shopseite nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 3,70 € je Originalbürste, Preis nur im kündbaren Spar-Abo.",
-   "quelle": "https://schnaeppchenfuchs.com/angebote/amazon-black-friday-angebote",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-27T20:15",
-   "bild": "bilder/b2d8fce525.webp",
-   "neu_seit": "2026-11-27T08:46",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Ghost of Yōtei (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -32660,12 +32638,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2956,
+ "bisher_gezeigt": 2955,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 406
+   "anzahl": 405
   },
   {
    "kurz": "25-50",
@@ -32920,12 +32898,12 @@
   {
    "name": "Drogerie & Gesundheit",
    "kurz": "drogerie",
-   "anzahl": 39,
+   "anzahl": 38,
    "unter": [
     {
      "name": "Körperpflege",
      "kurz": "koerperpflege",
-     "anzahl": 26
+     "anzahl": 25
     },
     {
      "name": "Gesundheit",
