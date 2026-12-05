@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-05T03:00",
- "fingerabdruck": "678a44a1a7af4f9d",
+ "fingerabdruck": "c5ed6860ea036909",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14500,28 +14500,6 @@
    "preis_geprueft": "2026-11-29T19:17",
    "bild": "bilder/02e5c16b79.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Interrail Global Pass, 4 Reisetage in 1 Monat, Erwachsene 2. Klasse",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Bahn & Bus",
-   "shop": "Interrail",
-   "link": "https://interrail.com/de/interrail-passes/global-pass",
-   "preis_jetzt": 212.0,
-   "preis_vorher": 283.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlaufstool; bahndampf nennt 283 € als regulären Preis",
-   "gilt_bis": "15.12.2026",
-   "kurz": "Winteraktion für Reisende von 28 bis 59 Jahren, Aktivierung innerhalb von 11 Monaten, Erstattung nur 7 Tage lang.",
-   "quelle": "bahndampf, travel-dealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T22:17",
-   "bild": "bilder/1064cc03ee.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32616,7 +32594,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2979,
+ "bisher_gezeigt": 2978,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32626,7 +32604,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 391
+   "anzahl": 390
   },
   {
    "kurz": "ueber-50",
@@ -32910,12 +32888,12 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 29,
+   "anzahl": 28,
    "unter": [
     {
      "name": "Bahn & Bus",
      "kurz": "bahn-bus",
-     "anzahl": 4
+     "anzahl": 3
     },
     {
      "name": "Urlaub & Hotel",
