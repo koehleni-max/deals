@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-05T03:00",
- "fingerabdruck": "3edaea51c6c97bcc",
+ "fingerabdruck": "678a44a1a7af4f9d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -4842,28 +4842,6 @@
    "preis_geprueft": "2026-12-01T13:31",
    "bild": "bilder/8e20ee2bf2.webp",
    "neu_seit": "2026-11-27T11:59",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Klarmobil Allnet-Flat 100 GB 5G (o2-Netz), Online-Aktion",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "Klarmobil (o2-Netz, Online-Aktion)",
-   "link": "https://teltarif.de/a/klarmobil/allnet-flat-5g-100gb-o2.html",
-   "preis_jetzt": 14.99,
-   "preis_vorher": 39.99,
-   "rabatt_prozent": 63,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - teltarif-Tarifseite: 39,99 € seit 03.07.2025, bis heute ohne Änderung. Aktion: 25 € monatlich weniger für 24 Monate, nur Neukunden online.",
-   "gilt_bis": "unbekannt",
-   "kurz": "100 GB 5G im o2-Netz für 14,99 € im Monat über 24 Monate; Anschlussgebühr 19,99 € entfällt.",
-   "quelle": "teltarif.de (Tarifseite Klarmobil 100 GB o2)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T18:07",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:25",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -32638,7 +32616,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2980,
+ "bisher_gezeigt": 2979,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32653,7 +32631,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 270
+   "anzahl": 269
   }
  ],
  "abteilungen": [
@@ -32729,7 +32707,7 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 62,
+   "anzahl": 61,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -32739,7 +32717,7 @@
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 44
+     "anzahl": 43
     },
     {
      "name": "Internet & DSL",
