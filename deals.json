@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-05T03:00",
- "fingerabdruck": "e62c2a05d47ab991",
+ "fingerabdruck": "ba751d989ce60e3c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3367,28 +3367,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-01T11:00",
    "bild": "bilder/91a97842da.webp",
-   "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Gratis Nikolausdeko aus LEGO basteln bei Smyths Toys (05.12.)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Smyths Toys (Filialen)",
-   "link": "https://dealdoktor.de/user-deals/smyths-toys-bau-dir-deine-gratis-nikolausdeko",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Mitmachaktion ohne Verkaufspreis",
-   "gilt_bis": "05.12.2026",
-   "kurz": "Von 11 bis 17 Uhr in den Filialen basteln und das Ergebnis kostenlos mitnehmen.",
-   "quelle": "DealDoktor",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T11:00",
-   "bild": "bilder/f909b8d2ab.webp",
    "neu_seit": "2026-11-27T09:57",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -27788,6 +27766,29 @@
    "grund": "Aktion beendet"
   },
   {
+   "titel": "Gratis Nikolausdeko aus LEGO basteln bei Smyths Toys (05.12.)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratisproben & Freebies",
+   "shop": "Smyths Toys (Filialen)",
+   "link": "https://dealdoktor.de/user-deals/smyths-toys-bau-dir-deine-gratis-nikolausdeko",
+   "preis_jetzt": 0.0,
+   "preis_vorher": null,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Mitmachaktion ohne Verkaufspreis",
+   "gilt_bis": "05.12.2026",
+   "kurz": "Von 11 bis 17 Uhr in den Filialen basteln und das Ergebnis kostenlos mitnehmen.",
+   "quelle": "DealDoktor",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T11:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Nikolausstiefel bei OBI gratis befüllen lassen",
    "kategorie": "Sonstiges",
    "abteilung": "Gratis & zu verschenken",
@@ -32547,29 +32548,6 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Cube Stereo ONE55 C:62 TM 29 (Fully, Gr. S–XL)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fahrrad",
-   "shop": "Fahrrad XXL",
-   "link": "https://fahrrad-xxl.de/cube-stereo-one55-c-62-tm-29-m000080660",
-   "preis_jetzt": 3039.98,
-   "preis_vorher": 4568.26,
-   "rabatt_prozent": 33,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - pedali.de: Streichpreis 4.568,26 € (-34 %), Tiefstpreis 6 Monate heute (Modell 2024)",
-   "gilt_bis": "30.11.2026, solange Vorrat",
-   "kurz": "Fully-MTB rund 34 % unter dem Streichpreis laut Preisverlauf; die Shop-UVP von 5.499 € wird nicht als Basis verwendet.",
-   "quelle": "fahrrad-xxl.de Black-Friday-Seite und pedali.de Preisverlauf; Shopseite nicht direkt geöffnet",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:26",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
  "bisher_gezeigt": 2977,
@@ -32587,7 +32565,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 269
+   "anzahl": 268
   }
  ],
  "abteilungen": [
@@ -32636,7 +32614,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 172,
+   "anzahl": 171,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -32646,7 +32624,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 49
+     "anzahl": 48
     },
     {
      "name": "Zu verschenken",
