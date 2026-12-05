@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-05T03:00",
- "fingerabdruck": "2418377e4d1f2e6f",
+ "fingerabdruck": "3edaea51c6c97bcc",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14548,28 +14548,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Star Wars: Galactic Racer (PS5)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "Amazon (auch MediaMarkt bei Abholung)",
-   "link": "https://mydealz.de/deals/star-wars-galactic-racer-playstation-5-xbox-series-x-fur-4299eur-amazon-prime-media-markt-abholung-2882281",
-   "preis_jetzt": 42.99,
-   "preis_vorher": 56.99,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf eingesehen; Vergleichspreis 56,99 € laut mydealz; Shopseite nicht selbst geöffnet",
-   "gilt_bis": "unbekannt",
-   "kurz": "Aktuelles Rennspiel ein Viertel unter dem Vergleichspreis.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T11:42",
-   "bild": "bilder/077e306b25.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Saros (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -20312,28 +20290,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Siemens EQ.600 iAroma TP605EM3 Kaffeevollautomat Edelstahl",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Küchengeräte",
-   "shop": "Amazon",
-   "link": "https://geizhals.de/siemens-eq-600-tp605em3-iaroma-edelstahl-a3969706.html",
-   "preis_jetzt": 777.0,
-   "preis_vorher": 949.0,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf einsehbar; OTTO, Baur und Quelle verlangen 949 €, heise nennt sogar 1.188 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 170 € günstiger als bei anderen großen Händlern.",
-   "quelle": "smarthomeassistent.de (Preisstand 27.11. 10:17), geizhals.de, heise.de (Shopseite nicht geprüft)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T11:42",
-   "bild": "bilder/b30fc94963.webp",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Einhell PXC Starter-Kit 18 V 2,5 Ah Akku mit Ladegerät",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -23476,28 +23432,6 @@
    "preis_geprueft": "2026-11-30T22:26",
    "bild": "bilder/43919310d9.webp",
    "neu_seit": "2026-11-28T10:08",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Fairphone (Gen. 6), 8/256 GB, Horizon Black",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Smartphones & Tablets",
-   "shop": "computeruniverse",
-   "link": "https://computeruniverse.net/de/p/A429-015",
-   "preis_jetzt": 459.0,
-   "preis_vorher": 542.96,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - DealToro/Geizhals: 30-Tage-Median 542,96 €, 459 € nahe am bisherigen Tief",
-   "gilt_bis": "unbekannt",
-   "kurz": "Reparierbares Smartphone mit Wechselakku; Versandkosten wurden auf der Shopseite nicht ausgewiesen und sind im Warenkorb zu prüfen.",
-   "quelle": "https://www.dealtoro.de/deal/4347364-fairphone-gen-6-horizon-black-3523215/",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T11:42",
-   "bild": "bilder/d4f90a023e.webp",
-   "neu_seit": "2026-11-28T07:07",
    "stufe": "15-25",
    "versand_offen": null
   }
@@ -32704,17 +32638,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2983,
+ "bisher_gezeigt": 2980,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 406
+   "anzahl": 404
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 392
+   "anzahl": 391
   },
   {
    "kurz": "ueber-50",
@@ -32726,12 +32660,12 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 291,
+   "anzahl": 290,
    "unter": [
     {
      "name": "Smartphones & Tablets",
      "kurz": "smartphones-tablets",
-     "anzahl": 18
+     "anzahl": 17
     },
     {
      "name": "Computer & Zubehör",
@@ -32817,7 +32751,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 47,
+   "anzahl": 46,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -32827,7 +32761,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 23
+     "anzahl": 22
     },
     {
      "name": "Xbox",
@@ -32849,12 +32783,12 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 80,
+   "anzahl": 79,
    "unter": [
     {
      "name": "Küchengeräte",
      "kurz": "kuechengeraete",
-     "anzahl": 36
+     "anzahl": 35
     },
     {
      "name": "Haushaltsgeräte",
