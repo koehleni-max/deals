@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-05T03:00",
- "fingerabdruck": "c5ed6860ea036909",
+ "fingerabdruck": "e62c2a05d47ab991",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -9572,28 +9572,6 @@
    "preis_geprueft": "2026-11-29T15:44",
    "bild": "bilder/66491dd1bc.webp",
    "neu_seit": "2026-11-27T10:07",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "SwitchBot K11+ Pro Saugroboter (Weiß)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0H7XCFZP8",
-   "preis_jetzt": 159.59,
-   "preis_vorher": 240.0,
-   "rabatt_prozent": 34,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Bestenliste (27.11.2026): Amazon-Vergleich über Keepa, letzte drei Monate",
-   "gilt_bis": "unbekannt",
-   "kurz": "Saugroboter mit Wischfunktion unter dem Vergleichspreis der letzten Monate; der 10-%-Coupon muss aktiviert werden.",
-   "quelle": "heise-Bestenliste Saugroboter (27.11.2026)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-28T22:54",
-   "bild": "bilder/1d3162966c.webp",
-   "neu_seit": "2026-11-27T09:30",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32594,7 +32572,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2978,
+ "bisher_gezeigt": 2977,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32604,7 +32582,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 390
+   "anzahl": 389
   },
   {
    "kurz": "ueber-50",
@@ -32739,7 +32717,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 79,
+   "anzahl": 78,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -32749,7 +32727,7 @@
     {
      "name": "Haushaltsgeräte",
      "kurz": "haushaltsgeraete",
-     "anzahl": 15
+     "anzahl": 14
     },
     {
      "name": "Wohnen",
