@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "338a22ace7ea5d34",
+ "fingerabdruck": "456eb2b7f234a2d1",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3854,28 +3854,6 @@
    "neu_seit": "2026-11-27T13:08",
    "stufe": "ueber-50",
    "versand_offen": true
-  },
-  {
-   "titel": "Adidas Power Rack",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Fitshop",
-   "link": "https://fitshop.de/adidas-power-rack-ad-adbe-10302",
-   "preis_jetzt": 67.45,
-   "preis_vorher": 375.0,
-   "rabatt_prozent": 82,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Shop-Angabe 30-Tage-Bestpreis 375,00 € (kein externer Preisverlauf geprüft)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rack mit Scheibenablage zum günstigen Preis, versandkostenfrei.",
-   "quelle": "Fitshop Produktseite",
-   "aktion": "",
-   "preis_geprueft": "2026-11-29T18:08",
-   "bild": "bilder/ccb59fa112.webp",
-   "neu_seit": "2026-11-27T13:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
   },
   {
    "titel": "Biomaris Probensets (nur 1,90 € Versand)",
@@ -32770,7 +32748,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3003,
+ "bisher_gezeigt": 3002,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32785,7 +32763,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 271
+   "anzahl": 270
   }
  ],
  "abteilungen": [
@@ -32976,7 +32954,7 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 84,
+   "anzahl": 83,
    "unter": [
     {
      "name": "Fahrrad",
@@ -32986,7 +32964,7 @@
     {
      "name": "Fitness & Gym",
      "kurz": "fitness-gym",
-     "anzahl": 12
+     "anzahl": 11
     },
     {
      "name": "Outdoor",
