@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "05de638aa168bdea",
+ "fingerabdruck": "82c34c47c0506935",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7222,28 +7222,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Hotel Walliserhof Bürserberg, 4 Nächte mit Halbpension und Skipass, pro Person",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "HolidayPirates Ski",
-   "link": "https://de.holidaypirates-ski.com/oesterreich/buerserberg_brandnertal/hotel_walliserhof/unterkunft.html",
-   "preis_jetzt": 451.0,
-   "preis_vorher": 774.0,
-   "rabatt_prozent": 42,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit Einzelbuchung: Hotel 638,50 € plus 3-Tage-Skipass 135 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Skiurlaub im Paket weit günstiger als einzeln gebucht; Ortstaxe extra, Ab-Preis je nach Termin und Zimmer.",
-   "quelle": "urlaubspiraten.de",
-   "aktion": "",
-   "preis_geprueft": "2026-11-29T07:39",
-   "bild": "bilder/1c1a6f43ac.webp",
-   "neu_seit": "2026-11-27T12:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Rotwild R.X735 Core 29 E-Mountainbike (Gr. M)",
    "kategorie": "Sonstiges",
    "abteilung": "Sport & Fahrrad",
@@ -12608,28 +12586,6 @@
    "preis_geprueft": "2026-11-29T11:15",
    "bild": "bilder/b2638af2bf.webp",
    "neu_seit": "2026-11-27T13:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Hotel Blue Bad Hofgastein, 4 Nächte mit Halbpension und Skipass, pro Person",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "HolidayPirates Ski",
-   "link": "https://de.holidaypirates-ski.com/oesterreich/bad_hofgastein/hotel_blue_bin_so_frei/unterkunft.html",
-   "preis_jetzt": 459.0,
-   "preis_vorher": 641.5,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit Einzelbuchung: Hotel 441,50 € plus 3-Tage-Skipass 200 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Paket kostet kaum mehr als das Hotel allein; Ortstaxe extra, Ab-Preis je nach Termin und Zimmer.",
-   "quelle": "urlaubspiraten.de",
-   "aktion": "",
-   "preis_geprueft": "2026-11-29T07:39",
-   "bild": "bilder/327e3b89f5.webp",
-   "neu_seit": "2026-11-27T12:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -19230,28 +19186,6 @@
    "preis_geprueft": "2026-11-29T11:55",
    "bild": "bilder/feb84f1c25.webp",
    "neu_seit": "2026-11-27T13:45",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Lenovo Yoga Slim 7i Aura Edition (83R00080GE, Notebook)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Cyberport",
-   "link": "https://mydealz.de/visit/magazine/2876928",
-   "preis_jetzt": 799.0,
-   "preis_vorher": 998.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich: anderer Shop 998 € (mydealz-Vergleich). Preis gilt mit PayPal-Code (Aktion), Code vorab prüfen.",
-   "gilt_bis": "unbekannt",
-   "kurz": "Notebook 22 % unter Vergleichspreis; Speicher fest verlötet, maximal 16 GB.",
-   "quelle": "mydealz-Laptop-Übersicht vom 27.11.2026 (Deal-Link auf Cyberport); Vergleich laut mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T07:39",
-   "bild": "bilder/e44c41c4f9.webp",
-   "neu_seit": "2026-11-27T09:10",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -33144,17 +33078,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3020,
+ "bisher_gezeigt": 3017,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 408
+   "anzahl": 407
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 409
+   "anzahl": 407
   },
   {
    "kurz": "ueber-50",
@@ -33166,7 +33100,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 333,
+   "anzahl": 332,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -33176,7 +33110,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 146
+     "anzahl": 145
     },
     {
      "name": "TV & Heimkino",
@@ -33438,7 +33372,7 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 28,
+   "anzahl": 26,
    "unter": [
     {
      "name": "Bahn & Bus",
@@ -33448,7 +33382,7 @@
     {
      "name": "Urlaub & Hotel",
      "kurz": "urlaub-hotel",
-     "anzahl": 25
+     "anzahl": 23
     }
    ]
   }
