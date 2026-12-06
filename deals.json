@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "44408718ef805f37",
+ "fingerabdruck": "099b2be5e7473ea7",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -6602,28 +6602,6 @@
    "preis_geprueft": "2026-12-01T10:02",
    "bild": "bilder/f9e6c60eb3.webp",
    "neu_seit": "2026-11-27T10:07",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Romanico Palace Rom, Doppelzimmer mit Frühstück, pro Nacht (mind. 2 Nächte)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Luxury Escapes",
-   "link": "https://travel-dealz.de/deal/romanico-palace-hotel-rom",
-   "preis_jetzt": 129.5,
-   "preis_vorher": 242.0,
-   "rabatt_prozent": 46,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de (Stand 8.11.): direkt beim Hotel 242 € mit Frühstück (Mitte Februar)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Weniger als die Hälfte des Direktpreises, dazu 30 € Verzehrgutschein; mit Code TDZ10Q426.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-11-29T22:52",
-   "bild": "bilder/94ad292508.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32616,7 +32594,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2996,
+ "bisher_gezeigt": 2995,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32626,7 +32604,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 397
+   "anzahl": 396
   },
   {
    "kurz": "ueber-50",
@@ -32910,7 +32888,7 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 26,
+   "anzahl": 25,
    "unter": [
     {
      "name": "Bahn & Bus",
@@ -32920,7 +32898,7 @@
     {
      "name": "Urlaub & Hotel",
      "kurz": "urlaub-hotel",
-     "anzahl": 23
+     "anzahl": 22
     }
    ]
   }
