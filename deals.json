@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "e4c9261d6ef53dde",
+ "fingerabdruck": "44408718ef805f37",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14654,28 +14654,6 @@
    "preis_geprueft": "2026-11-30T22:26",
    "bild": "bilder/cf5523bfd2.webp",
    "neu_seit": "2026-11-30T07:04",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "De'Longhi Magnifica Evo Next ECAM31280 Kaffeevollautomat",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Küchengeräte",
-   "shop": "Amazon (laut Quelle als Prime-Deal bei mydealz)",
-   "link": "https://mydealz.de/deals/delonghi-magnifica-evo-next-ecam31280-kaffeevollautomat-13-getranke-milchaufschaumer-farbdisplay-one-touch-amazon-prime-2869801",
-   "preis_jetzt": 425.99,
-   "preis_vorher": 569.99,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - PCWelt (14.11.2026): Amazon-Frühdeal 425,99 €, davor zuletzt 569,99 bis 669,90 € laut Preisverlauf; mydealz nennt 427,48 € gegenüber 523,99 € (Prime-Deal)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Vollautomat mit Milchsystem, rund 25 % unter dem zuletzt gesehenen Preis von 569,99 €.",
-   "quelle": "PCWelt; mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T19:50",
-   "bild": "bilder/791d9b5119.webp",
-   "neu_seit": "2026-11-27T09:04",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32638,7 +32616,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2997,
+ "bisher_gezeigt": 2996,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32648,7 +32626,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 398
+   "anzahl": 397
   },
   {
    "kurz": "ueber-50",
@@ -32783,12 +32761,12 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 76,
+   "anzahl": 75,
    "unter": [
     {
      "name": "Küchengeräte",
      "kurz": "kuechengeraete",
-     "anzahl": 35
+     "anzahl": 34
     },
     {
      "name": "Haushaltsgeräte",
