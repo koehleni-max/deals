@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "7c4cdbca53f3ce9e",
+ "fingerabdruck": "be72d985945b477c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -6276,28 +6276,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Kettler HOI Speed Indoor Cycle",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler",
-   "link": "https://kettlersport.com/de-de/indoor-cycle/hoi-speed",
-   "preis_jetzt": 799.0,
-   "preis_vorher": 1529.0,
-   "rabatt_prozent": 48,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein unabhängiger Verlauf; 30-Tage-Bestpreis 1.529 €, Fitshop-Suchtreffer (BVB-Variante) zeigt ebenfalls 799 statt 1.529 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Fast halber Preis, versandkostenfrei.",
-   "quelle": "Kettler Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/bf35d6962f.webp",
-   "neu_seit": "2026-11-27T13:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Troyer, POLO RALPH LAUREN",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -12568,28 +12546,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Kettler Alpha Run 400 Laufband (K-TM1038)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler",
-   "link": "https://kettlersport.com/de-de/laufbaender/alpha-run-400",
-   "preis_jetzt": 1299.0,
-   "preis_vorher": 1799.0,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein unabhängiger Verlauf; 30-Tage-Bestpreis 1.799 €, Fitshop führt dasselbe Angebot; zeitweise gab es auch 1.499 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "500 € unter dem bisherigen Preis, versandkostenfrei.",
-   "quelle": "Kettler Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/b2638af2bf.webp",
-   "neu_seit": "2026-11-27T13:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "TCL 75C7L (75 Zoll SQD-Mini-LED)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -13796,28 +13752,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/608c6eb743.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kettler Laufband Alpha Run 800",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/laufbaender/alpha-run-800",
-   "preis_jetzt": 1999.0,
-   "preis_vorher": 2699.0,
-   "rabatt_prozent": 26,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - 30-Tage-Bestpreis 2.699 € laut Kettler; kein externer Verlauf geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "700 € günstiger, versandkostenfrei.",
-   "quelle": "kettlersport.com Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/a7330e2a54.webp",
-   "neu_seit": "2026-11-27T13:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -17030,50 +16964,6 @@
    "preis_geprueft": "2026-11-30T22:26",
    "bild": "bilder/af0e24a928.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kettler Kraftstation Basic",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/kraftstationen/basic",
-   "preis_jetzt": 699.0,
-   "preis_vorher": 899.0,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Shop-Angabe 30-Tage-Bestpreis 899,00 € (kein externer Preisverlauf geprüft)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Kraftstation 200 € günstiger, versandkostenfrei.",
-   "quelle": "Kettler Sport Produktseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/7e619acbbd.webp",
-   "neu_seit": "2026-11-27T13:00",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kettler HOI Vario Stand (Hantelständer)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/equipment/hoi-vario-stand",
-   "preis_jetzt": 155.9,
-   "preis_vorher": 199.0,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Shop-Angabe 30-Tage-Bestpreis 199,00 € (kein externer Preisverlauf geprüft)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ständer für HOI-Vario-Hanteln, zuzüglich 6,90 € Versand (Endpreis 155,90 €).",
-   "quelle": "Kettler Sport Produktseite",
-   "aktion": "",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/e8e7b10639.webp",
-   "neu_seit": "2026-11-27T13:00",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -22200,28 +22090,6 @@
    "preis_geprueft": "2026-11-30T21:24",
    "bild": "",
    "neu_seit": "2026-11-27T09:57",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kettler HOI Cross Crosstrainer",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler",
-   "link": "https://kettlersport.com/de-de/crosstrainer/hoi-cross",
-   "preis_jetzt": 499.0,
-   "preis_vorher": 599.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein unabhängiger Verlauf; Shop nennt 30-Tage-Bestpreis 599 € (an anderer Stelle 699 €), Fitshop-Suchtreffer 699 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Günstiger Einstieg in die HOI-Crosstrainer, versandkostenfrei.",
-   "quelle": "Kettler Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:15",
-   "bild": "bilder/bc1a0d0611.webp",
-   "neu_seit": "2026-11-27T13:00",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -33056,17 +32924,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3016,
+ "bisher_gezeigt": 3010,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 406
+   "anzahl": 403
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 407
+   "anzahl": 404
   },
   {
    "kurz": "ueber-50",
@@ -33262,7 +33130,7 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 94,
+   "anzahl": 88,
    "unter": [
     {
      "name": "Fahrrad",
@@ -33272,7 +33140,7 @@
     {
      "name": "Fitness & Gym",
      "kurz": "fitness-gym",
-     "anzahl": 22
+     "anzahl": 16
     },
     {
      "name": "Outdoor",
