@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "be72d985945b477c",
+ "fingerabdruck": "d5433120be7d246a",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -6914,28 +6914,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Kettler Crosstrainer Optima 400",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/crosstrainer/optima-400",
-   "preis_jetzt": 699.0,
-   "preis_vorher": 1248.95,
-   "rabatt_prozent": 44,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - 30-Tage-Bestpreis 1.248,95 € laut Kettler; Decathlon-Angebot mit 899 € (Suchtreffer) liegt ebenfalls darüber",
-   "gilt_bis": "unbekannt",
-   "kurz": "Deutlich günstiger als beim gefundenen Vergleichsangebot, versandkostenfrei.",
-   "quelle": "kettlersport.com Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:55",
-   "bild": "bilder/c3762e7fbb.webp",
-   "neu_seit": "2026-11-27T13:45",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Winora Tria 9 2022 (500 Wh, 28 Zoll, E-Stadtrad)",
    "kategorie": "Sonstiges",
    "abteilung": "Sport & Fahrrad",
@@ -8190,28 +8168,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Kettler Laufband Sprinter 1.1",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/laufbaender/sprinter-1.1",
-   "preis_jetzt": 499.0,
-   "preis_vorher": 799.0,
-   "rabatt_prozent": 38,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - 30-Tage-Bestpreis 799 € laut Kettler; kein externer Verlauf geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "300 € günstiger, versandkostenfrei.",
-   "quelle": "kettlersport.com Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:55",
-   "bild": "bilder/7f0d981f05.webp",
-   "neu_seit": "2026-11-27T13:45",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Stellar Blade (PS5, Amazon)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -9242,28 +9198,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/81f48382df.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Teufel CAGE Gaming-Headset (Schwarz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "Teufel",
-   "link": "https://teufel.de/cage-105958000",
-   "preis_jetzt": 84.98,
-   "preis_vorher": 129.99,
-   "rabatt_prozent": 35,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Teufel-Produktseite nennt 129,99 € als letzten niedrigsten Preis",
-   "gilt_bis": "unbekannt",
-   "kurz": "50 € unter dem bisherigen Tiefstpreis, mit 4,99 € Versand 84,98 €.",
-   "quelle": "teufel.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:55",
-   "bild": "bilder/7a296f1984.webp",
-   "neu_seit": "2026-11-27T09:25",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -19058,28 +18992,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Kettler Ergometer Tour 200",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/ergometer/tour-200-k-em2001",
-   "preis_jetzt": 399.0,
-   "preis_vorher": 499.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - 30-Tage-Bestpreis 499 € laut Kettler; Fitshop nennt für seine Variante 599 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ergometer mit tiefem Einstieg 100 € günstiger, Standardversand kostenlos.",
-   "quelle": "kettlersport.com Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:55",
-   "bild": "bilder/feb84f1c25.webp",
-   "neu_seit": "2026-11-27T13:45",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "De'Longhi Magnifica S ECAM21.116.B Kaffeevollautomat",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -19801,28 +19713,6 @@
    "aktion": "Black Friday",
    "preis_geprueft": "2026-12-01T10:02",
    "bild": "bilder/d1b775b9c8.webp",
-   "neu_seit": "2026-11-27T13:45",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kettler Laufband Alpha Run 600 (K-TM1039)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fitness & Gym",
-   "shop": "Kettler Sport",
-   "link": "https://kettlersport.com/de-de/laufbaender/alpha-run-600",
-   "preis_jetzt": 1699.0,
-   "preis_vorher": 2099.0,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - 30-Tage-Bestpreis 2.099 € laut Kettler; kein externer Verlauf geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "400 € günstiger, versandkostenfrei.",
-   "quelle": "kettlersport.com Black-Friday-Sale",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T11:55",
-   "bild": "bilder/841c340def.webp",
    "neu_seit": "2026-11-27T13:45",
    "stufe": "15-25",
    "versand_offen": null
@@ -32924,17 +32814,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3010,
+ "bisher_gezeigt": 3005,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 403
+   "anzahl": 401
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 404
+   "anzahl": 401
   },
   {
    "kurz": "ueber-50",
@@ -32946,7 +32836,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 332,
+   "anzahl": 331,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -32966,7 +32856,7 @@
     {
      "name": "Audio & Kopfhörer",
      "kurz": "audio-kopfhoerer",
-     "anzahl": 73
+     "anzahl": 72
     },
     {
      "name": "Smart Home",
@@ -33130,7 +33020,7 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 88,
+   "anzahl": 84,
    "unter": [
     {
      "name": "Fahrrad",
@@ -33140,7 +33030,7 @@
     {
      "name": "Fitness & Gym",
      "kurz": "fitness-gym",
-     "anzahl": 16
+     "anzahl": 12
     },
     {
      "name": "Outdoor",
