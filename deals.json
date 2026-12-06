@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-05T03:00",
- "fingerabdruck": "9c4a11301339b1a0",
+ "stand": "2026-12-06T03:00",
+ "fingerabdruck": "05de638aa168bdea",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -17848,28 +17848,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Philips Shaver Series 5000 S5889/50",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Körperpflege",
-   "shop": "Amazon",
-   "link": "https://mein-deal.com/philips-shaver-s5889-50",
-   "preis_jetzt": 84.99,
-   "preis_vorher": 107.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Preisvergleich laut mein-deal",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 22 € unter dem Vergleichspreis, Versand inklusive.",
-   "quelle": "mein-deal (27.11.); Preis nicht im Shop geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T07:10",
-   "bild": "bilder/cf80b824c1.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Shokz OpenFit Air 2 Open-Ear-Kopfhörer, Schwarz",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -33166,12 +33144,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3021,
+ "bisher_gezeigt": 3020,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 409
+   "anzahl": 408
   },
   {
    "kurz": "25-50",
@@ -33426,12 +33404,12 @@
   {
    "name": "Drogerie & Gesundheit",
    "kurz": "drogerie",
-   "anzahl": 34,
+   "anzahl": 33,
    "unter": [
     {
      "name": "Körperpflege",
      "kurz": "koerperpflege",
-     "anzahl": 21
+     "anzahl": 20
     },
     {
      "name": "Gesundheit",
