@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "456eb2b7f234a2d1",
+ "fingerabdruck": "06f1d19d2b02cdda",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -22710,28 +22710,6 @@
    "versand_offen": null
   },
   {
-   "titel": "LEGO City Schneeräumfahrzeug (60490)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Spielzeug",
-   "shop": "Amazon / Thalia / bücher.de",
-   "link": "https://amazon.de/dp/B0FPXDXD3F",
-   "preis_jetzt": 17.99,
-   "preis_vorher": 21.53,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Preisvergleich (idealo ab 21,53 € am 27.11. laut mydealz); Shopseite nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 5,50 € unter dem nächsten Vergleichsangebot.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T18:43",
-   "bild": "bilder/b9380cf826.webp",
-   "neu_seit": "2026-11-27T08:50",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Bosch V-Line Titanium Bohrer- und Bit-Set, 91-teilig",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -32748,12 +32726,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3002,
+ "bisher_gezeigt": 3001,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 400
+   "anzahl": 399
   },
   {
    "kurz": "25-50",
@@ -33025,12 +33003,12 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 101,
+   "anzahl": 100,
    "unter": [
     {
      "name": "Spielzeug",
      "kurz": "spielzeug",
-     "anzahl": 69
+     "anzahl": 68
     },
     {
      "name": "Bücher & Filme",
