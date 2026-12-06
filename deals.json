@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "03d2497f977fbd10",
+ "fingerabdruck": "7c4cdbca53f3ce9e",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -19938,28 +19938,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Dreame X60 Pro Ultra Complete Saug-/Wischroboter",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "expert.de",
-   "link": "https://preisvergleich.heise.de/dreame-x60-pro-ultra-complete-saug-wischroboter-weiss-inkl-absaug-reinigungsstation-rlx96de-a3835067.html",
-   "preis_jetzt": 899.0,
-   "preis_vorher": 1116.57,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; mydealz-Vergleichspreis 1.116,57 €, heise heute: übrige Shops ab 1.200 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Dreames Topmodell mit Station gut 200 € unter dem Marktpreis.",
-   "quelle": "mydealz-Magazin Staubsauger; Preis über heise-Preisvergleich bestätigt (Amazon dort nicht mehr gelistet)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T09:43",
-   "bild": "bilder/4389cd18ac.webp",
-   "neu_seit": "2026-11-27T09:59",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Hasbro Simon elektronisches Spiel",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -33078,12 +33056,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3017,
+ "bisher_gezeigt": 3016,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 407
+   "anzahl": 406
   },
   {
    "kurz": "25-50",
@@ -33223,7 +33201,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 78,
+   "anzahl": 77,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -33233,7 +33211,7 @@
     {
      "name": "Haushaltsgeräte",
      "kurz": "haushaltsgeraete",
-     "anzahl": 14
+     "anzahl": 13
     },
     {
      "name": "Wohnen",
