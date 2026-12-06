@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "bcce9ddf377fe2b7",
+ "fingerabdruck": "338a22ace7ea5d34",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -15490,28 +15490,6 @@
    "preis_geprueft": "2026-11-30T22:26",
    "bild": "bilder/b99a29dcf5.webp",
    "neu_seit": "2026-11-30T07:04",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "AEG TR8T870EX Wärmepumpentrockner 8 kg",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "expert TechnoMarkt",
-   "link": "https://expert-technomarkt.de/Trockner/AEG-Serie-8000-TR8T870EX-W%C3%A4rmepumpen-Trockner-Frontlader-Wei%C3%9F.32028157500.html",
-   "preis_jetzt": 599.0,
-   "preis_vorher": 793.0,
-   "rabatt_prozent": 24,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - testbericht.de: 30-Tage-Schnitt 793 € (599 € ist zugleich das 30-Tage-Tief)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Deutlich unter dem Monatsschnitt; Versand laut Shopseite gratis, Vergleichsportale nennen 29,99 bis 79,90 €, Lieferbarkeit vor dem Kauf prüfen.",
-   "quelle": "heise, testbericht.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T17:04",
-   "bild": "bilder/261327590d.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -32792,12 +32770,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3004,
+ "bisher_gezeigt": 3003,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 401
+   "anzahl": 400
   },
   {
    "kurz": "25-50",
@@ -32937,7 +32915,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 77,
+   "anzahl": 76,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -32947,7 +32925,7 @@
     {
      "name": "Haushaltsgeräte",
      "kurz": "haushaltsgeraete",
-     "anzahl": 13
+     "anzahl": 12
     },
     {
      "name": "Wohnen",
