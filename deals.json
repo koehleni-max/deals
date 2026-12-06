@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-06T03:00",
- "fingerabdruck": "d5433120be7d246a",
+ "fingerabdruck": "bcce9ddf377fe2b7",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -13048,28 +13048,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/8692c5367c.webp",
    "neu_seit": "2026-11-27T09:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Google Pixel 11 256 GB mit o2 Mobile Unlimited M (24 Monate)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Handy mit Vertrag",
-   "shop": "Sparhandy",
-   "link": "https://sparhandy.de/smartphones/google/pixel-11/pixel-11-silber-256gb/tarife/o2/mobile-ul-m/mobile-ul-m-vl24-m-oz-oz-sub-0",
-   "preis_jetzt": 776.69,
-   "preis_vorher": 1058.76,
-   "rabatt_prozent": 27,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit Geizhals-Gerätepreis und Unlimited-Tarif ohne Handy",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Unbegrenztes Datenvolumen samt Pixel 11 deutlich unter dem Einzelkauf.",
-   "quelle": "sparhandy.de/angebote/o2, Geizhals",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-29T14:12",
-   "bild": "bilder/5f6d9d0ad8.webp",
-   "neu_seit": "2026-11-27T13:11",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -32814,7 +32792,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3005,
+ "bisher_gezeigt": 3004,
  "stufen": [
   {
    "kurz": "15-25",
@@ -32824,7 +32802,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 401
+   "anzahl": 400
   },
   {
    "kurz": "ueber-50",
@@ -32905,12 +32883,12 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 61,
+   "anzahl": 60,
    "unter": [
     {
      "name": "Handy mit Vertrag",
      "kurz": "handy-mit-vertrag",
-     "anzahl": 4
+     "anzahl": 3
     },
     {
      "name": "SIM-only-Tarife",
