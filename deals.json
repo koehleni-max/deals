@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "11d7fe33e90d8135",
+ "fingerabdruck": "43f3d96acc3e5acc",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -11266,28 +11266,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/68af420d87.webp",
    "neu_seit": "2026-11-27T09:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Samsung PRO Plus microSDXC 256 GB mit SD-Adapter",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "eBay (gewerblicher Händler)",
-   "link": "https://ebay.de/itm/860153160180?var=617311520744",
-   "preis_jetzt": 57.79,
-   "preis_vorher": 81.95,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Vergleichspreis laut monsterdealz (Stand 22.11.); eBay-Seite nicht abrufbar, Verkäuferbewertung ungeprüft",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Schnelle Speicherkarte inklusive Versand; in der Auswahl 256 GB wählen, laut Meldung nur wenige Stück.",
-   "quelle": "monsterdealz",
-   "aktion": "",
-   "preis_geprueft": "2026-11-30T16:15",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:08",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -31120,7 +31098,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2990,
+ "bisher_gezeigt": 2989,
  "stufen": [
   {
    "kurz": "15-25",
@@ -31130,7 +31108,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 377
+   "anzahl": 376
   },
   {
    "kurz": "ueber-50",
@@ -31142,7 +31120,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 308,
+   "anzahl": 307,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -31152,7 +31130,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 139
+     "anzahl": 138
     },
     {
      "name": "TV & Heimkino",
