@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "6e8683944dbb4646",
+ "fingerabdruck": "76fae42bf93513c0",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -9572,28 +9572,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/69d8a2f61d.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "ARC Raiders (PS5)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "PlayStation Store",
-   "link": "https://mydealz.de/deals/arc-raiders-1999eur-multiplayer-extraktionsadventure-playstation-5-ps5-ps5-pro-optimiert-playstation-store-2872198",
-   "preis_jetzt": 19.99,
-   "preis_vorher": 29.99,
-   "rabatt_prozent": 33,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - mydealz-Deals: 31,99 € (Dez 2025, Listenpreis 39,99 €) und 29,99 € (Juni 2026, inzwischen abgelaufen); die Juni-Angabe widerspricht sich bei 29,99/31,99 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Multiplayer-Extraktionsspiel für die Hälfte des Listenpreises und unter dem bisherigen Tiefstpreis.",
-   "quelle": "mydealz-Übersicht Black-Friday-PS5-Deals (Stand 27.11.2026, 08:49 Uhr)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T12:45",
-   "bild": "bilder/acc0e79775.webp",
-   "neu_seit": "2026-11-27T08:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -31186,7 +31164,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2993,
+ "bisher_gezeigt": 2992,
  "stufen": [
   {
    "kurz": "15-25",
@@ -31196,7 +31174,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 380
+   "anzahl": 379
   },
   {
    "kurz": "ueber-50",
@@ -31299,7 +31277,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 40,
+   "anzahl": 39,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -31309,7 +31287,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 21
+     "anzahl": 20
     },
     {
      "name": "Xbox",
