@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "12085f2454de028d",
+ "fingerabdruck": "6e8683944dbb4646",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3433,28 +3433,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-01T07:34",
    "bild": "bilder/537590320e.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Vichy Gratisprobe (Neovadiol Serum oder Dercos Vitalshampoo)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Vichy",
-   "link": "https://pfennigfuchs.com/2026/gratisprobe-vichy",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Warenprobe ohne Verkaufspreis",
-   "gilt_bis": "31.12.2026",
-   "kurz": "Begrenzte Proben gegen Adressangabe; Versandkosten werden nicht genannt.",
-   "quelle": "https://pfennigfuchs.com/2026/gratisprobe-vichy/",
-   "aktion": "",
-   "preis_geprueft": "2026-11-30T11:06",
-   "bild": "bilder/2ede3ff2d3.webp",
    "neu_seit": "2026-11-27T12:00",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -31208,7 +31186,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2994,
+ "bisher_gezeigt": 2993,
  "stufen": [
   {
    "kurz": "15-25",
@@ -31223,7 +31201,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 253
+   "anzahl": 252
   }
  ],
  "abteilungen": [
@@ -31272,7 +31250,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 160,
+   "anzahl": 159,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -31282,7 +31260,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 46
+     "anzahl": 45
     },
     {
      "name": "Zu verschenken",
