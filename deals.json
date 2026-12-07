@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "79c4e1e64e0da0b1",
+ "fingerabdruck": "a46de73ada27f11b",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -20312,28 +20312,6 @@
    "versand_offen": null
   },
   {
-   "titel": "klarmobil Allnet Flat 200 GB 5G, monatlich kündbar",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "klarmobil",
-   "link": "https://dealdoktor.de/goto/deal/628056",
-   "preis_jetzt": 407.76,
-   "preis_vorher": 489.75,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Regulärpreis 19,99 € plus 9,99 € Anschluss; Shopseite nicht selbst geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "16,99 €/Monat, monatlich kündbar (Vergleich über 24 Monate), 200 GB, Vodafone-Netz, ohne Anschlusspreis.",
-   "quelle": "dealdoktor.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T21:24",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:57",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Ghost of Yōtei (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -21056,28 +21034,6 @@
    "preis_geprueft": "2026-11-30T22:58",
    "bild": "bilder/eee28a6461.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Vodafone GigaZuhause 150 Young Kabel (unter 28 Jahren)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "Vodafone (über DSLWEB)",
-   "link": "https://dslweb.de/vodafone-black-week-deals.php",
-   "preis_jetzt": 904.75,
-   "preis_vorher": 1079.76,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Folgepreis 44,99 € über 24 Monate; Shopseite nicht selbst geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "19,99 €/Monat für 9 Monate, danach 44,99 €, 24 Monate, 150 Mbit/s ohne Datenlimit im Vodafone-Kabelnetz, 120 € Cashback abgezogen, nur für unter 28-Jährige.",
-   "quelle": "dslweb.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T21:24",
-   "bild": "bilder/f297b99e3d.webp",
-   "neu_seit": "2026-11-27T09:57",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -31076,12 +31032,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2988,
+ "bisher_gezeigt": 2986,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 367
+   "anzahl": 365
   },
   {
    "kurz": "25-50",
@@ -31167,7 +31123,7 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 52,
+   "anzahl": 50,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -31177,12 +31133,12 @@
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 37
+     "anzahl": 36
     },
     {
      "name": "Internet & DSL",
      "kurz": "internet-dsl",
-     "anzahl": 13
+     "anzahl": 12
     }
    ]
   },
