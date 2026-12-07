@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "76fae42bf93513c0",
+ "fingerabdruck": "5b3a60aa33a0f523",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -11837,28 +11837,6 @@
    "aktion": "Black Friday",
    "preis_geprueft": "2026-12-01T08:03",
    "bild": "bilder/318488e668.webp",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Lowe Alpine AirZone Trek ND26 Damen-Rucksack rot",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Uhren & Accessoires",
-   "shop": "Bergfreunde",
-   "link": "https://dealdoktor.de/bergfreunde-black-week",
-   "preis_jetzt": 72.33,
-   "preis_vorher": 101.0,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Vergleichspreis laut DealDoktor; Shopseite nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Wanderrucksack, Preis inklusive 3,95 € Versand.",
-   "quelle": "DealDoktor",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T14:45",
-   "bild": "bilder/d878d6b6c0.webp",
    "neu_seit": "2026-11-27T11:59",
    "stufe": "25-50",
    "versand_offen": null
@@ -31164,7 +31142,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2992,
+ "bisher_gezeigt": 2991,
  "stufen": [
   {
    "kurz": "15-25",
@@ -31174,7 +31152,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 379
+   "anzahl": 378
   },
   {
    "kurz": "ueber-50",
@@ -31392,7 +31370,7 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 121,
+   "anzahl": 120,
    "unter": [
     {
      "name": "Schuhe",
@@ -31402,7 +31380,7 @@
     {
      "name": "Uhren & Accessoires",
      "kurz": "uhren-accessoires",
-     "anzahl": 8
+     "anzahl": 7
     },
     {
      "name": "Damen",
