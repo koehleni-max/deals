@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-07T03:00",
- "fingerabdruck": "43f3d96acc3e5acc",
+ "fingerabdruck": "79c4e1e64e0da0b1",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8076,28 +8076,6 @@
    "preis_geprueft": "2026-12-01T07:00",
    "bild": "bilder/d897848dfb.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "o2 Home M – Internet 100 Mbit/s (DSL), Aktion 12 Monate",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "o2 (über DSLWEB)",
-   "link": "https://dslweb.de/weiter-zu/webseite.php?id=o2-internet-aktion",
-   "preis_jetzt": 24.99,
-   "preis_vorher": 39.99,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - DSLWEB nennt 39,99 € als regulären Tarifpreis; kein Preisverlauf gefunden. Über 24 Monate nur etwa 19 % Rabatt. Anschluss 9,99 €.",
-   "gilt_bis": "unbekannt",
-   "kurz": "Aktionspreis für 12 Monate bei 100 Mbit/s; über die gesamte Laufzeit ist der Rabatt deutlich kleiner als die 37 % im ersten Jahr.",
-   "quelle": "dslweb.de (DSL-Black-Friday-Übersicht, aktualisiert 23.11.2026)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-11-30T19:53",
-   "bild": "bilder/8d387635ee.webp",
-   "neu_seit": "2026-11-27T09:25",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -31098,7 +31076,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2989,
+ "bisher_gezeigt": 2988,
  "stufen": [
   {
    "kurz": "15-25",
@@ -31108,7 +31086,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 376
+   "anzahl": 375
   },
   {
    "kurz": "ueber-50",
@@ -31189,7 +31167,7 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 53,
+   "anzahl": 52,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -31204,7 +31182,7 @@
     {
      "name": "Internet & DSL",
      "kurz": "internet-dsl",
-     "anzahl": 14
+     "anzahl": 13
     }
    ]
   },
