@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "5634fcd6367d2ee7",
+ "fingerabdruck": "dadba4369fbaae5c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2492,116 +2492,6 @@
    "versand_offen": null
   },
   {
-   "titel": "TENA Produkt gratis testen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "TENA (Kauf im Handel)",
-   "link": "https://dealdoktor.de/user-deals/tena-gratis-testen-geld-zurueck-auf-30-000-produkte-sichern",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; genannte Aktionsadresse war nicht erreichbar, Bedingungen laut DealDoktor",
-   "gilt_bis": "15.12.2026 oder bis 30.000 Einlösungen",
-   "kurz": "Kaufpreis eines Produkts zurück, einmal pro Haushalt, nicht bei Amazon oder in Apotheken.",
-   "quelle": "DealDoktor",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/d842fdc40a.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "The Green Mountain Plant Cut (vegan) gratis testen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "The Green Mountain (Kauf im Handel)",
-   "link": "https://thegreenmountain-probieren.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 5.0,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; bis 5 € laut mygzg.de",
-   "gilt_bis": "28.02.2027 oder bis 20.000 Einlösungen",
-   "kurz": "Kaufpreis eines Produkts mit Aktionssticker zurück, einmal pro Person und IBAN.",
-   "quelle": "mygzg.de, Aktionsseite",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/17404d7485.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Abrahams Toast-Lachs 100 g gratis testen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Abrahams (Kauf im Handel)",
-   "link": "https://kostenlos.de/toast-lachs-gratis-testen",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; voller Kaufpreis einer Packung",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Packung mit Gratis-testen-Sticker, Upload innerhalb von sieben Tagen, einmal pro Haushalt.",
-   "quelle": "kostenlos.de, mygzg.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/adcf66c260.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "BookBeat 60 Tage gratis (nur Neukunden, Abo)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "BookBeat",
-   "link": "https://schnaeppchenfuchs.com/angebote/bookbeat-gratis",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 19.98,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Probeabo; Monatspreis laut Schnäppchenfuchs, enthaltener Tarif nicht genannt",
-   "gilt_bis": "unbekannt",
-   "kurz": "Zwei Monate Hörbücher mit Code 60tgratis; rechtzeitig kündigen, sonst wird es kostenpflichtig.",
-   "quelle": "Schnäppchenfuchs",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/1e4fe481a2.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Nextory 60 statt 14 Tage gratis (nur Neukunden, Abo)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "Nextory",
-   "link": "https://schnaeppchenfuchs.com/angebote/nextory-hoerbuecher-e-books-kostenlos-testen",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 9.99,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Probeabo; üblich sind laut Schnäppchenfuchs 14 Testtage",
-   "gilt_bis": "unbekannt",
-   "kurz": "Deutlich längerer Testzeitraum für Hörbücher und E-Books; verlängert sich ohne Kündigung für 9,99 € im Monat.",
-   "quelle": "Schnäppchenfuchs",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/99817bafd6.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Green Hell (PC)",
    "kategorie": "Gaming – Steam",
    "abteilung": "Gaming",
@@ -4692,28 +4582,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Arthur's Hotel am Achensee, 2 Nächte mit Frühstück, pro Person",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/arthurs-hotel-am-achensee",
-   "preis_jetzt": 139.0,
-   "preis_vorher": 265.0,
-   "rabatt_prozent": 48,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut Urlaubspiraten: mindestens 265 € pro Person anderswo; die Shopseite zeigte beim Abruf keinen Preis",
-   "gilt_bis": "unbekannt",
-   "kurz": "Achensee-Kurzurlaub für rund die Hälfte des Vergleichspreises, Abendessen kostet extra.",
-   "quelle": "urlaubspiraten.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/56fac6a571.webp",
-   "neu_seit": "2026-11-27T12:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Ultimea Poseidon E40 Android-TV-Projektor (Full HD, 1000 ANSI-Lumen)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -5370,28 +5238,6 @@
    "preis_geprueft": "2026-12-08T03:00",
    "bild": "bilder/7e05c41bbe.webp",
    "neu_seit": "2026-11-27T12:40",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Hotel Pulverer Bad Kleinkirchheim, Doppelzimmer mit Halbpension, pro Nacht",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travel-dealz.de/deal/hotel-pulverer-oesterreich-travelcircus",
-   "preis_jetzt": 198.0,
-   "preis_vorher": 348.0,
-   "rabatt_prozent": 43,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de (Stand 13.11.): andere Anbieter 348 € laut Google Travel (7.-8.03.), jeweils zzgl. Kurtaxe",
-   "gilt_bis": "unbekannt (Reisen bis März 2027)",
-   "kurz": "Thermenhotel in Kärnten mit Halbpension deutlich unter anderen Anbietern.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/d5f032757a.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -6694,50 +6540,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Aquamaris Strandresidenz Rügen, 2 Nächte mit Frühstück, pro Erwachsenem",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Animod",
-   "link": "https://urlaubspiraten.animod.de/buchung/aquamaris-strandresidenz-ruegen/hotelgutschein/8902-aquamaris-strandresidenz-ruegen-seebad-juliusruh",
-   "preis_jetzt": 107.99,
-   "preis_vorher": 171.5,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut Urlaubspiraten: andere Portale am 13.-15.12. mindestens 343 € zu zweit; Preis nicht auf der Animod-Seite geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Hotelgutschein für Rügen, laut Angebot mit zwei kostenlosen Kindern unter 6 Jahren.",
-   "quelle": "urlaubspiraten.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/aceb8eaf4b.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Aquamaris Strandresidenz Rügen, 2 Nächte im Apartment mit Frühstück (Preis pro Erwachsenem)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Animod",
-   "link": "https://animod.de/buchung/aquamaris-strandresidenz-ruegen/hotelgutschein/8902-aquamaris-strandresidenz-ruegen-seebad-juliusruh",
-   "preis_jetzt": 107.99,
-   "preis_vorher": 171.5,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; Urlaubspiraten nennt mindestens 343 € für 2 Personen bei anderen Portalen (13.–15.12.)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Apartment mit Wellness und Parkplatz, bis zu 2 Kinder bis 6 Jahre kostenfrei, Kurtaxe extra.",
-   "quelle": "Urlaubspiraten, Schnäppchenfuchs",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/1baf654f80.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "CHESTO Full HD Beamer (Heimkino-Projektor, Full HD)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -7592,50 +7394,6 @@
    "preis_geprueft": "2026-12-01T13:31",
    "bild": "",
    "neu_seit": "2026-11-27T12:38",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Hotel Vier Jahreszeiten am Seilersee (Iserlohn), 1 Nacht für 2 mit Halbpension und Wellness",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/vierjahreszeiten-am-seilersee",
-   "preis_jetzt": 178.0,
-   "preis_vorher": 268.0,
-   "rabatt_prozent": 34,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; travel-dealz (14.11.) nennt 268 € auf der Hotel-Website für 14.–15.03.2027",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ab 89 € pro Person inklusive Frühstück und Abendessen, viele Termine bis Juli 2027.",
-   "quelle": "travel-dealz, Travelcircus",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/dfd136a4f4.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Mythenresort Heimdall (Harz), 2 Nächte mit Frühstück und Sauna",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travel-dealz.de/deal/harz-mythenresort-heimdall-travelcircus",
-   "preis_jetzt": 178.0,
-   "preis_vorher": 268.0,
-   "rabatt_prozent": 34,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de (Stand 24.10.): Trivago mindestens 268 € (8.-10.12.)",
-   "gilt_bis": "unbekannt (Reisen bis Dezember 2027)",
-   "kurz": "Zwei Nächte im Harz rund ein Viertel unter dem Trivago-Preis.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/90b01d9575.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -8982,50 +8740,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Romantik Hotel Bösehof (Geestland), Doppelzimmer mit Frühstück und Sauna, pro Nacht",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Romantik Hotels",
-   "link": "https://travel-dealz.de/deal/geestland-romantik-hotel-bosehof",
-   "preis_jetzt": 119.0,
-   "preis_vorher": 170.0,
-   "rabatt_prozent": 30,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de (Stand 18.10.): 170 € für vergleichbare Leistungen (7.-8.12.)",
-   "gilt_bis": "unbekannt (Reisen bis Januar 2027)",
-   "kurz": "Romantikhotel nahe der Nordseeküste mit Bad und Sauna; Kurtaxe extra.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/b2e8782f79.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Termy Karkonosze Resort & Spa (Polen), 1 Nacht für 2 mit Frühstück und Wellness",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/termy-karkonosze-resort-and-spa",
-   "preis_jetzt": 95.0,
-   "preis_vorher": 136.07,
-   "rabatt_prozent": 30,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; t-online (Stand 27.10.) nennt 136,07 € auf der Hotel-Website für 08.–09.12.",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ab 47,50 € pro Person mit 1.200 m² Wellnessbereich, City-Tax und Parken extra.",
-   "quelle": "t-online, Travelcircus",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/3c3b16f097.webp",
-   "neu_seit": "2026-11-27T12:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Kronenburg Faltpavillon 3x3 m, wasserdicht, UV-Schutz 50+",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -9440,50 +9154,6 @@
    "preis_geprueft": "2026-12-01T14:30",
    "bild": "",
    "neu_seit": "2026-11-27T12:16",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Al Posta Hotel 1899 (Trentino), Doppelzimmer mit Halbpension und Spa, pro Nacht",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/romantik-hotel-posta",
-   "preis_jetzt": 119.0,
-   "preis_vorher": 167.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de: Direktbuchung 167 € inklusive Kurtaxe (29.-30.11.); aktueller Preis auf der Shopseite nicht auslesbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "Halbpension und Spa unter dem Direktpreis, bis 8 Tage vor Anreise stornierbar.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/6f51cf86b3.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Mariandl im Oberwirt (Niederbayern), Übernachtung mit Frühstück",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travel-dealz.de/deal/mariandl-im-oberwirt",
-   "preis_jetzt": 109.0,
-   "preis_vorher": 154.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de: Hotel-Website mindestens 154 € (13.-14.12.)",
-   "gilt_bis": "unbekannt (Reisen nur bis Dezember 2026)",
-   "kurz": "Kurzfristige Auszeit mit Frühstück unter dem Preis der Hotelseite.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/938d8d1647.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -11666,50 +11336,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Interrail Italien-Pass Jugend, 6 Reisetage in 1 Monat",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Bahn & Bus",
-   "shop": "Interrail",
-   "link": "https://vr.fi/en/train-tickets/interrail",
-   "preis_jetzt": 138.0,
-   "preis_vorher": 184.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Preise laut vr.fi, kein Preisverlauf; vor dem Kauf auf interrail.com gegenprüfen",
-   "gilt_bis": "14.12.2026",
-   "kurz": "Länderpass für Italien in der Aktion 46 € günstiger.",
-   "quelle": "vr.fi",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/6572ac28a9.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Hotel Schwarzbrunn Stans (Tirol), 2 Nächte für 2 All-inclusive mit Wellness",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/hotel-schwarzbrunn-tirol",
-   "preis_jetzt": 556.0,
-   "preis_vorher": 744.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; Urlaubspiraten nennt mindestens 372 € p. P. bei anderen Anbietern (09.–11.12.)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ab 269 € pro Person mit Mahlzeiten, Getränken und 3.000 m² Spa.",
-   "quelle": "Urlaubspiraten, Travelcircus",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/a1421a9429.webp",
-   "neu_seit": "2026-11-27T12:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Saros (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -13380,28 +13006,6 @@
    "neu_seit": "2026-11-27T08:58",
    "stufe": "15-25",
    "versand_offen": true
-  },
-  {
-   "titel": "Mammotion LUBA mini 2 AWD 1500 Mähroboter",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Smart Home",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/206168370557",
-   "preis_jetzt": 1249.0,
-   "preis_vorher": 1599.0,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Vergleich: Geizhals ab 1.599 € (Stand 12.08., eine Übersicht ab 1.399 €), Black Friday im Herstellershop 1.399 €; Preis laut eBay-Deals, Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "150 € unter dem Black-Friday-Preis im Herstellershop.",
-   "quelle": "https://www.ebay.de/deals",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
-   "stufe": "15-25",
-   "versand_offen": null
   },
   {
    "titel": "Beyerdynamic Aventho 100 On-Ear, Schwarz",
@@ -15142,28 +14746,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Nike Air Force 1 '07 (mink brown/black)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Zalando",
-   "link": "https://en.zalando.de/nike-sportswear-air-force-1-trainers-mink-brownblack-ni111a1pb-o11.html",
-   "preis_jetzt": 95.95,
-   "preis_vorher": 119.95,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Zalando-Produktseite, Omnibus-Angabe Medianpreis des letzten Monats ohne Aktionspreise",
-   "gilt_bis": "unbekannt",
-   "kurz": "Sneaker 35 % unter dem Medianpreis des letzten Monats.",
-   "quelle": "Zalando Black-Friday-Seite, Produktseite",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/a1c0139cb1.webp",
-   "neu_seit": "2026-11-27T09:31",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "De'Longhi Magnifica S ECAM21.116.B Kaffeevollautomat",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -16106,28 +15688,6 @@
    "preis_geprueft": "2026-12-05T03:00",
    "bild": "bilder/9461224b4f.webp",
    "neu_seit": "2026-11-27T12:47",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Palazzo Buenos Aires Mailand, Doppelzimmer mit Frühstück, pro Nacht (mind. 2 Nächte)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Luxury Escapes",
-   "link": "https://travel-dealz.de/deal/palazzo-buenos-aires-mailand",
-   "preis_jetzt": 124.5,
-   "preis_vorher": 152.0,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich laut travel-dealz.de (Stand 12.11.): Hotel-Website mit Frühstück 152 € (Ende Februar)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Zentrumsnah in Mailand unter dem Direktpreis; der Preis gilt mit dem im Artikel genannten Code TDZ10Q426.",
-   "quelle": "travel-dealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/131e3f04a7.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -18547,28 +18107,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-01T13:31",
    "bild": "bilder/f07c011feb.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Flix Guthabenkarte 20 € (nur in der Filiale, ab 30.11.)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Bahn & Bus",
-   "shop": "Aldi Süd",
-   "link": "https://netzwelt.de/schnaeppchen/261295-flixbus-gerne-guenstig-reist-sollte-aldi-amazon-vorbeischauen.html",
-   "preis_jetzt": 17.0,
-   "preis_vorher": 20.0,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Kartenwert; laut netzwelt.de und bahndampf.de, auf der Aldi-Seite nicht gefunden",
-   "gilt_bis": "12.12.2026, solange Vorrat",
-   "kurz": "20 € Fahrtguthaben für 17 € an der Kasse.",
-   "quelle": "netzwelt.de, bahndampf.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "bilder/fce4c056d7.webp",
    "neu_seit": "2026-11-27T12:00",
    "stufe": "15-25",
    "versand_offen": null
@@ -27776,29 +27314,29 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2916,
+ "bisher_gezeigt": 2895,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 312
+   "anzahl": 308
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 330
+   "anzahl": 318
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 202
+   "anzahl": 197
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 259,
+   "anzahl": 258,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -27823,7 +27361,7 @@
     {
      "name": "Smart Home",
      "kurz": "smart-home",
-     "anzahl": 3
+     "anzahl": 2
     },
     {
      "name": "Kameras",
@@ -27840,7 +27378,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 121,
+   "anzahl": 116,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -27850,7 +27388,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 28
+     "anzahl": 25
     },
     {
      "name": "Zu verschenken",
@@ -27860,7 +27398,7 @@
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 12
+     "anzahl": 10
     }
    ]
   },
@@ -28004,12 +27542,12 @@
   {
    "name": "Mode",
    "kurz": "mode",
-   "anzahl": 115,
+   "anzahl": 114,
    "unter": [
     {
      "name": "Schuhe",
      "kurz": "schuhe",
-     "anzahl": 52
+     "anzahl": 51
     },
     {
      "name": "Uhren & Accessoires",
@@ -28070,17 +27608,17 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 24,
+   "anzahl": 10,
    "unter": [
     {
      "name": "Bahn & Bus",
      "kurz": "bahn-bus",
-     "anzahl": 3
+     "anzahl": 1
     },
     {
      "name": "Urlaub & Hotel",
      "kurz": "urlaub-hotel",
-     "anzahl": 21
+     "anzahl": 9
     }
    ]
   }
