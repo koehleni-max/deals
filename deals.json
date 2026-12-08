@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-07T03:00",
- "fingerabdruck": "c1c4bd8ae8c7e2ca",
+ "stand": "2026-12-08T03:00",
+ "fingerabdruck": "dd31ad9b3acd9890",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7464,28 +7464,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Beats Solo Buds In-Ear-Kopfhörer, rot",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "Amazon.de",
-   "link": "https://preisvergleich.heise.de/apple-beats-solo-buds-rot-muw03-a3183144.html",
-   "preis_jetzt": 49.0,
-   "preis_vorher": 77.52,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Geizhals: nächstes Angebot 77,52 € plus Versand, weitere 78 bis 96 € (Shopseite nicht geöffnet)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Fast 30 € unter dem nächsten Händler, Versand kostenlos.",
-   "quelle": "hifi.de / Geizhals",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T07:00",
-   "bild": "bilder/d897848dfb.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "CHESTO Full HD Beamer (Heimkino-Projektor, Full HD)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -9440,28 +9418,6 @@
    "preis_geprueft": "2026-12-01T15:00",
    "bild": "bilder/916cbf9abf.webp",
    "neu_seit": "2026-11-27T13:01",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Marvel's Wolverine (PS5), mit Code CL8AL",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "Joybuy",
-   "link": "https://mydealz.de/deals/marvels-wolverine-ps5-action-adventure-joybuy-2882105",
-   "preis_jetzt": 34.99,
-   "preis_vorher": 50.85,
-   "rabatt_prozent": 31,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleichspreis laut mydealz; Shopseite nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Aktueller PS5-Titel rund 16 € unter dem Vergleichspreis, laut Quelle versandkostenfrei; Gutscheincode nötig.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T07:00",
-   "bild": "bilder/9cda7c1ae5.webp",
-   "neu_seit": "2026-11-27T08:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -28876,7 +28832,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2970,
+ "bisher_gezeigt": 2968,
  "stufen": [
   {
    "kurz": "15-25",
@@ -28886,7 +28842,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 344
+   "anzahl": 342
   },
   {
    "kurz": "ueber-50",
@@ -28898,7 +28854,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 267,
+   "anzahl": 266,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -28918,7 +28874,7 @@
     {
      "name": "Audio & Kopfhörer",
      "kurz": "audio-kopfhoerer",
-     "anzahl": 64
+     "anzahl": 63
     },
     {
      "name": "Smart Home",
@@ -28989,7 +28945,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 37,
+   "anzahl": 36,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -28999,7 +28955,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 20
+     "anzahl": 19
     },
     {
      "name": "Xbox",
