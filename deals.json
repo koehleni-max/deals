@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "fa806b1c709ddfd7",
+ "fingerabdruck": "f3f40999e92fe21b",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -6628,28 +6628,6 @@
    "versand_offen": null
   },
   {
-   "titel": "klarmobil Allnet Flat 100 GB FLEX (Vodafone-Netz, monatlich kündbar)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "klarmobil",
-   "link": "https://klarmobil.de/",
-   "preis_jetzt": 11.99,
-   "preis_vorher": 19.99,
-   "rabatt_prozent": 40,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf gefunden; der Vergleich mit simplytel (monatlich kündbar, 100 GB, 19,99 €) stützt den Rabatt",
-   "gilt_bis": "unbekannt",
-   "kurz": "Monatlich kündbare 100-GB-Flat für knapp 12 € im Monat, deutlich unter dem Marktniveau für diesen Datenumfang.",
-   "quelle": "klarmobil-Startseite (Black-Week-Tarifübersicht)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:02",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:00",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Zwilling Xtend Akku-Handmixer Starter-Set",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -11134,28 +11112,6 @@
    "preis_geprueft": "2026-12-01T13:31",
    "bild": "bilder/1b5b76d9d2.webp",
    "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Kalkhoff Image 3.B Excite RT E-Bike 625 Wh, nur Rahmen 58 cm",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fahrrad",
-   "shop": "Radwelt-shop.de",
-   "link": "https://schnaeppchenfuchs.com/angebote/kalkhoff-image-excite-e-bike",
-   "preis_jetzt": 2499.0,
-   "preis_vorher": 3425.0,
-   "rabatt_prozent": 27,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Verlauf nicht eingesehen; idealo-Vergleichspreis 3.425 € laut schnaeppchenfuchs; Beitrag vom 03.11., Verfügbarkeit offen",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Markenrad mit großem Akku inklusive Versand deutlich unter dem Vergleichspreis.",
-   "quelle": "schnaeppchenfuchs",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T10:02",
-   "bild": "bilder/fe0bd72422.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -16480,28 +16436,6 @@
    "preis_geprueft": "2026-12-02T03:00",
    "bild": "bilder/391773e2d4.webp",
    "neu_seit": "2026-11-27T12:25",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Body Attack Extreme Instant BCAA 500 g, Blackberry",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Gesundheit",
-   "shop": "Body Attack",
-   "link": "https://body-attack.de/detail/11bca13802c1449f80e7fd0d41ed163f",
-   "preis_jetzt": 21.98,
-   "preis_vorher": 26.99,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - SupPrice (30 Tage): bis 13.11. meist 26,99 €, seitdem 15,99 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Deutlich unter dem Preis von Anfang November.",
-   "quelle": "SupPrice, Body-Attack-Shop",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:02",
-   "bild": "bilder/d1b775b9c8.webp",
-   "neu_seit": "2026-11-27T13:45",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -28678,17 +28612,17 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2957,
+ "bisher_gezeigt": 2954,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 317
+   "anzahl": 316
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 341
+   "anzahl": 339
   },
   {
    "kurz": "ueber-50",
@@ -28769,7 +28703,7 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 27,
+   "anzahl": 26,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -28779,7 +28713,7 @@
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 18
+     "anzahl": 17
     },
     {
      "name": "Internet & DSL",
@@ -28884,12 +28818,12 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 70,
+   "anzahl": 69,
    "unter": [
     {
      "name": "Fahrrad",
      "kurz": "fahrrad",
-     "anzahl": 47
+     "anzahl": 46
     },
     {
      "name": "Fitness & Gym",
@@ -28938,7 +28872,7 @@
   {
    "name": "Drogerie & Gesundheit",
    "kurz": "drogerie",
-   "anzahl": 30,
+   "anzahl": 29,
    "unter": [
     {
      "name": "Körperpflege",
@@ -28948,7 +28882,7 @@
     {
      "name": "Gesundheit",
      "kurz": "gesundheit",
-     "anzahl": 10
+     "anzahl": 9
     }
    ]
   },
