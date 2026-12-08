@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "cc6b0e44cf7cb4be",
+ "fingerabdruck": "69aa5bea72d2efc6",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -10742,50 +10742,6 @@
    "versand_offen": null
   },
   {
-   "titel": "LEGO Batman: Das Vermächtnis des Dunklen Ritters (PS5)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "Amazon (auch MediaMarkt/Saturn bei Abholung)",
-   "link": "https://mydealz.de/deals/lego-batman-das-vermachtnis-des-dunklen-ritters-4299eur-nintendo-switch-2-mediamarkt-saturn-abholung-2879044",
-   "preis_jetzt": 42.99,
-   "preis_vorher": 59.5,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf eingesehen; Vergleichspreis 59,50 € laut mydealz; Shopseite nicht selbst geöffnet",
-   "gilt_bis": "unbekannt",
-   "kurz": "Neuer LEGO-Titel deutlich unter dem Vergleichspreis.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T08:03",
-   "bild": "bilder/de90efd5a3.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Xiaomi Smart Air Fryer 6,5 l, weiß (BHR7358EU)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Küchengeräte",
-   "shop": "Xiaomi",
-   "link": "https://preisvergleich.heise.de/xiaomi-mi-smart-air-fryer-6-5l-heissluftfritteuse-weiss-bhr7358eu-a3119279.html",
-   "preis_jetzt": 54.99,
-   "preis_vorher": 76.9,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - heise-Dealcheck: Tiefstpreis (-29 % beim Gerätepreis); nächstes Angebot 76,90 € inkl. Versand",
-   "gilt_bis": "unbekannt",
-   "kurz": "49,99 € plus 5 € Versand, App-fähig ohne Abo.",
-   "quelle": "heise Bestenlisten und heise Preisvergleich",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T08:03",
-   "bild": "bilder/318488e668.webp",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "TCL 75C7L (75 Zoll SQD-Mini-LED)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -15028,28 +14984,6 @@
    "preis_geprueft": "2026-12-01T14:00",
    "bild": "",
    "neu_seit": "2026-11-27T12:53",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Krups Sensation Milk EA9129 Kaffeevollautomat",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Küchengeräte",
-   "shop": "Joybuy",
-   "link": "https://preisvergleich.heise.de/krups-ea-9129-sensation-milk-ea912910-a3491969.html",
-   "preis_jetzt": 313.99,
-   "preis_vorher": 399.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - krups.de nennt 499,99 € als 30-Tage-Tiefstpreis im eigenen Shop (dort jetzt 395,99 €); nächstes Angebot im Vergleich: Coolblue 399 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Gratis Versand und 85 € günstiger als das nächste Angebot.",
-   "quelle": "netz-trends, heise Preisvergleich",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T08:03",
-   "bild": "bilder/b43f90d4ec.webp",
-   "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -28810,17 +28744,17 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2967,
+ "bisher_gezeigt": 2964,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 318
+   "anzahl": 317
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 342
+   "anzahl": 340
   },
   {
    "kurz": "ueber-50",
@@ -28923,7 +28857,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 36,
+   "anzahl": 35,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -28933,7 +28867,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 19
+     "anzahl": 18
     },
     {
      "name": "Xbox",
@@ -28955,12 +28889,12 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 64,
+   "anzahl": 62,
    "unter": [
     {
      "name": "Küchengeräte",
      "kurz": "kuechengeraete",
-     "anzahl": 28
+     "anzahl": 26
     },
     {
      "name": "Haushaltsgeräte",
