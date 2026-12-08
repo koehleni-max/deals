@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "69aa5bea72d2efc6",
+ "fingerabdruck": "59782455814910a9",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -11248,6 +11248,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Razer Huntsman V3 Pro Gaming-Tastatur (Full-Size, DE, schwarz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Alternate",
+   "link": "https://alternate.de/Razer/Huntsman-V3-Pro-Gaming-Tastatur/html/product/100061312",
+   "preis_jetzt": 147.89,
+   "preis_vorher": 199.0,
+   "rabatt_prozent": 26,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Geizhals: Preisänderung -38 %; Galaxus 209,80 €, Mindfactory 182–254 €",
+   "gilt_bis": "solange Aktionskontingent reicht (zuletzt 45 % übrig)",
+   "kurz": "Analoge optische Switches mit einstellbarem Auslösepunkt, Rapid Trigger. Preis 139,90 € plus 7,99 € Versand.",
+   "quelle": "Geizhals, Alternate",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-28T22:08",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "LG F4WX703Y Waschmaschine, 13 kg",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -20165,29 +20187,6 @@
    "grund": "Aktion beendet"
   },
   {
-   "titel": "AOC Q27G4ZRP Gaming-Monitor 27\" WQHD, 240 Hz (OC 260 Hz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_aoc-q27g4zrp-27-zoll-qhd-monitor-03-ms-reaktionszeit-260-hz-3067776.html",
-   "preis_jetzt": 149.0,
-   "preis_vorher": 179.89,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf für dieses Modell; Vergleich nur mit dem Schwestermodell Q27G4ZR (Geizhals ab 179,89 €) und einem Suchtreffer zu Coolblue (249 €, Seite nicht geöffnet); das Schwestermodell gab es in der Black Week auch für 149 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "WQHD-Monitor mit 240 Hz für 149 €.",
-   "quelle": "https://www.mediamarkt.de/de/list/monitor-black-friday",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-30T13:06",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Razer BlackWidow V4 Pro Gaming-Tastatur (Yellow Switch, DE-Layout)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -20437,29 +20436,6 @@
    "bild": "",
    "neu_seit": "2026-12-03T18:01",
    "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Sharkoon Crystal Shark mechanische Funk-Tastatur (DE, Hot-Swap)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Alternate",
-   "link": "https://www.alternate.de/Sharkoon/Crystal-Shark-Gaming-Tastatur/html/product/100009628",
-   "preis_jetzt": 32.98,
-   "preis_vorher": 59.99,
-   "rabatt_prozent": 45,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; Shopvergleich: nächstes Angebot Kaufland 59,99 €, Amazon 75,72 €",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Transparente Hot-Swap-Tastatur für 24,99 € plus Versand ab 7,99 €, weit unter anderen Shops.",
-   "quelle": "https://www.mydealz.de/deals/sharkoon-crystal-shark-mechanische-funk-gaming-tastatur-2887958",
-   "aktion": "",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-04T08:08",
-   "stufe": "25-50",
    "versand_offen": null,
    "grund": "Preis gestiegen"
   },
@@ -28742,9 +28718,55 @@
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Die Insel der Mookies (Kinderspiel des Jahres 2026)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Spielzeug",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0GD1GZKHD",
+   "preis_jetzt": 8.99,
+   "preis_vorher": 12.99,
+   "rabatt_prozent": 31,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - monsterdealz.de (17.11.2026): Bestpreis zuvor 12,99 € bis 14,99 €; Geizhals-Tiefstwert 8,99 € am 04.11.2026; brettspielelust.de nennt 8,99 € bei Amazon",
+   "gilt_bis": "unbekannt",
+   "kurz": "Kinderspiel des Jahres 2026 zum niedrigsten Preis seit dem Erscheinen.",
+   "quelle": "monsterdealz.de Kinderspiel-des-Jahres-Artikel, brettspielelust.de",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T09:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T10:15",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "ausverkauft"
+  },
+  {
+   "titel": "adidas Cushioned Crew Socken, 6 Paar (Weiß)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Uhren & Accessoires",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0F5B974G7",
+   "preis_jetzt": 13.8,
+   "preis_vorher": 18.0,
+   "rabatt_prozent": 23,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf; DealDoktor nennt 18 €, mydealz 20,98 €",
+   "gilt_bis": "unbekannt",
+   "kurz": "Sportsocken für 2,30 € je Paar.",
+   "quelle": "DealDoktor (27.11.)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T09:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2964,
+ "bisher_gezeigt": 2961,
  "stufen": [
   {
    "kurz": "15-25",
@@ -28754,7 +28776,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 340
+   "anzahl": 341
   },
   {
    "kurz": "ueber-50",
@@ -28766,7 +28788,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 266,
+   "anzahl": 267,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -28776,7 +28798,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 124
+     "anzahl": 125
     },
     {
      "name": "TV & Heimkino",
