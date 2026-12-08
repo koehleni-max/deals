@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "f3f40999e92fe21b",
+ "fingerabdruck": "f346db1c4ceed5aa",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -11556,28 +11556,6 @@
    "versand_offen": null
   },
   {
-   "titel": "AVM FRITZ!Box 7530 International (VDSL-Router, neutrale Verpackung), Mitgliederpreis",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "pld24",
-   "link": "https://pld24.de/p/avm-fritz-box-7530-vdsl-wlan-ac-mesh-dect-router-neutrale-verpackung-1929220",
-   "preis_jetzt": 59.0,
-   "preis_vorher": 79.9,
-   "rabatt_prozent": 26,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; der heise-Preisvergleich listete am 29.11. nur ein anderes Angebot ab 79,90 €, dealdoktor nennt 112 € als Vergleich",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "59 € versandkostenfrei nur mit kostenloser Shop-Mitgliedschaft (sonst 119,95 € zzgl. Versand).",
-   "quelle": "https://www.dealdoktor.de/fritz-box-7530-vdsl/",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:30",
-   "bild": "bilder/e78c94910c.webp",
-   "neu_seit": "2026-11-29T13:03",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Sunlu PA6-GF Filament 1 kg plus 1 kg PP 2.0 gratis",
    "kategorie": "Sonstiges",
    "abteilung": "3D-Druck",
@@ -12432,28 +12410,6 @@
    "preis_geprueft": "2026-12-01T11:00",
    "bild": "bilder/ddbd26d9db.webp",
    "neu_seit": "2026-11-27T09:04",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Apple Watch Ultra 2, Titan, 49 mm",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Smartphones & Tablets",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/198116499058",
-   "preis_jetzt": 449.0,
-   "preis_vorher": 599.0,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur älterer Shopvergleich: Geizhals je nach Armband ab etwa 599 bis 677 € (Mai bis Oktober); Preis laut eBay-Deals, Neuzustand, Armband, Verkäufer und Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Weit unter den gefundenen Preisen für das Vorgängermodell, Zustand vor dem Kauf prüfen.",
-   "quelle": "https://www.ebay.de/deals",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -15952,28 +15908,6 @@
    "preis_geprueft": "2026-12-01T13:03",
    "bild": "bilder/a1c0139cb1.webp",
    "neu_seit": "2026-11-27T09:31",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "MSI MPG 274URDFWDE E16M, 27 Zoll 4K/1080p",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0G6LJJHL2",
-   "preis_jetzt": 399.0,
-   "preis_vorher": 499.0,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf mit Zahlen genannt; PCGH-Preisvergleich (Geizhals-Daten) nennt den Preis als historischen Tiefstpreis, der Vergleichspreis stammt nur aus der Shop-Box",
-   "gilt_bis": "unbekannt",
-   "kurz": "27-Zoll-IPS-Monitor, laut PCGH 22 % unter dem Vergleichspreis im Black-Friday-Angebot.",
-   "quelle": "PCGH-Artikel vom 17.11.2026, https://www.pcgameshardware.de/Monitor-Display-Hardware-154105/News/Gaming-Monitor-OLED-Asu",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:30",
-   "bild": "bilder/730dfb1efe.webp",
-   "neu_seit": "2026-11-27T10:16",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -28612,17 +28546,17 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2954,
+ "bisher_gezeigt": 2951,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 316
+   "anzahl": 315
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 339
+   "anzahl": 337
   },
   {
    "kurz": "ueber-50",
@@ -28634,17 +28568,17 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 267,
+   "anzahl": 264,
    "unter": [
     {
      "name": "Smartphones & Tablets",
      "kurz": "smartphones-tablets",
-     "anzahl": 11
+     "anzahl": 10
     },
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 125
+     "anzahl": 123
     },
     {
      "name": "TV & Heimkino",
