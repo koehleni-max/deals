@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "fb7438913e098ead",
+ "fingerabdruck": "5634fcd6367d2ee7",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2597,204 +2597,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-01T13:03",
    "bild": "bilder/99817bafd6.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Jugend BahnCard 25 (6 bis 18 Jahre, 1 Jahr)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "Deutsche Bahn",
-   "link": "https://bahn.de/angebot/bahncard/bahncard25/jugendbahncard25",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 7.9,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - bahn.de nennt 7,90 € Regulärpreis und aktuell 0 €",
-   "gilt_bis": "12.12.2026",
-   "kurz": "25 % auf Flex- und Sparpreise, läuft automatisch aus; Bestellung braucht ein eigenes DB-Konto des Kindes.",
-   "quelle": "Finanztip, mydealz",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/c5b01d2ac4.webp",
-   "neu_seit": "2026-11-27T08:50",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "The Green Mountain Plant Cut 2 x 90 g gratis testen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Handel (Geld-zurück-Aktion The Green Mountain)",
-   "link": "https://thegreenmountain-testen.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 5.0,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion, Regalpreis nicht belegt",
-   "gilt_bis": "28.02.2027",
-   "kurz": "Packung mit Aktionssticker bis 5 € erstattet; 2.000 Plätze pro Woche.",
-   "quelle": "https://mygzg.de/gratis-testen/224-the-green-mountain-cut-linie",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/f49dc1cdbd.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "bwegt Wandkalender 2027 mit Zugmotiven",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "bwegt (Baden-Württemberg)",
-   "link": "https://bwegt.de/service/mediathek/bwegt-wandkalender",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kostenloser Werbeartikel ohne Verkaufspreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Kostenfrei per Online-Formular, ein Exemplar je Bestellung, Versand nur innerhalb Deutschlands.",
-   "quelle": "https://www.bwegt.de/service/mediathek/bwegt-wandkalender",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/290e3acd51.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Sparkassen-Haushaltskalender 2027",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Beratungsdienst Geld und Haushalt",
-   "link": "https://sparkasse.de/service/beratungsdienst-geld-und-haushalt.html",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kostenloser Ratgeber ohne Verkaufspreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Kalender mit Finanztipps, laut Deal-Seiten versandkostenfrei bestellbar (bis zu 5 Exemplare).",
-   "quelle": "https://www.kostenlos.de/kalender-2027",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/4b9ef3aaed.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Nutella Keksteller als Gratis-Zugabe (Kauf von 3 Aktionsprodukten)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Handel (Aktion Nutella)",
-   "link": "https://kostenlos.de/nutella-keksteller",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Zugabe ohne eigenen Verkaufspreis",
-   "gilt_bis": "31.01.2027",
-   "kurz": "Teller kommt versandkostenfrei, setzt aber den Kauf von drei Aktionsprodukten voraus; 77.777 Stück.",
-   "quelle": "https://www.kostenlos.de/nutella-keksteller",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/7ba58015b4.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "yfood Drink gratis testen (bis 3,99 € zurück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "yfood (Kauf im stationären Handel)",
-   "link": "http://yfood-gratis-testen.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 3.99,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; erstattet werden maximal 3,99 €",
-   "gilt_bis": "24.12.2026",
-   "kurz": "Ein Drink pro Person gratis, Online-Käufe zählen nicht, begrenztes Tageskontingent.",
-   "quelle": "DealDoktor, Aktionsseite",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/2d47cd4ce9.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "McCain P!ckers gratis testen (Geld zurück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "McCain (Aktionsseite)",
-   "link": "https://pickers-gratis.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 3.49,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Cashback-Aktion; 3,49 € ist der Erstattungshöchstbetrag",
-   "gilt_bis": "13.12.2026",
-   "kurz": "Eine Packung pro Person wird erstattet, das Wochenkontingent ist fast leer und füllt sich montags neu.",
-   "quelle": "https://www.kostenlos.de/pickers-gratis-testen",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "MyLove-MyLife vegane Produkte gratis testen (bis 3 Stück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "BioMarkt, Knuspr",
-   "link": "https://dealdoktor.de/user-deals/gratis-testen-mylove-mylife-vegane-produkte-bis-zu-837-e-zurueck",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 8.37,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; 2,79 € Erstattung je Produkt",
-   "gilt_bis": "13.12.2026",
-   "kurz": "Drei verschiedene Produkte auf einem Bon werden erstattet, Einreichung per WhatsApp.",
-   "quelle": "DealDoktor, mygzg.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/f34e623523.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Schwartau „the jam“ 220 g gratis testen",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Schwartau (Kauf im Handel)",
-   "link": "https://dealdoktor.de/user-deals/schwartau-the-jam-gratis-testen",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion; Preis eines Glases wird erstattet",
-   "gilt_bis": "15.12.2026",
-   "kurz": "Ein Glas pro Person und IBAN gratis, begrenztes Tageskontingent.",
-   "quelle": "DealDoktor, mygzg.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/51eaa59372.webp",
    "neu_seit": "2026-11-27T12:00",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -5506,28 +5308,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Lapierre Overvolt TR 4.6 2026 (600 Wh, 29 Zoll, Diamant)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Sport & Fahrrad",
-   "unterkategorie": "Fahrrad",
-   "shop": "fahrrad24.de",
-   "link": "https://pedali.de/produkt/lapierre-overvolt-tr-4.6-2026-600-wh-29-zoll-diamant-b40hv",
-   "preis_jetzt": 2519.9,
-   "preis_vorher": 4499.0,
-   "rabatt_prozent": 44,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - pedali.de: bisheriger Bestpreis 4.499 € vor Senkung am 12.11.; Tiefstpreis 6 Monate heute; Decathlon 3.381 €, bikes.de 4.499 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "E-Trekking-Bike mit 600 Wh, Preis seit 12.11. klar unter dem bisherigen Bestpreis und unter Vergleichsshop-Preisen.",
-   "quelle": "pedali.de (Black-Friday-Seite, Produktseite); Shopseite nicht direkt geöffnet",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/e1beff46ba.webp",
-   "neu_seit": "2026-11-27T10:07",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Winora Tria 9 2022 (500 Wh, 28 Zoll, E-Stadtrad)",
    "kategorie": "Sonstiges",
    "abteilung": "Sport & Fahrrad",
@@ -7442,28 +7222,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Paris – Die Stadt der Lichter (Brettspiel)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Spielzeug",
-   "shop": "Milan-Spiele",
-   "link": "https://milan-spiele.de/paris-die-stadt-der-lichter-p-27618.html",
-   "preis_jetzt": 9.9,
-   "preis_vorher": 15.19,
-   "rabatt_prozent": 35,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Amazon verlangt laut Übersicht 15,19 €",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Lagerndes Legespiel von Kosmos für unter 10 €, zzgl. Versand.",
-   "quelle": "brettspiel-news.de Black-Friday-Übersicht",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "bilder/1a8fe095e4.webp",
-   "neu_seit": "2026-11-27T13:19",
-   "stufe": "25-50",
-   "versand_offen": true
-  },
-  {
    "titel": "fischer DuoPower Universaldübel 6 x 30, 100 Stück",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -8494,28 +8252,6 @@
    "preis_geprueft": "2026-12-01T13:31",
    "bild": "bilder/8bbc16b26a.webp",
    "neu_seit": "2026-11-27T12:29",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Marantz Cinema 60 DAB AV-Receiver, schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "TV & Heimkino",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/287592028029",
-   "preis_jetzt": 911.0,
-   "preis_vorher": 1339.0,
-   "rabatt_prozent": 32,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf gefunden; Auditorium führte das Modell mit 1.339 € (Seitenstand 18.09.2026), Check24 ab rund 1.396 € (Stand unklar). Versand und Zustand ungeprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "AV-Receiver deutlich unter den gefundenen Preisen anderer Händler.",
-   "quelle": "https://www.ebay.de/d/seasonal",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -28040,7 +27776,7 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2928,
+ "bisher_gezeigt": 2916,
  "stufen": [
   {
    "kurz": "15-25",
@@ -28050,19 +27786,19 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 333
+   "anzahl": 330
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 211
+   "anzahl": 202
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 260,
+   "anzahl": 259,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -28077,7 +27813,7 @@
     {
      "name": "TV & Heimkino",
      "kurz": "tv-heimkino",
-     "anzahl": 24
+     "anzahl": 23
     },
     {
      "name": "Audio & Kopfhörer",
@@ -28104,7 +27840,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 130,
+   "anzahl": 121,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -28114,7 +27850,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 36
+     "anzahl": 28
     },
     {
      "name": "Zu verschenken",
@@ -28124,7 +27860,7 @@
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 13
+     "anzahl": 12
     }
    ]
   },
@@ -28246,12 +27982,12 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 69,
+   "anzahl": 68,
    "unter": [
     {
      "name": "Fahrrad",
      "kurz": "fahrrad",
-     "anzahl": 46
+     "anzahl": 45
     },
     {
      "name": "Fitness & Gym",
@@ -28317,12 +28053,12 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 86,
+   "anzahl": 85,
    "unter": [
     {
      "name": "Spielzeug",
      "kurz": "spielzeug",
-     "anzahl": 62
+     "anzahl": 61
     },
     {
      "name": "Bücher & Filme",
