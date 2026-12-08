@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "6d26516db645baf0",
+ "fingerabdruck": "fb7438913e098ead",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7244,28 +7244,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Reolink Duo 2V PoE 4K Dual-Objektiv-Kamera",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Kameras",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/178426305280",
-   "preis_jetzt": 95.99,
-   "preis_vorher": 149.99,
-   "rabatt_prozent": 36,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur undatierter Shopvergleich: anderes eBay-Angebot 149,99 €, Kaufland 159,99 € mit angebotenem 15-%-Gutschein; Preis laut eBay-Aktionsseite, Produktseite und Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Deutlich unter den gefundenen Angeboten, der Vergleich ist aber schwach belegt.",
-   "quelle": "https://www.ebay.de/d/seasonal",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "fischer Meister-Box Dübel-Set, 132-teilig",
    "kategorie": "Sonstiges",
    "abteilung": "Werkzeug & Baumarkt",
@@ -12964,28 +12942,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Reolink Duo 3 WiFi 16MP Dual-Objektiv-Kamera",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Kameras",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/177838067723",
-   "preis_jetzt": 122.99,
-   "preis_vorher": 159.99,
-   "rabatt_prozent": 23,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Vergleich: früherer Aktionspreis 159,99 €, Check24 ab 184,79 € (älterer Stand); Preis laut eBay-Aktionsseite, Produktseite und Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Günstiger als der frühere Aktionspreis; mit PERFECTEBAY10 eventuell rund 110,69 €.",
-   "quelle": "https://www.ebay.de/d/seasonal",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Astro Bot (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -18284,28 +18240,6 @@
    "preis_geprueft": "2026-12-02T03:00",
    "bild": "bilder/9ce2ad25b1.webp",
    "neu_seit": "2026-11-27T12:15",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "VITURE Luma XR-Brille",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "TV & Heimkino",
-   "shop": "eBay",
-   "link": "https://ebay.de/itm/206571699141",
-   "preis_jetzt": 259.0,
-   "preis_vorher": 309.0,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Shopvergleich: Amazon zum Black Friday 309 €; Preis laut eBay-Aktionsseite, Modellvariante, Produktseite und Versand nicht geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Schon ohne Code günstiger als bei Amazon.",
-   "quelle": "https://www.ebay.de/d/seasonal",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T12:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:38",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -28106,17 +28040,17 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2931,
+ "bisher_gezeigt": 2928,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 314
+   "anzahl": 312
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 334
+   "anzahl": 333
   },
   {
    "kurz": "ueber-50",
@@ -28128,7 +28062,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 263,
+   "anzahl": 260,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -28143,7 +28077,7 @@
     {
      "name": "TV & Heimkino",
      "kurz": "tv-heimkino",
-     "anzahl": 25
+     "anzahl": 24
     },
     {
      "name": "Audio & Kopfhörer",
@@ -28158,7 +28092,7 @@
     {
      "name": "Kameras",
      "kurz": "kameras",
-     "anzahl": 5
+     "anzahl": 3
     },
     {
      "name": "Software",
