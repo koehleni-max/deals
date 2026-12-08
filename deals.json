@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "af646094d7646a35",
+ "fingerabdruck": "fa806b1c709ddfd7",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3148,94 +3148,6 @@
    "preis_geprueft": "2026-12-01T11:00",
    "bild": "bilder/d07a2f7620.webp",
    "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Komplettes Schlafzimmer mit Eckschrank, ein Spiegel gerissen (PLZ 76297)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/mobel/komplettes-schlafzimmer-mit-eckkleider_i630018",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Verschenk-Anzeige ohne Handelspreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Doppelbett, Nachttische, Kommoden und Eckschrank in gutem Gebrauchtzustand, Selbstabbau.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T09:30",
-   "bild": "bilder/ce4168f781.webp",
-   "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Wandregalbretter in verschiedenen Längen (Stutensee-Büchig)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/buromobel/wandregal_i630077",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Verschenk-Anzeige ohne Handelspreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Bretter für Stauregale in Keller oder Werkstatt.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T09:30",
-   "bild": "bilder/73c7a1ab25.webp",
-   "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Großes Sonnenblumenbild mit Rahmen, ca. 97,5 x 77,5 cm (Rheinstetten-Forchheim)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/deko-artikel/groses-bild-mit-rahmen_i629566",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Verschenk-Anzeige ohne Handelspreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Gerahmtes Wandbild, eingestellt am 23.11.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T09:30",
-   "bild": "bilder/092792d3f6.webp",
-   "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Jetpac Eterna Reise-eSIM kostenlos mit 4 x 100 MB pro Jahr (Neukunden)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "Jetpac",
-   "link": "https://dealdoktor.de/user-deals/black-friday-angebot-fuer-neue-jetpac-eterna-nutzer-kostenlose-dauerhaft-gueltige-esim-plus-30-rabatt-auf-guthabenaufladungen",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Neukundenaktion; Angaben laut dealdoktor, nicht auf der Anbieterseite geprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "Dauerhaft gültige eSIM mit etwas Datenvolumen bei Ankunft an neuen Reisezielen, Registrierung und App nötig.",
-   "quelle": "dealdoktor.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T09:30",
-   "bild": "bilder/5ec282fd45.webp",
-   "neu_seit": "2026-11-27T13:08",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -28766,7 +28678,7 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2961,
+ "bisher_gezeigt": 2957,
  "stufen": [
   {
    "kurz": "15-25",
@@ -28781,7 +28693,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 231
+   "anzahl": 227
   }
  ],
  "abteilungen": [
@@ -28830,7 +28742,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 150,
+   "anzahl": 146,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -28845,12 +28757,12 @@
     {
      "name": "Zu verschenken",
      "kurz": "zu-verschenken",
-     "anzahl": 88
+     "anzahl": 85
     },
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 14
+     "anzahl": 13
     }
    ]
   },
