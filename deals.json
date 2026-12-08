@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "219f8b5869634575",
+ "fingerabdruck": "063740729f12d77d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -1938,138 +1938,6 @@
    "preis_geprueft": "2026-12-01T15:00",
    "bild": "bilder/4f902fdc4f.webp",
    "neu_seit": "2026-11-27T13:23",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "2 Wilson-Tennisschläger K Blade 88 (Ettlingen)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/sportartikel/2-wilson-tennisschlager-k-blade-88_i629473",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - private Verschenk-Anzeige ohne Marktpreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Zwei gebrauchte Schläger, die neue Griffbänder brauchen.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/0f5914fec5.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Sofa (Karlsruhe-Neureut)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/mobel/ein-sofa-zu-verschenken_i628525",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - private Verschenk-Anzeige ohne Marktpreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Kostenloses Sofa; Maße und Zustand bitte vorab erfragen.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Ergobaby Manduca Babytrage (Stutensee-Büchig)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/kinderzubehor/babytrage_i630389",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - private Verschenk-Anzeige ohne Preisverlauf",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Markentrage kostenlos, Zustand nicht angegeben.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/d558ef5197.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Bauknecht-Waschtrockner, Trockenfunktion defekt (Söllingen)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Zu verschenken",
-   "shop": "Verschenkmarkt Landkreis Karlsruhe",
-   "link": "https://verschenkmarkt-landkreis-karlsruhe.de/haushaltsgerate/waschmaschine_i629576",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - private Verschenk-Anzeige ohne Marktpreis",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Waschen funktioniert, das Trocknen ist defekt.",
-   "quelle": "Verschenkmarkt Landkreis Karlsruhe",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/1a01703e0d.webp",
-   "neu_seit": "2026-11-27T10:43",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Spotify Premium Individual 3 Monate für 0 € (Neukunden)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "Spotify",
-   "link": "https://spotify.com/de/premium",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 38.97,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Aboaktion; die Anbieterseite nennt 12,99 € pro Monat nach dem Gratiszeitraum",
-   "gilt_bis": "31.12.2026",
-   "kurz": "Nur für Konten ohne früheres Premium; danach 12,99 € im Monat, daher rechtzeitig kündigen.",
-   "quelle": "https://www.spotify.com/de/premium/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/11038ed1fc.webp",
-   "neu_seit": "2026-11-27T12:30",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "MyLove-MyLife vegane Joghurtalternativen gratis testen (bis zu 3 Produkte)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "MyLove-MyLife (Herstellerseite)",
-   "link": "https://mylove-mylife.at/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 2.79,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Cashback-Aktion; 2,79 € ist der Erstattungshöchstbetrag je Produkt",
-   "gilt_bis": "13.12.2026",
-   "kurz": "Bis zu 8,37 € zurück für drei verschiedene Produkte auf einem Kassenbon.",
-   "quelle": "https://www.kostenlos.de/mylove-mylife-gratis-testen",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/55f8b4d8b0.webp",
-   "neu_seit": "2026-11-27T12:30",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -7068,28 +6936,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Telekom Prepaid-Jahrestarif mit 360 statt 240 GB",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "Telekom",
-   "link": "https://telekom.de/shop/tarife/prepaid-jahrestarif",
-   "preis_jetzt": 99.95,
-   "preis_vorher": 149.93,
-   "rabatt_prozent": 33,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - gleicher Preis, 50 % mehr Daten (laut Telekom-Seite 30 statt 20 GB je Monat); Vergleichswert ist rechnerisch zum bisherigen GB-Preis, andere Anbieter im Telekom-Netz bieten derzeit ähnliche Aktionen",
-   "gilt_bis": "12.01.2027",
-   "kurz": "Einmalig 99,95 € (rechnerisch 8,33 € je Monat), 12 Monate, 30 GB je Monat im Telekom-Netz, für Neuverträge.",
-   "quelle": "teltarif, Telekom",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "adidas Essentials T-Shirt (Herren)",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -8454,28 +8300,6 @@
    "versand_offen": true
   },
   {
-   "titel": "PYUR Pure Speed 250 Kabel-Internet (250 Mbit/s)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "PYUR",
-   "link": "https://pyur.com/privat/internet/250-mbit",
-   "preis_jetzt": 20.0,
-   "preis_vorher": 28.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - mobiflip und teltarif: 28 € in der Aktion vom 06.10. bis 10.11.2026",
-   "gilt_bis": "08.12.2026",
-   "kurz": "Dauerhaft 20 € im Monat; dazu 19,99 € Anschluss, 24 Monate Laufzeit und gegebenenfalls 9,99 € Routerversand, nur im PYUR-Gebiet.",
-   "quelle": "teltarif.de, mobiflip.de, pyur.com",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "XGIMI Vibe One Mobiler Beamer mit Akku",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -8890,28 +8714,6 @@
    "preis_geprueft": "2026-12-04T03:00",
    "bild": "bilder/0f51e9f8b5.webp",
    "neu_seit": "2026-11-28T16:05",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Tropical Islands Tageskarte, pro Person",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Lidl Reisen",
-   "link": "https://experiences.lidl-reisen.de/tropical-islands-ticket-aktion-experience",
-   "preis_jetzt": 25.0,
-   "preis_vorher": 34.9,
-   "rabatt_prozent": 28,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit der offiziellen Website (mindestens 34,90 €, Stand 16.10.); Lidl streicht 42 €, bietet die Karte aber schon seit September ab 25 € an",
-   "gilt_bis": "unbekannt",
-   "kurz": "Günstiger als beim Park selbst; Saunalandschaft nicht enthalten, Ticket nicht kostenfrei stornierbar.",
-   "quelle": "inside-digital.de, mydealz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/4ca37022a6.webp",
-   "neu_seit": "2026-11-27T12:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -9792,28 +9594,6 @@
    "preis_geprueft": "2026-12-01T15:30",
    "bild": "",
    "neu_seit": "2026-11-27T13:08",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Hotel Wilder Mann Meersburg, 3 Nächte mit Frühstück (2 zahlen), pro Person",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Kurz-mal-weg",
-   "link": "https://urlaubspiraten.kurz-mal-weg.de/hotel-wilder-mann-ht104634?offer=228820",
-   "preis_jetzt": 187.5,
-   "preis_vorher": 252.0,
-   "rabatt_prozent": 26,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Booking-Vergleich für denselben Zeitraum: 252 € pro Person",
-   "gilt_bis": "unbekannt",
-   "kurz": "Eine Nacht am Bodensee geschenkt; Kurtaxe von 3,20 € pro Person und Tag extra.",
-   "quelle": "urlaubspiraten.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "bilder/1d2b5c2385.webp",
-   "neu_seit": "2026-11-27T12:59",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -13888,28 +13668,6 @@
    "versand_offen": true
   },
   {
-   "titel": "klarmobil Allnet Flat 400 GB 5G, Vodafone-Netz (24 Monate)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "klarmobil",
-   "link": "https://klarmobil.de/tarife/allnet-flat/allnet-flat-400-gb/P-4896760",
-   "preis_jetzt": 19.99,
-   "preis_vorher": 24.99,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; dealdoktor nennt 24,99 € als regulären Preis, otelo verlangt 24,99 € schon für 250 GB",
-   "gilt_bis": "unbekannt",
-   "kurz": "400 GB für 19,99 € im Monat ohne Anschlusspreis und ohne Preissprung nach 24 Monaten.",
-   "quelle": "dealdoktor.de, klarmobil.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:11",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "De'Longhi Magnifica S ECAM21.116.B Kaffeevollautomat",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -15974,28 +15732,6 @@
    "preis_geprueft": "2026-12-01T15:00",
    "bild": "bilder/21276435b1.webp",
    "neu_seit": "2026-11-27T08:59",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "PŸUR Pure Speed 500 (Kabel/Glasfaser, 500 Mbit/s)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "PŸUR",
-   "link": "https://pyur.com/privat/internet/500-mbit",
-   "preis_jetzt": 25.0,
-   "preis_vorher": 30.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - breitband-dsl-kabel.de nannte mit Stand 22.10. noch 30 € (nur ein Messpunkt)",
-   "gilt_bis": "unbekannt",
-   "kurz": "500 Mbit/s für 25 € bei 24 Monaten Laufzeit, zzgl. 19,99 € Anschluss; nur im PŸUR-Netzgebiet.",
-   "quelle": "pyur.com, breitband-dsl-kabel.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:16",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -26390,22 +26126,22 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2853,
+ "bisher_gezeigt": 2841,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 302
+   "anzahl": 300
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 306
+   "anzahl": 302
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 173
+   "anzahl": 167
   }
  ],
  "abteilungen": [
@@ -26454,7 +26190,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 97,
+   "anzahl": 91,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -26464,24 +26200,24 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 25
+     "anzahl": 24
     },
     {
      "name": "Zu verschenken",
      "kurz": "zu-verschenken",
-     "anzahl": 60
+     "anzahl": 56
     },
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 8
+     "anzahl": 7
     }
    ]
   },
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 25,
+   "anzahl": 21,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -26491,12 +26227,12 @@
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 17
+     "anzahl": 15
     },
     {
      "name": "Internet & DSL",
      "kurz": "internet-dsl",
-     "anzahl": 6
+     "anzahl": 4
     }
    ]
   },
@@ -26684,12 +26420,12 @@
   {
    "name": "Reisen",
    "kurz": "reisen",
-   "anzahl": 4,
+   "anzahl": 2,
    "unter": [
     {
      "name": "Urlaub & Hotel",
      "kurz": "urlaub-hotel",
-     "anzahl": 4
+     "anzahl": 2
     }
    ]
   }
