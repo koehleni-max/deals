@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-08T03:00",
- "fingerabdruck": "dd31ad9b3acd9890",
+ "fingerabdruck": "cc6b0e44cf7cb4be",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3236,28 +3236,6 @@
    "preis_geprueft": "2026-12-01T09:30",
    "bild": "bilder/5ec282fd45.webp",
    "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Rockstar Energy Mocktails gratis testen (bis 3 Dosen)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Rockstar (Kauf im Handel)",
-   "link": "https://dealdoktor.de/user-deals/rockstar-mocktails-aktion-119-e-cashback-fuer-bis-zu-3-dosen-sichern",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 1.19,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion mit festen 1,19 € je Dose; bei höherem Ladenpreis nicht ganz kostenlos",
-   "gilt_bis": "28.02.2027",
-   "kurz": "Bis zu 3,57 € zurück über den Code unter der goldenen Lasche, ohne Kassenbon.",
-   "quelle": "DealDoktor",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T07:34",
-   "bild": "bilder/537590320e.webp",
-   "neu_seit": "2026-11-27T12:00",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -28832,7 +28810,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2968,
+ "bisher_gezeigt": 2967,
  "stufen": [
   {
    "kurz": "15-25",
@@ -28847,7 +28825,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 232
+   "anzahl": 231
   }
  ],
  "abteilungen": [
@@ -28896,7 +28874,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 151,
+   "anzahl": 150,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -28906,7 +28884,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 45
+     "anzahl": 44
     },
     {
      "name": "Zu verschenken",
