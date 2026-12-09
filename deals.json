@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-08T03:00",
- "fingerabdruck": "c15142a8dbf355f5",
+ "stand": "2026-12-09T03:15",
+ "fingerabdruck": "7f2f930387c12349",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8388,6 +8388,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Corsair 2800X RS-R ARGB Micro-ATX-Gehäuse",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0GWDKRZC8",
+   "preis_jetzt": 54.9,
+   "preis_vorher": 73.24,
+   "rabatt_prozent": 25,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - camelcamelcamel: 54,90 € seit 27.11., Durchschnitt 73,24 €, Höchstpreis 79,90 €",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Micro-ATX-Gehäuse mit ARGB-Lüftern.",
+   "quelle": "camelcamelcamel.com",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-02T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-28T07:07",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Sunlu PA6-GF Filament 1 kg plus 1 kg PP 2.0 gratis",
    "kategorie": "Sonstiges",
    "abteilung": "3D-Druck",
@@ -9023,6 +9045,28 @@
    "bild": "bilder/02378a67bb.webp",
    "neu_seit": "2026-12-04T08:08",
    "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "GL.iNet Slate 7 (GL-BE3600) Wi-Fi-7-Reiserouter",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon.de (Marktplatz-Angebot, Verkäufer nicht geprüft)",
+   "link": "https://amazon.de/dp/B0F2MR53D6",
+   "preis_jetzt": 125.99,
+   "preis_vorher": 165.99,
+   "rabatt_prozent": 24,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - camelcamelcamel (Neu, Drittanbieter): 165,99 € am 01.12., Durchschnitt 157,20 €, Tiefstpreis 125,99 € am 27.11.; der Preis liegt damit auf dem bisherigen Tiefstpreis",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Wi-Fi-7-Reiserouter; Verkäufer vor dem Kauf prüfen.",
+   "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T13:08",
+   "stufe": "15-25",
    "versand_offen": null
   },
   {
@@ -24327,12 +24371,12 @@
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 277
+   "anzahl": 278
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 278
+   "anzahl": 279
   },
   {
    "kurz": "ueber-50",
@@ -24344,7 +24388,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 231,
+   "anzahl": 233,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24354,7 +24398,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 115
+     "anzahl": 117
     },
     {
      "name": "TV & Heimkino",
