@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-09T03:15",
- "fingerabdruck": "7f2f930387c12349",
+ "fingerabdruck": "e261f01326eaba8a",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8404,7 +8404,7 @@
    "quelle": "camelcamelcamel.com",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-12-02T03:00",
-   "bild": "",
+   "bild": "bilder/3db7cd8d06.webp",
    "neu_seit": "2026-11-28T07:07",
    "stufe": "25-50",
    "versand_offen": null
@@ -9064,7 +9064,7 @@
    "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
+   "bild": "bilder/f57f767c25.webp",
    "neu_seit": "2026-11-27T13:08",
    "stufe": "15-25",
    "versand_offen": null
