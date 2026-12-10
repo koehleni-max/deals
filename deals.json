@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-10T03:00",
- "fingerabdruck": "7ecb7843cbb6148d",
+ "fingerabdruck": "68794555f2b80f45",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -1964,28 +1964,6 @@
    "versand_offen": true
   },
   {
-   "titel": "Cyberpunk 2077 (PC, Steam)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PC-Spiele",
-   "shop": "Steam",
-   "link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077",
-   "preis_jetzt": 17.99,
-   "preis_vorher": 59.99,
-   "rabatt_prozent": 70,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich nur mit dem regulären Preis (auch mydealz nennt 59,99 €); das Spiel ist in Sales öfter reduziert",
-   "gilt_bis": "10.12.2026",
-   "kurz": "Rollenspiel-Hit für unter 20 € als Download.",
-   "quelle": "mydealz, Steam",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-10T03:00",
-   "bild": "bilder/44197129f1.webp",
-   "neu_seit": "2026-11-27T09:59",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Die Piratenschule – Geisterschiff voraus, Hardcover, gut (Karlsruhe)",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -2664,28 +2642,6 @@
    "preis_geprueft": "2026-12-10T03:00",
    "bild": "bilder/fcfb1df92e.webp",
    "neu_seit": "2026-11-27T12:53",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Steinberg VST Live 3, Live-Performance-Software (Download-Vollversion)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Software",
-   "shop": "Steinberg",
-   "link": "https://www.steinberg.net/de/vst-live",
-   "preis_jetzt": 74.5,
-   "preis_vorher": 145.0,
-   "rabatt_prozent": 49,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Thomann nennt als 30-Tage-Bestpreis 145 €, regulär 149 €",
-   "gilt_bis": "10.12.2026",
-   "kurz": "Vollversion mit Dauerlizenz in den Steinberg Cyber Deals zum halben Preis.",
-   "quelle": "https://www.steinberg.net/de/promotion/cyber-deals/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-09T03:15",
-   "bild": "",
-   "neu_seit": "2026-12-05T08:06",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -14682,6 +14638,29 @@
  ],
  "abgelaufen": [
   {
+   "titel": "Cyberpunk 2077 (PC, Steam)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "PC-Spiele",
+   "shop": "Steam",
+   "link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077",
+   "preis_jetzt": 17.99,
+   "preis_vorher": 59.99,
+   "rabatt_prozent": 70,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Vergleich nur mit dem regulären Preis (auch mydealz nennt 59,99 €); das Spiel ist in Sales öfter reduziert",
+   "gilt_bis": "10.12.2026",
+   "kurz": "Rollenspiel-Hit für unter 20 € als Download.",
+   "quelle": "mydealz, Steam",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-10T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:59",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Silent Hill 2 (PC, Steam)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -15064,6 +15043,29 @@
    "gilt_bis": "09.12.2026",
    "kurz": "Umfangreiche Vocal-Workstation fast zum halben Preis.",
    "quelle": "https://www.thomann.de/de/klevgrand_altitude.htm",
+   "aktion": "",
+   "preis_geprueft": "2026-12-09T03:15",
+   "bild": "",
+   "neu_seit": "2026-12-05T08:06",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Steinberg VST Live 3, Live-Performance-Software (Download-Vollversion)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Software",
+   "shop": "Steinberg",
+   "link": "https://www.steinberg.net/de/vst-live",
+   "preis_jetzt": 74.5,
+   "preis_vorher": 145.0,
+   "rabatt_prozent": 49,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Thomann nennt als 30-Tage-Bestpreis 145 €, regulär 149 €",
+   "gilt_bis": "10.12.2026",
+   "kurz": "Vollversion mit Dauerlizenz in den Steinberg Cyber Deals zum halben Preis.",
+   "quelle": "https://www.steinberg.net/de/promotion/cyber-deals/",
    "aktion": "",
    "preis_geprueft": "2026-12-09T03:15",
    "bild": "",
@@ -23834,52 +23836,6 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "MagentaMobil L Young mit unbegrenztem Datenvolumen (bis 27 Jahre)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "freenet",
-   "link": "https://freenet.de/p/P-4497715",
-   "preis_jetzt": 24.95,
-   "preis_vorher": 29.95,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Telekom-Preis laut teltarif und mydealz",
-   "gilt_bis": "07.12.2026",
-   "kurz": "Unlimited für 60 Monate; die Angaben zum Anschlusspreis sind widersprüchlich, also im Warenkorb prüfen.",
-   "quelle": "freenet Produktseite, teltarif, mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:19",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "MagentaMobil M Black Deal (SIM-only, unbegrenzt 5G, 24 Monate, Telekom-Netz)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "freenet (Angebot über tariffuxx.de verlinkt)",
-   "link": "https://tariffuxx.de/handytarife/angebot/60086",
-   "preis_jetzt": 24.95,
-   "preis_vorher": 49.95,
-   "rabatt_prozent": 50,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf verfügbar; Vergleich mit dem Telekom-Grundpreis (teltarif.de und Telekom-Black-Friday-Übersicht via tariffuxx.de) stützt den Rabatt",
-   "gilt_bis": "unbekannt (Aktion ohne Enddatum angegeben)",
-   "kurz": "Unbegrenzte 5G-Daten im Telekom-Netz für 24,95 € im Monat, Anschluss 0 € statt 39,99 €; danach 49,95 €, daher nur für 24 Monate günstig.",
-   "quelle": "tariffuxx.de Black-Friday-Angebot; Vergleich teltarif.de, Telekom-Black-Friday-Übersicht",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T10:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:19",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "ausverkauft"
   }
  ],
  "bisher_gezeigt": 2804,
@@ -23892,19 +23848,19 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 274
+   "anzahl": 273
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 118
+   "anzahl": 117
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 228,
+   "anzahl": 227,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -23939,7 +23895,7 @@
     {
      "name": "Software",
      "kurz": "software",
-     "anzahl": 11
+     "anzahl": 10
     }
    ]
   },
@@ -23990,7 +23946,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 25,
+   "anzahl": 24,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -24015,7 +23971,7 @@
     {
      "name": "PC-Spiele",
      "kurz": "pc-spiele",
-     "anzahl": 3
+     "anzahl": 2
     }
    ]
   },
