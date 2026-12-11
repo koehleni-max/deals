@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-10T03:00",
- "fingerabdruck": "bf4a70da512ab099",
+ "stand": "2026-12-11T03:00",
+ "fingerabdruck": "399e8ccdaf12982d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -15125,29 +15125,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "be quiet! Pure Base 600, schallgedämmter Midi-Tower, schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Alternate",
-   "link": "https://www.alternate.de/be-quiet/PURE-BASE-600-Tower-Geh%C3%A4use/html/product/1301672",
-   "preis_jetzt": 47.89,
-   "preis_vorher": 63.98,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - DealToro/Geizhals: 31-Tage-Median 65,88 € Artikelpreis, jetzt 39,90 € plus Versand",
-   "gilt_bis": "ca. 15.12.2026",
-   "kurz": "Gedämmtes Gehäuse mit zwei Lüftern klar unter dem Preis der letzten Wochen, 39,90 € plus 7,99 € Versand.",
-   "quelle": "https://www.dealtoro.de/deal/8529586-be-quiet-pure-base-600-schwarz-schallgedaemmt-1559571/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-09T03:15",
-   "bild": "",
-   "neu_seit": "2026-12-05T08:06",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Steinberg SpectraLayers Elements 13, Update von Elements 9 bis 12 (Download)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -23748,9 +23725,32 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Mammut Crag Winter Leggings (black, Damen)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Damen",
+   "shop": "Zalando",
+   "link": "https://zalando.de/mammut-tights-black-m7341e04o-q11.html",
+   "preis_jetzt": 104.0,
+   "preis_vorher": 130.0,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Niedrigster Preis in 30 Tagen vor der Preissenkung\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Winter-Leggings, 20 % unter dem niedrigsten Preis der 30 Tage vor der Preissenkung; Verkauf durch Mammut selbst.",
+   "quelle": "Zalando Black-Friday-Übersicht Damen, Artikelseite geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T11:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:04",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2813,
+ "bisher_gezeigt": 2812,
  "stufen": [
   {
    "kurz": "15-25",
