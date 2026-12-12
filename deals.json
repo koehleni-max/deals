@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-12T03:00",
- "fingerabdruck": "017d9c8544126185",
+ "fingerabdruck": "a4b08b5bd85e8f8c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14744,29 +14744,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "ASUS Prime 750W Gold Black Edition Netzteil",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0GFXFKSR1",
-   "preis_jetzt": 59.9,
-   "preis_vorher": 93.39,
-   "rabatt_prozent": 36,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - camelcamelcamel: 70,81 € am 06.12. (Tiefstpreis), Durchschnitt 93,39 €",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "750-Watt-Netzteil, 80 PLUS Gold.",
-   "quelle": "camelcamelcamel.com, WinFuture Amazon-Deals",
-   "aktion": "",
-   "preis_geprueft": "2026-12-10T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-08T08:06",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Lexar NM620 256-GB-SSD (M.2 2280, PCIe 3.0 x4, NVMe, 3D-TLC-NAND)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -23528,9 +23505,32 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Mammut Blackfin III Mid Snowboot (black, Damen)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Schuhe",
+   "shop": "Zalando",
+   "link": "https://zalando.de/mammut-blackfin-iii-mid-women-hikingschuh-black-black-m7341a032-q11.html",
+   "preis_jetzt": 144.0,
+   "preis_vorher": 179.95,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
+   "gilt_bis": "unbekannt",
+   "kurz": "Damen-Winterstiefel, Startpreis 30 % unter dem Monatsmedianpreis.",
+   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T11:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:04",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2808,
+ "bisher_gezeigt": 2807,
  "stufen": [
   {
    "kurz": "15-25",
