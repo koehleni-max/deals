@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-11T03:00",
- "fingerabdruck": "7cb8fa3c1e5d4705",
+ "stand": "2026-12-12T03:00",
+ "fingerabdruck": "2db6b75dec21a914",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7046,6 +7046,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Sharkoon Rebel P20 White 1000 W Netzteil (ATX 3.1)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B0F2XTJQDG",
+   "preis_jetzt": 111.65,
+   "preis_vorher": 153.98,
+   "rabatt_prozent": 27,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Shopvergleich laut snipz und mydealz (11.12., Galaxus 153,98 €)",
+   "gilt_bis": "unbekannt",
+   "kurz": "1000-W-Netzteil in Weiß, rund 42 € günstiger als beim Vergleichshändler.",
+   "quelle": "https://snipz.de/2026/sharkoon-rebel-p20-1000w-netzteil-weiss/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-12T03:00",
+   "bild": "bilder/c384ebd977.webp",
+   "neu_seit": "2026-12-04T08:08",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "TCL 75C7L (75 Zoll SQD-Mini-LED)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -7398,28 +7420,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Sharkoon Rebel P20 White 1000 W Netzteil (ATX 3.1, vollmodular)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0F2XTJQDG",
-   "preis_jetzt": 111.65,
-   "preis_vorher": 153.98,
-   "rabatt_prozent": 27,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein vollständiger Verlauf; Galaxus 153,98 € am 21.10., andere Shops am 02.12. rund 159 € plus Versand; Amazon liegt aber schon seit mindestens 21.11. bei etwa 109 bis 116 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Vollmodulares 1000-Watt-Netzteil deutlich unter den Preisen anderer Shops.",
-   "quelle": "https://www.hardwareschotte.de/preisvergleich/Sharkoon-Rebel-P20-1000W-weiss-p22307275",
-   "aktion": "",
-   "preis_geprueft": "2026-12-12T03:00",
-   "bild": "bilder/c384ebd977.webp",
-   "neu_seit": "2026-12-04T08:08",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "SanDisk Extreme microSDXC 1 TB (A2, V30, bis 190 MB/s)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -7550,6 +7550,28 @@
    "neu_seit": "2026-11-27T10:43",
    "stufe": "25-50",
    "versand_offen": null
+  },
+  {
+   "titel": "Starlink Mini Internet Kit",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://www.mediamarkt.de/de/product/_starlink-mini-internet-kit-2953441.html",
+   "preis_jetzt": 139.0,
+   "preis_vorher": 187.99,
+   "rabatt_prozent": 26,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - idealo zeigt 27 % unter dem 90-Tage-Durchschnitt der günstigsten Tagespreise; der Aktionspreis läuft schon seit Ende November",
+   "gilt_bis": "unbekannt",
+   "kurz": "Mobiles Satelliten-Internet günstig; zur Nutzung ist ein kostenpflichtiger Starlink-Tarif nötig.",
+   "quelle": "https://snipz.de/2026/starlink-mini-internet-kit/",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-07T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-02T08:04",
+   "stufe": "25-50",
+   "versand_offen": true
   },
   {
    "titel": "LG F4WX703Y Waschmaschine, 13 kg",
@@ -13294,6 +13316,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Lenovo Idea Tab 11\" (4/128 GB, WLAN) mit Schutzhülle",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Smartphones & Tablets",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_lenovo-idea-tab-tablet-128-gb-11-zoll-grau-3004646.html",
+   "preis_jetzt": 159.0,
+   "preis_vorher": 190.19,
+   "rabatt_prozent": 16,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Shopvergleich laut snipz (10.12., idealo: Kaufland 190,19 € ohne Hülle); dasselbe Set gab es laut mydealz schon für 169 €",
+   "gilt_bis": "unbekannt",
+   "kurz": "Günstiges 11-Zoll-Tablet zum Surfen und Streamen, Hülle inklusive.",
+   "quelle": "https://snipz.de/2026/lenovo-idea-tab-11-zoll-128-gb-159/",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:26",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:15",
+   "stufe": "15-25",
+   "versand_offen": true
+  },
+  {
    "titel": "Ghost of Yōtei (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -16561,29 +16605,6 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "ausverkauft"
-  },
-  {
-   "titel": "Starlink Mini Internet-Kit (Satellitenantenne mit WLAN-Router, Hardware ohne Tarif)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_starlink-mini-internet-kit-2953441.html",
-   "preis_jetzt": 139.0,
-   "preis_vorher": 185.99,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Ein Preisverlauf war nicht abrufbar. Der Vergleich mit anderen Shops stützt den Rabatt. Dealgott nennt am 01.12.2026 als günstigstes anderes Angebot 185,99 € inkl. Versand. mydealz nennt am 28.11. 187,99 €. Die MediaMarkt-UVP liegt bei 199 €. Der Preis von 139 € steht auf der MediaMarkt-Produ",
-   "gilt_bis": "07.12.2026, 08:59 Uhr, solange der Vorrat reicht",
-   "kurz": "Kompaktes Satelliten-Internet-Kit mit integriertem WLAN-Router (WiFi 5), 25 % unter dem günstigsten anderen Anbieter. Für den Betrieb ist ein separater, kostenpflichtiger Starlink-Tarif nötig, der nicht im Preis enthalten ist.",
-   "quelle": "Dealgott (01.12.2026), mydealz-Deal vom 28.11.2026; Preis auf der MediaMarkt-Produktseite geprüft",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-02T08:04",
-   "stufe": "25-50",
-   "versand_offen": true,
-   "grund": "Aktion beendet"
   },
   {
    "titel": "Sharkoon M30 Black ATX-PC-Gehäuse",
@@ -23484,19 +23505,42 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Multipower Whey Protein Shake, Strawberry, 420 g",
+   "kategorie": "Sonstiges",
+   "abteilung": "Drogerie & Gesundheit",
+   "unterkategorie": "Gesundheit",
+   "shop": "Vitafy",
+   "link": "https://vitafy.de/products/whey-protein-shake-420g?variant=46158689861889",
+   "preis_jetzt": 15.99,
+   "preis_vorher": 21.99,
+   "rabatt_prozent": 27,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - proteindex.de (seit 21.10.2026): üblich 21,99 €; Shopseite nicht abrufbar",
+   "gilt_bis": "unbekannt",
+   "kurz": "6 € unter dem üblichen Preis, ohne eventuellen Versand.",
+   "quelle": "proteindex.de",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T12:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T13:01",
+   "stufe": "25-50",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2812,
+ "bisher_gezeigt": 2808,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 261
+   "anzahl": 262
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 273
+   "anzahl": 274
   },
   {
    "kurz": "ueber-50",
@@ -23508,17 +23552,17 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 228,
+   "anzahl": 230,
    "unter": [
     {
      "name": "Smartphones & Tablets",
      "kurz": "smartphones-tablets",
-     "anzahl": 7
+     "anzahl": 8
     },
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 125
+     "anzahl": 126
     },
     {
      "name": "TV & Heimkino",
