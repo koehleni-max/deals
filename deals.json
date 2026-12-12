@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-12T03:00",
- "fingerabdruck": "a4b08b5bd85e8f8c",
+ "fingerabdruck": "01bab2c91e4344ad",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -45,28 +45,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-12T03:00",
    "bild": "bilder/890290158b.webp",
-   "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Jugend BahnCard 25 ein Jahr kostenlos (6 bis 18 Jahre)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Abos & Gutscheine",
-   "shop": "Deutsche Bahn",
-   "link": "https://monsterdealz.de/magazin/jugend-bahncard",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 7.9,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - regulärer Preis 7,90 € laut monsterdealz und mydealz; bahn.de nicht geprüft",
-   "gilt_bis": "12.12.2026",
-   "kurz": "25 % Rabatt für 12 Monate, endet automatisch, eigenes DB-Konto fürs Kind nötig; laut monsterdealz soll die Aktion über den 12.12. hinaus bis Ende 2027 weiterlaufen.",
-   "quelle": "monsterdealz, mydealz Magazin, Finanztip",
-   "aktion": "",
-   "preis_geprueft": "2026-12-12T03:00",
-   "bild": "bilder/52286d336f.webp",
    "neu_seit": "2026-11-27T09:57",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -14330,6 +14308,29 @@
  ],
  "abgelaufen": [
   {
+   "titel": "Jugend BahnCard 25 ein Jahr kostenlos (6 bis 18 Jahre)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Abos & Gutscheine",
+   "shop": "Deutsche Bahn",
+   "link": "https://monsterdealz.de/magazin/jugend-bahncard",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 7.9,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - regulärer Preis 7,90 € laut monsterdealz und mydealz; bahn.de nicht geprüft",
+   "gilt_bis": "12.12.2026",
+   "kurz": "25 % Rabatt für 12 Monate, endet automatisch, eigenes DB-Konto fürs Kind nötig; laut monsterdealz soll die Aktion über den 12.12. hinaus bis Ende 2027 weiterlaufen.",
+   "quelle": "monsterdealz, mydealz Magazin, Finanztip",
+   "aktion": "",
+   "preis_geprueft": "2026-12-12T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "De'Longhi Magnifica S ECAM21.116.B Kaffeevollautomat",
    "kategorie": "Sonstiges",
    "abteilung": "Haushalt & Küche",
@@ -23047,6 +23048,29 @@
    "grund": "Aktion beendet"
   },
   {
+   "titel": "Flix Guthabenkarte 20 € (nur in der Filiale, ab 30.11.)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Reisen",
+   "unterkategorie": "Bahn & Bus",
+   "shop": "Aldi Süd",
+   "link": "https://netzwelt.de/schnaeppchen/261295-flixbus-gerne-guenstig-reist-sollte-aldi-amazon-vorbeischauen.html",
+   "preis_jetzt": 17.0,
+   "preis_vorher": 20.0,
+   "rabatt_prozent": 15,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Vergleich mit dem Kartenwert; laut netzwelt.de und bahndampf.de, auf der Aldi-Seite nicht gefunden",
+   "gilt_bis": "12.12.2026, solange Vorrat",
+   "kurz": "20 € Fahrtguthaben für 17 € an der Kasse.",
+   "quelle": "netzwelt.de, bahndampf.de",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T13:03",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:00",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "TP-Link RE330 WLAN-Repeater",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -23157,6 +23181,29 @@
    "preis_geprueft": "2026-12-01T12:30",
    "bild": "",
    "neu_seit": "2026-11-27T12:00",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Jugend BahnCard 25 (6 bis 18 Jahre, 1 Jahr)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Abos & Gutscheine",
+   "shop": "Deutsche Bahn",
+   "link": "https://bahn.de/angebot/bahncard/bahncard25/jugendbahncard25",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 7.9,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - bahn.de nennt 7,90 € Regulärpreis und aktuell 0 €",
+   "gilt_bis": "12.12.2026",
+   "kurz": "25 % auf Flex- und Sparpreise, läuft automatisch aus; Bestellung braucht ein eigenes DB-Konto des Kindes.",
+   "quelle": "Finanztip, mydealz",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T12:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:50",
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
@@ -23459,78 +23506,9 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Snickers Low Sugar High Protein Bar, White Chocolate, 12 x 57 g",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Gesundheit",
-   "shop": "Vitafy",
-   "link": "https://vitafy.de/products/snickers-low-sugar-high-protein-bar-12x57g?variant=46158689239297",
-   "preis_jetzt": 23.49,
-   "preis_vorher": 33.99,
-   "rabatt_prozent": 31,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - proteindex.de (seit 21.10.2026): üblich 33,99 €; Shopseite nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "Rund 1,96 € je Riegel, ohne eventuellen Versand.",
-   "quelle": "proteindex.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:01",
-   "stufe": "25-50",
-   "versand_offen": true,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Multipower Whey Protein Shake, Strawberry, 420 g",
-   "kategorie": "Sonstiges",
-   "abteilung": "Drogerie & Gesundheit",
-   "unterkategorie": "Gesundheit",
-   "shop": "Vitafy",
-   "link": "https://vitafy.de/products/whey-protein-shake-420g?variant=46158689861889",
-   "preis_jetzt": 15.99,
-   "preis_vorher": 21.99,
-   "rabatt_prozent": 27,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - proteindex.de (seit 21.10.2026): üblich 21,99 €; Shopseite nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "6 € unter dem üblichen Preis, ohne eventuellen Versand.",
-   "quelle": "proteindex.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T12:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:01",
-   "stufe": "25-50",
-   "versand_offen": true,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Mammut Blackfin III Mid Snowboot (black, Damen)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Mode",
-   "unterkategorie": "Schuhe",
-   "shop": "Zalando",
-   "link": "https://zalando.de/mammut-blackfin-iii-mid-women-hikingschuh-black-black-m7341a032-q11.html",
-   "preis_jetzt": 144.0,
-   "preis_vorher": 179.95,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Zalando-Artikelseite: \"Medianpreis des Artikels im letzten Monat unter Ausschluss von Aktionspreisen\"",
-   "gilt_bis": "unbekannt",
-   "kurz": "Damen-Winterstiefel, Startpreis 30 % unter dem Monatsmedianpreis.",
-   "quelle": "Zalando Black-Friday-Übersicht Schuhe, Artikelseite geprüft",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T11:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:04",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2807,
+ "bisher_gezeigt": 2809,
  "stufen": [
   {
    "kurz": "15-25",
@@ -23545,7 +23523,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 115
+   "anzahl": 114
   }
  ],
  "abteilungen": [
@@ -23594,7 +23572,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 64,
+   "anzahl": 63,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -23614,7 +23592,7 @@
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 5
+     "anzahl": 4
     }
    ]
   },
