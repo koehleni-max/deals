@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-12T03:00",
- "fingerabdruck": "8ebc697ed2f1810b",
+ "stand": "2026-12-13T03:00",
+ "fingerabdruck": "0592601b1ee4235e",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -11904,28 +11904,6 @@
    "preis_geprueft": "2026-12-13T03:00",
    "bild": "bilder/a32bf3b98d.webp",
    "neu_seit": "2026-11-28T13:21",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Turtle Beach Vulcan II TKL Pro, TKL-Tastatur mit Magnetschaltern, DE-Layout",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_turtle-beach-vulcan-ii-tkl-pro-linear-gaming-tastatur-mechanisch-kabelgebunden-schwarz-2938304.html",
-   "preis_jetzt": 62.98,
-   "preis_vorher": 77.98,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Geizhals-Tagespreis am 29.11. bei 71,99 €, jetzt 55 € Artikelpreis; nächster Shop außerhalb MediaMarkt/Saturn heute 130,90 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Hall-Effekt-Tastatur mit Rapid Trigger auf Tiefstpreisniveau, 55 € plus 5,99 € Lieferung (Marktabholung 2,99 €).",
-   "quelle": "https://www.elitegear.io/gaming-gear/hall-effect-tastatur/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-13T03:00",
-   "bild": "bilder/fa42606820.webp",
-   "neu_seit": "2026-12-05T08:06",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -23882,12 +23860,12 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2834,
+ "bisher_gezeigt": 2833,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 270
+   "anzahl": 269
   },
   {
    "kurz": "25-50",
@@ -23904,7 +23882,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 251,
+   "anzahl": 250,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -23914,7 +23892,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 143
+     "anzahl": 142
     },
     {
      "name": "TV & Heimkino",
