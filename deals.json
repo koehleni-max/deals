@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-13T03:00",
- "fingerabdruck": "9e6cf81f81a7aa1e",
+ "fingerabdruck": "87973f25e84d22ba",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7260,7 +7260,7 @@
    "quelle": "Alternate X-MAS-Aktion (Cooling)",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
+   "bild": "bilder/82b51134f4.webp",
    "neu_seit": "2026-11-27T10:15",
    "stufe": "25-50",
    "versand_offen": null
@@ -12562,7 +12562,7 @@
    "quelle": "mydealz",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T22:58",
-   "bild": "",
+   "bild": "bilder/d6da82c434.webp",
    "neu_seit": "2026-11-27T08:39",
    "stufe": "15-25",
    "versand_offen": true
