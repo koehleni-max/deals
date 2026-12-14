@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-14T03:00",
- "fingerabdruck": "5808526b9e7d39ed",
+ "fingerabdruck": "393d7ce0998e79a0",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7458,7 +7458,7 @@
    "quelle": "camelcamelcamel.com",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-11-30T22:26",
-   "bild": "",
+   "bild": "bilder/cf5523bfd2.webp",
    "neu_seit": "2026-11-30T07:04",
    "stufe": "25-50",
    "versand_offen": null
