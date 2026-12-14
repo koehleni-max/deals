@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-14T03:00",
- "fingerabdruck": "082d714ce147d830",
+ "fingerabdruck": "52ecbe22341bf6d0",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -4514,28 +4514,6 @@
    "neu_seit": "2026-11-27T13:42",
    "stufe": "25-50",
    "versand_offen": true
-  },
-  {
-   "titel": "NETGEAR GS348PP 48-Port PoE+ Gigabit Switch",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B082JF5YJ7",
-   "preis_jetzt": 269.9,
-   "preis_vorher": 429.85,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - camelcamelcamel: Tiefstpreis 274,90 € (06.12.), Durchschnitt 432,17 €; Vergleichspreis 429,85 € laut testbericht.de, andere Shops 400–450 €",
-   "gilt_bis": "14.12.2026",
-   "kurz": "Unmanaged Switch mit 48 PoE+-Ports; Preis stammt aus WinFuture, Amazon-Seite zeigte ihn nicht.",
-   "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
-   "aktion": "",
-   "preis_geprueft": "2026-12-11T03:00",
-   "bild": "bilder/b00b74c6e1.webp",
-   "neu_seit": "2026-12-09T08:07",
-   "stufe": "25-50",
-   "versand_offen": null
   },
   {
    "titel": "CHESTO Full HD Beamer (Heimkino-Projektor, Full HD)",
@@ -11688,28 +11666,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Zyxel XGS1210-12 Multi-Gigabit Switch",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0CHNY2BKQ",
-   "preis_jetzt": 105.89,
-   "preis_vorher": 132.56,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - camelcamelcamel: 132,56 € am 06.12., Durchschnitt 136,35 €, alter Tiefstpreis 118,07 €; Angebotspreis aus WinFuture, auf der Shopseite nicht sichtbar",
-   "gilt_bis": "14.12.2026",
-   "kurz": "Smart-Managed-Switch mit Multi-Gigabit-Ports.",
-   "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
-   "aktion": "",
-   "preis_geprueft": "2026-12-14T03:00",
-   "bild": "bilder/551bbb6c79.webp",
-   "neu_seit": "2026-12-09T08:07",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "ASUS TUF Gaming 850W Gold EVO Netzteil",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -15056,6 +15012,29 @@
  ],
  "abgelaufen": [
   {
+   "titel": "Zyxel XGS1210-12 Multi-Gigabit Switch",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0CHNY2BKQ",
+   "preis_jetzt": 105.89,
+   "preis_vorher": 132.56,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - camelcamelcamel: 132,56 € am 06.12., Durchschnitt 136,35 €, alter Tiefstpreis 118,07 €; Angebotspreis aus WinFuture, auf der Shopseite nicht sichtbar",
+   "gilt_bis": "14.12.2026",
+   "kurz": "Smart-Managed-Switch mit Multi-Gigabit-Ports.",
+   "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
+   "aktion": "",
+   "preis_geprueft": "2026-12-14T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-09T08:07",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Antwortpost vom Weihnachtsmann, Christkind oder Nikolaus",
    "kategorie": "Sonstiges",
    "abteilung": "Gratis & zu verschenken",
@@ -15698,6 +15677,29 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "NETGEAR GS348PP 48-Port PoE+ Gigabit Switch",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B082JF5YJ7",
+   "preis_jetzt": 269.9,
+   "preis_vorher": 429.85,
+   "rabatt_prozent": 37,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - camelcamelcamel: Tiefstpreis 274,90 € (06.12.), Durchschnitt 432,17 €; Vergleichspreis 429,85 € laut testbericht.de, andere Shops 400–450 €",
+   "gilt_bis": "14.12.2026",
+   "kurz": "Unmanaged Switch mit 48 PoE+-Ports; Preis stammt aus WinFuture, Amazon-Seite zeigte ihn nicht.",
+   "quelle": "WinFuture Amazon-Deals, camelcamelcamel.com",
+   "aktion": "",
+   "preis_geprueft": "2026-12-11T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-09T08:07",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   },
   {
    "titel": "Samsung Galaxy Z Fold7 256 GB Silber",
@@ -24164,6 +24166,29 @@
    "grund": "Aktion beendet"
   },
   {
+   "titel": "Interrail Italien-Pass Jugend, 6 Reisetage in 1 Monat",
+   "kategorie": "Sonstiges",
+   "abteilung": "Reisen",
+   "unterkategorie": "Bahn & Bus",
+   "shop": "Interrail",
+   "link": "https://vr.fi/en/train-tickets/interrail",
+   "preis_jetzt": 138.0,
+   "preis_vorher": 184.0,
+   "rabatt_prozent": 25,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Preise laut vr.fi, kein Preisverlauf; vor dem Kauf auf interrail.com gegenprüfen",
+   "gilt_bis": "14.12.2026",
+   "kurz": "Länderpass für Italien in der Aktion 46 € günstiger.",
+   "quelle": "vr.fi",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T13:03",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:00",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Spa Resort Geinberg (Österreich), 1 Nacht für 2 mit Halbpension, Therme und Sauna",
    "kategorie": "Sonstiges",
    "abteilung": "Reisen",
@@ -24185,88 +24210,19 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "De Bonte Wever (Niederlande), 2 Nächte für 2 All-inclusive mit Badewelt",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/de-bonte-wever",
-   "preis_jetzt": 298.0,
-   "preis_vorher": 358.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; Urlaubspiraten nennt 358 € auf der Hotel-Website (Anreise 10.01.)",
-   "gilt_bis": "01.12.2026",
-   "kurz": "Ab 149 € pro Person inklusive Essen, Getränken und Bowling, City-Tax kommt vor Ort hinzu.",
-   "quelle": "Urlaubspiraten, Travelcircus Black Week",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Essense Baltic Resort & Spa (polnische Ostsee), 1 Nacht für 2 mit Frühstück und Wellness",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Urlaub & Hotel",
-   "shop": "Travelcircus",
-   "link": "https://travelcircus.de/essense-resort",
-   "preis_jetzt": 80.0,
-   "preis_vorher": 96.4,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; Vergleich laut mydealz, Urlaubspiraten nennt 122 € bei Booking (Genius); Trivago zeigte für einen anderen Termin auch 71 € (Leistungen unklar)",
-   "gilt_bis": "01.12.2026",
-   "kurz": "Rund 40 € pro Person mit Frühstück und Wasserwelt; der Vorteil hängt stark vom Termin ab.",
-   "quelle": "mydealz, Urlaubspiraten, Travelcircus Black Week",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Flix Guthabenkarte 20 € (nur in der Filiale, ab 30.11.)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Reisen",
-   "unterkategorie": "Bahn & Bus",
-   "shop": "Aldi Süd",
-   "link": "https://netzwelt.de/schnaeppchen/261295-flixbus-gerne-guenstig-reist-sollte-aldi-amazon-vorbeischauen.html",
-   "preis_jetzt": 17.0,
-   "preis_vorher": 20.0,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Kartenwert; laut netzwelt.de und bahndampf.de, auf der Aldi-Seite nicht gefunden",
-   "gilt_bis": "12.12.2026, solange Vorrat",
-   "kurz": "20 € Fahrtguthaben für 17 € an der Kasse.",
-   "quelle": "netzwelt.de, bahndampf.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T13:03",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2860,
+ "bisher_gezeigt": 2861,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 278
+   "anzahl": 277
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 294
+   "anzahl": 293
   },
   {
    "kurz": "ueber-50",
@@ -24278,7 +24234,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 276,
+   "anzahl": 274,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24288,7 +24244,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 167
+     "anzahl": 165
     },
     {
      "name": "TV & Heimkino",
