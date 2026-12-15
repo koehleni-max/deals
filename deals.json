@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-15T03:00",
- "fingerabdruck": "44990e141a7e7e2d",
+ "fingerabdruck": "76dd36fd772c5cd8",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2884,6 +2884,28 @@
    "preis_geprueft": "2026-12-14T03:00",
    "bild": "bilder/25638ee341.webp",
    "neu_seit": "2026-11-27T10:07",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Sharkoon SKILLER SGK50 S2 PBT Gaming-Tastatur, weiß, DE-Layout, Gateron G Pro 3.0 Yellow (mechanisch, kabelgebunden, 96 %)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Alternate",
+   "link": "https://alternate.de/Sharkoon/SKILLER-SGK50-S2-PBT-Gaming-Tastatur/html/product/100038634",
+   "preis_jetzt": 59.9,
+   "preis_vorher": 108.05,
+   "rabatt_prozent": 45,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Vergleich am 15.12.2026 auf heise.de: Notebooksbilliger 82,79 €, Mindfactory 108,05 € (+8,90 € Versand), Galaxus 109,41 €, die meisten Shops 108–111 €; Amazon.de ebenfalls 59,90 €; Alternate-Seite zeigt Streichpreis 109,90 €",
+   "gilt_bis": "18.12.2026 (Countdown auf der Alternate-Seite, max. 2 Stück ",
+   "kurz": "Variante mit PBT-Tastenkappen, versandkostenfrei. Der nächstgünstige Shop (Notebooksbilliger, 82,79 €) liegt noch rund 28 % darüber, die übrigen Shops bei etwa 108 €.",
+   "quelle": "Alternate X-MAS-Sale (Kategorie Tastatur), Preisvergleich heise.de",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:41",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -24376,7 +24398,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 297
+   "anzahl": 298
   },
   {
    "kurz": "ueber-50",
@@ -24388,7 +24410,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 285,
+   "anzahl": 286,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24398,7 +24420,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 180
+     "anzahl": 181
     },
     {
      "name": "TV & Heimkino",
