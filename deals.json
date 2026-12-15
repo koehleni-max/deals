@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-14T03:00",
- "fingerabdruck": "ac6647edb7a6c451",
+ "stand": "2026-12-15T03:00",
+ "fingerabdruck": "44990e141a7e7e2d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -18570,29 +18570,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "Sharkoon Rebel P20 SFX 850 W, vollmodulares SFX-Netzteil",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Alternate",
-   "link": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-850W-PC-Netzteil/html/product/100029495",
-   "preis_jetzt": 109.9,
-   "preis_vorher": 169.84,
-   "rabatt_prozent": 35,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - PCBaumeister: üblich 169,84 €; Mindfactory 169,95 €, MediaMarkt-Marktplatz 187,69 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Kompaktes 850-W-Netzteil versandfrei rund 60 € unter den anderen Angeboten.",
-   "quelle": "https://pcbaumeister.de/komponenten/netzteile/sharkoon-rebel-p20-sfx-850w",
-   "aktion": "",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-05T18:08",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "be quiet! Dark Rock Pro 5 CPU-Luftkühler, schwarz",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -24364,9 +24341,32 @@
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Advanced Companion Drone System (Unreal-Engine-Plugin) gratis",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Spiele & Apps",
+   "shop": "Fab (Epic Games)",
+   "link": "https://fab.com/listings/205d550d-0a5f-4d5c-9f3e-8f6254b9dc4f",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 60.15,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlaufsdienst; 60,15 € ist der Listenpreis in den Daten der Produktseite, die Gratisaktion steht auf der Fab-Aktionsseite",
+   "gilt_bis": "01.12.2026 15:59",
+   "kurz": "Drohnen-Begleiter mit KI und Multiplayer-Unterstützung für eigene Spieleprojekte.",
+   "quelle": "https://www.fab.com/de/limited-time-free",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T14:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:30",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2891,
+ "bisher_gezeigt": 2889,
  "stufen": [
   {
    "kurz": "15-25",
