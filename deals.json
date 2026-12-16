@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-15T03:00",
- "fingerabdruck": "05a8100ca32178b3",
+ "fingerabdruck": "7bf4616d312e8c1d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -13866,28 +13866,6 @@
    "versand_offen": true
   },
   {
-   "titel": "ASUS Vivobook 17 X1704VA-AU885W – 17,3\" FHD, Core 5 120U, 16 GB RAM, 512 GB SSD",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "notebooksbilliger.de",
-   "link": "https://www.notebooksbilliger.de/asus+vivobook+17+x1704va+au885w+909202",
-   "preis_jetzt": 577.99,
-   "preis_vorher": 699.0,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geizhals zeigt nur zwei Shops: NBB 569 € und techonly 699 € (Stand 10.12., 08:06; ein weiterer Anbieter 779,99 €). Auch gegen 699 € plus 9,90 € Versand sind es 18 %. Der Geizhals-Verlauf war nicht lesbar.",
-   "gilt_bis": "16.12.2026",
-   "kurz": "17,3-Zoll-Notebook mit 60-Hz-IPS-Display (Full HD), 512 GB PCIe-4.0-SSD, Windows 11 Home, 2 Jahre Garantie.",
-   "quelle": "winfuture (NBB-Last-Minute-Angebote)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-11T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-29T13:03",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Ghost of Yōtei (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -14544,28 +14522,6 @@
    "preis_geprueft": "2026-12-14T03:00",
    "bild": "bilder/3ad2c46832.webp",
    "neu_seit": "2026-11-27T12:43",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "Verbatim Vi5000 SSD 1 TB, M.2 PCIe 4.0",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "notebooksbilliger.de",
-   "link": "https://www.notebooksbilliger.de/verbatim+vi5000+ssd+1tb+m2+2280+pcie+gen4+818489",
-   "preis_jetzt": 138.99,
-   "preis_vorher": 165.89,
-   "rabatt_prozent": 16,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf mit höherem Vorpreis gefunden; die Vergleichsseiten zeigen 133 € als niedrigsten Preis der letzten 30 Tage. Die anderen Shops liegen bei 150,37–182,15 € (Galaxus 165,89 €, Computeruniverse 174,90 €, Jacob 182,15 €). Gesamtpreis gegen Galaxus: 16 % günstiger.",
-   "gilt_bis": "16.12.2026",
-   "kurz": "Interne NVMe-SSD mit 1 TB, bis 5.000 MB/s lesend, 3 Jahre Garantie. Der NAND-Typ (TLC/QLC) wird vom Hersteller nicht genannt.",
-   "quelle": "winfuture (NBB-Last-Minute-Angebote)",
-   "aktion": "",
-   "preis_geprueft": "2026-12-11T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-10T08:06",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -16341,6 +16297,52 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "ausverkauft"
+  },
+  {
+   "titel": "ASUS Vivobook 17 X1704VA-AU885W – 17,3\" FHD, Core 5 120U, 16 GB RAM, 512 GB SSD",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "notebooksbilliger.de",
+   "link": "https://www.notebooksbilliger.de/asus+vivobook+17+x1704va+au885w+909202",
+   "preis_jetzt": 577.99,
+   "preis_vorher": 699.0,
+   "rabatt_prozent": 17,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Geizhals zeigt nur zwei Shops: NBB 569 € und techonly 699 € (Stand 10.12., 08:06; ein weiterer Anbieter 779,99 €). Auch gegen 699 € plus 9,90 € Versand sind es 18 %. Der Geizhals-Verlauf war nicht lesbar.",
+   "gilt_bis": "16.12.2026",
+   "kurz": "17,3-Zoll-Notebook mit 60-Hz-IPS-Display (Full HD), 512 GB PCIe-4.0-SSD, Windows 11 Home, 2 Jahre Garantie.",
+   "quelle": "winfuture (NBB-Last-Minute-Angebote)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-11T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-29T13:03",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Verbatim Vi5000 SSD 1 TB, M.2 PCIe 4.0",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "notebooksbilliger.de",
+   "link": "https://www.notebooksbilliger.de/verbatim+vi5000+ssd+1tb+m2+2280+pcie+gen4+818489",
+   "preis_jetzt": 138.99,
+   "preis_vorher": 165.89,
+   "rabatt_prozent": 16,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf mit höherem Vorpreis gefunden; die Vergleichsseiten zeigen 133 € als niedrigsten Preis der letzten 30 Tage. Die anderen Shops liegen bei 150,37–182,15 € (Galaxus 165,89 €, Computeruniverse 174,90 €, Jacob 182,15 €). Gesamtpreis gegen Galaxus: 16 % günstiger.",
+   "gilt_bis": "16.12.2026",
+   "kurz": "Interne NVMe-SSD mit 1 TB, bis 5.000 MB/s lesend, 3 Jahre Garantie. Der NAND-Typ (TLC/QLC) wird vom Hersteller nicht genannt.",
+   "quelle": "winfuture (NBB-Last-Minute-Angebote)",
+   "aktion": "",
+   "preis_geprueft": "2026-12-11T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-10T08:06",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   },
   {
    "titel": "Cyberpunk 2077 (PC, Steam)",
@@ -24230,52 +24232,6 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "MagentaMobil M Young mit 200 GB 5G (bis 27 Jahre)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "freenet",
-   "link": "https://freenet.de/p/P-4401530",
-   "preis_jetzt": 19.95,
-   "preis_vorher": 24.95,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Telekom-Preis laut teltarif",
-   "gilt_bis": "07.12.2026",
-   "kurz": "200 GB für 60 Monate im Telekom-Netz, 24 Monate Mindestlaufzeit.",
-   "quelle": "freenet Produktseite, teltarif",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:11",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "congstar Zuhause 250 Flex (DSL), ohne Laufzeit",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "congstar",
-   "link": "https://congstar.de/internet/zuhause/dsl/congstar-zuhause-250-flex",
-   "preis_jetzt": 42.0,
-   "preis_vorher": 52.08,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Anbieterangaben; der reine Grundpreis sinkt von 45 auf 42 € (7 %)",
-   "gilt_bis": "07.12.2026",
-   "kurz": "Monatlich kündbar, 0 € Bereitstellung und keine Routermiete; der Vorteil von 19 % gilt nur mit Mietrouter.",
-   "quelle": "congstar.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
  "bisher_gezeigt": 2888,
@@ -24283,7 +24239,7 @@
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 283
+   "anzahl": 281
   },
   {
    "kurz": "25-50",
@@ -24300,7 +24256,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 284,
+   "anzahl": 282,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24310,7 +24266,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 180
+     "anzahl": 178
     },
     {
      "name": "TV & Heimkino",
