@@ -1,32 +1,10 @@
 {
  "stand": "2026-12-15T03:00",
- "fingerabdruck": "5044ccef1ea10e17",
+ "fingerabdruck": "bec39a999f25054c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
  "alle": [
-  {
-   "titel": "Pepsi, Schwip Schwap oder 7UP 1 l Mehrweg gratis testen (Geld zurück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "PepsiCo (Aktionsseite)",
-   "link": "https://pepsi-gratistesten.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 1.39,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Cashback-Aktion; 1,39 € ist die Erstattungspauschale beim Kastenkauf, bei Einzelflaschen zählt der Bonpreis",
-   "gilt_bis": "15.12.2026",
-   "kurz": "Bis zu zwei Teilnahmen pro Person, erstattet wird ohne Pfand und höchstens 500-mal am Tag.",
-   "quelle": "https://www.dealdoktor.de/user-deals/pepsi-schwip-schwap-7up-gratis-testen-bis-zu-278-e-cashback-sichern/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-15T03:00",
-   "bild": "bilder/f5d624fd30.webp",
-   "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
   {
    "titel": "Kinderhörbuch \"Der Süßigkeiten-Dieb\" (MP3) gratis",
    "kategorie": "Sonstiges",
@@ -1102,28 +1080,6 @@
    "preis_geprueft": "2026-12-15T03:00",
    "bild": "bilder/128edd5cf2.webp",
    "neu_seit": "2026-11-27T13:08",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Ruins To Fortress (PC, Early Access) gratis zum Behalten",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Steam",
-   "link": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 6.99,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - angekündigter Preis ab Version 1.0 (Shopseite nennt 6,99 US-Dollar), noch kein Verlauf",
-   "gilt_bis": "15.12.2026",
-   "kurz": "Wer vor Version 1.0 spielt, behält das Survival-Aufbauspiel dauerhaft kostenlos.",
-   "quelle": "mydealz, Steam-Shopseite",
-   "aktion": "",
-   "preis_geprueft": "2026-12-14T03:00",
-   "bild": "bilder/cc4ac4c427.webp",
-   "neu_seit": "2026-11-27T09:57",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -4252,28 +4208,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Wildwuchs (Kosmos, Gesellschaftsspiel)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Spielzeug",
-   "shop": "Hugendubel",
-   "link": "https://hugendubel.de/de/spielwaren/kasper_lapp-wildwuchs-50262533-produkt-details.html",
-   "preis_jetzt": 13.74,
-   "preis_vorher": 21.99,
-   "rabatt_prozent": 38,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf gefunden; Geizhals-Angebote ca. 21,99 bis 30,73 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Fast halb so teuer wie das günstigste Geizhals-Angebot, zzgl. Versand (Höhe auf der Produktseite nicht genannt).",
-   "quelle": "https://www.hugendubel.de/de/category/90671/spielwaren_sonderangebote.html",
-   "aktion": "",
-   "preis_geprueft": "2026-12-09T03:15",
-   "bild": "bilder/6e5f61451b.webp",
-   "neu_seit": "2026-11-27T12:58",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Stellar Blade (PS5, Amazon)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -4754,28 +4688,6 @@
    "preis_geprueft": "2026-12-15T03:00",
    "bild": "bilder/04715dffe7.webp",
    "neu_seit": "2026-11-27T13:33",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Adobe Lightroom inkl. Classic mit 1 TB, 1 Jahr Prepaid ohne automatische Verlängerung",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Software",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B076JT5MX2",
-   "preis_jetzt": 59.0,
-   "preis_vorher": 92.0,
-   "rabatt_prozent": 36,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - amzly zeigt -46 % gegenüber dem 90-Tage-Schnitt; Amazon-Preis vor dem Kauf prüfen",
-   "gilt_bis": "unbekannt",
-   "kurz": "Ein Jahr Lightroom samt Cloudspeicher für etwas mehr als die Hälfte des zuletzt üblichen Preises.",
-   "quelle": "https://amzly.de/kategorie/tablets",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-09T03:15",
-   "bild": "bilder/3fdbf7a541.webp",
-   "neu_seit": "2026-11-28T10:08",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -8938,28 +8850,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Corsair 2800X RS-R ARGB Micro-ATX-Gehäuse",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0GWDKRZC8",
-   "preis_jetzt": 54.9,
-   "preis_vorher": 73.24,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - camelcamelcamel: 54,90 € seit 27.11., Durchschnitt 73,24 €, Höchstpreis 79,90 €",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Micro-ATX-Gehäuse mit ARGB-Lüftern.",
-   "quelle": "camelcamelcamel.com",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-02T03:00",
-   "bild": "bilder/3db7cd8d06.webp",
-   "neu_seit": "2026-11-28T07:07",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Saros (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -12788,28 +12678,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Hama USB-Hub Ultra Slim, 4 Ports, mit USB-C-Adapter",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0C5JP8JPK",
-   "preis_jetzt": 13.87,
-   "preis_vorher": 16.99,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich anderer Shops (idealo laut Dealgott, 05.12.)",
-   "gilt_bis": "15.12.2026",
-   "kurz": "Lohnt nur mit Prime oder im Warenkorb ab 49 €, sonst frisst der Versand (3,99 €) den Rabatt auf.",
-   "quelle": "https://www.dealgott.de/category/computer-buro/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-15T03:00",
-   "bild": "bilder/70950e97c4.webp",
-   "neu_seit": "2026-12-13T08:09",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Thermaltake Toughpower PT 850 W Netzteil (80 Plus Platinum, ATX 3.1)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -15188,6 +15056,52 @@
  ],
  "abgelaufen": [
   {
+   "titel": "Pepsi, Schwip Schwap oder 7UP 1 l Mehrweg gratis testen (Geld zurück)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratisproben & Freebies",
+   "shop": "PepsiCo (Aktionsseite)",
+   "link": "https://pepsi-gratistesten.de/",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 1.39,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Cashback-Aktion; 1,39 € ist die Erstattungspauschale beim Kastenkauf, bei Einzelflaschen zählt der Bonpreis",
+   "gilt_bis": "15.12.2026",
+   "kurz": "Bis zu zwei Teilnahmen pro Person, erstattet wird ohne Pfand und höchstens 500-mal am Tag.",
+   "quelle": "https://www.dealdoktor.de/user-deals/pepsi-schwip-schwap-7up-gratis-testen-bis-zu-278-e-cashback-sichern/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-15T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Hama USB-Hub Ultra Slim, 4 Ports, mit USB-C-Adapter",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B0C5JP8JPK",
+   "preis_jetzt": 13.87,
+   "preis_vorher": 16.99,
+   "rabatt_prozent": 18,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Vergleich anderer Shops (idealo laut Dealgott, 05.12.)",
+   "gilt_bis": "15.12.2026",
+   "kurz": "Lohnt nur mit Prime oder im Warenkorb ab 49 €, sonst frisst der Versand (3,99 €) den Rabatt auf.",
+   "quelle": "https://www.dealgott.de/category/computer-buro/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-15T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-13T08:09",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Corsair Sabre v2 Pro Ultralight Wireless Gaming-Maus, Schwarz",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -15209,6 +15123,29 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Ruins To Fortress (PC, Early Access) gratis zum Behalten",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Spiele & Apps",
+   "shop": "Steam",
+   "link": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 6.99,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - angekündigter Preis ab Version 1.0 (Shopseite nennt 6,99 US-Dollar), noch kein Verlauf",
+   "gilt_bis": "15.12.2026",
+   "kurz": "Wer vor Version 1.0 spielt, behält das Survival-Aufbauspiel dauerhaft kostenlos.",
+   "quelle": "mydealz, Steam-Shopseite",
+   "aktion": "",
+   "preis_geprueft": "2026-12-14T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   },
   {
    "titel": "Tribit StormBox Blast Bluetooth-Lautsprecher (mit Prime)",
@@ -24317,100 +24254,31 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Aktion beendet"
-  },
-  {
-   "titel": "congstar Zuhause Glasfaser 600 Flex (600 Mbit/s, monatlich kündbar)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "congstar",
-   "link": "https://congstar.de/internet/zuhause/glasfaser/congstar-zuhause-600-flex",
-   "preis_jetzt": 45.0,
-   "preis_vorher": 55.0,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf; 55 € ist der auf der Seite genannte reguläre Preis, o2 verlangt regulär 59,99 € schon für 300 Mbit/s Glasfaser",
-   "gilt_bis": "07.12.2026",
-   "kurz": "600 Mbit/s zum Preis des 300er-Tarifs, ohne Bereitstellungspreis und Routermiete, nur an Adressen mit Telekom-Glasfaser.",
-   "quelle": "inside-digital.de, congstar.de",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Post-Apocalyptic Factory (Unreal-Engine-Assetpaket) gratis",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Fab (Epic Games)",
-   "link": "https://fab.com/listings/c0226253-11f0-425d-8b2c-df9c42c73f49",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 27.33,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlaufsdienst; 27,33 € ist der Listenpreis in den Daten der Produktseite (ohne Steuern), die Gratisaktion steht auf der Fab-Aktionsseite",
-   "gilt_bis": "01.12.2026 15:59",
-   "kurz": "Umgebungspaket für Spieleentwickler, das nach dem Sichern dauerhaft nutzbar bleibt.",
-   "quelle": "https://www.fab.com/de/limited-time-free",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:30",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Advanced Companion Drone System (Unreal-Engine-Plugin) gratis",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Fab (Epic Games)",
-   "link": "https://fab.com/listings/205d550d-0a5f-4d5c-9f3e-8f6254b9dc4f",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 60.15,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlaufsdienst; 60,15 € ist der Listenpreis in den Daten der Produktseite, die Gratisaktion steht auf der Fab-Aktionsseite",
-   "gilt_bis": "01.12.2026 15:59",
-   "kurz": "Drohnen-Begleiter mit KI und Multiplayer-Unterstützung für eigene Spieleprojekte.",
-   "quelle": "https://www.fab.com/de/limited-time-free",
-   "aktion": "",
-   "preis_geprueft": "2026-12-01T14:30",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:30",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2889,
+ "bisher_gezeigt": 2891,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 283
+   "anzahl": 282
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 298
+   "anzahl": 295
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 109
+   "anzahl": 107
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 286,
+   "anzahl": 283,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24420,7 +24288,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 181
+     "anzahl": 179
     },
     {
      "name": "TV & Heimkino",
@@ -24445,24 +24313,24 @@
     {
      "name": "Software",
      "kurz": "software",
-     "anzahl": 15
+     "anzahl": 14
     }
    ]
   },
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 58,
+   "anzahl": 56,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
      "kurz": "gratis-spiele-apps",
-     "anzahl": 3
+     "anzahl": 2
     },
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 5
+     "anzahl": 4
     },
     {
      "name": "Zu verschenken",
@@ -24660,12 +24528,12 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 72,
+   "anzahl": 71,
    "unter": [
     {
      "name": "Spielzeug",
      "kurz": "spielzeug",
-     "anzahl": 50
+     "anzahl": 49
     },
     {
      "name": "Bücher & Filme",
