@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-15T03:00",
- "fingerabdruck": "bec39a999f25054c",
+ "fingerabdruck": "1b74528091763372",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -10276,6 +10276,28 @@
    "preis_geprueft": "2026-12-14T03:00",
    "bild": "bilder/987cc3e93d.webp",
    "neu_seit": "2026-11-27T13:08",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "GL.iNet Flint 3 (GL-BE9300) Wi-Fi-7-Router",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon (Verkäufer GL.iNet)",
+   "link": "https://amazon.de/dp/B0FB8X43KJ",
+   "preis_jetzt": 167.99,
+   "preis_vorher": 212.6,
+   "rabatt_prozent": 21,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - idealo: 21 % unter dem 90-Tage-Schnitt; Amazon zeigt ein befristetes Angebot (vorher 209,99 €)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Wi-Fi-7-Router eines chinesischen Herstellers; laut Geizhals kostete er Ende November schon einmal so wenig.",
+   "quelle": "https://www.idealo.de/preisvergleich/OffersOfProduct/207399850_-gl-be9300-flint-3-gl-inet.html",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:26",
+   "bild": "",
+   "neu_seit": "2026-11-28T10:08",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -24256,12 +24278,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 2891,
+ "bisher_gezeigt": 2890,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 282
+   "anzahl": 283
   },
   {
    "kurz": "25-50",
@@ -24278,7 +24300,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 283,
+   "anzahl": 284,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -24288,7 +24310,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 179
+     "anzahl": 180
     },
     {
      "name": "TV & Heimkino",
