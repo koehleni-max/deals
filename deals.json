@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18T03:00",
- "fingerabdruck": "c705a9700f56274e",
+ "fingerabdruck": "9bd62be696340058",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -5990,6 +5990,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Wiha zai Hause E-Schraubendreher 44621 mit 8 Bits",
+   "kategorie": "Sonstiges",
+   "abteilung": "Werkzeug & Baumarkt",
+   "unterkategorie": "Werkzeug",
+   "shop": "Amazon (Verkauf durch avantrado.shop, Versand durch Amazon)",
+   "link": "https://amazon.de/dp/B08HVT5DQP",
+   "preis_jetzt": 22.99,
+   "preis_vorher": 33.1,
+   "rabatt_prozent": 31,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PCGH (Dezember 2026): Keepa-90-Tage-Durchschnitt 33,10 €; entspricht dem bisherigen Tiefstpreis des Anbieters",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Akku-Schraubendreher mit USB-C, rund 31 % unter dem 90-Tage-Schnitt; Mindfactory und Galaxus liegen bei 39,94 € bzw. 45,19 €.",
+   "quelle": "PCGH, Wiha-Artikel Dezember 2026; Amazon-Seite war nicht abrufbar (HTTP 503)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:46",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Marvel's Spider-Man 2 (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -6316,6 +6338,28 @@
    "preis_geprueft": "2026-12-18T03:00",
    "bild": "bilder/9c73babcf7.webp",
    "neu_seit": "2026-12-17T08:04",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "Cosori Dual Basket Doppelkammer-Heißluftfritteuse 8,5 l (Testsieger Stiftung Warentest)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Haushalt & Küche",
+   "unterkategorie": "Küchengeräte",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B0DJ71KZXF",
+   "preis_jetzt": 99.98,
+   "preis_vorher": 142.98,
+   "rabatt_prozent": 30,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PC Games (07.12.2026): Keepa-90-Tage-Durchschnitt 142,98 €; günstigster anderer Shop laut Geizhals ab 154,30 €. Geizhals führte Amazon zuvor bei 103,99 €.",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Zwei Kammern, 1750 W, fast 30 % unter dem 90-Tage-Schnitt; der Preis ist vom 07.12. und sollte vor dem Kauf geprüft werden.",
+   "quelle": "PC Games, 07.12.2026; Amazon-Seite war nicht abrufbar (HTTP 503)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:46",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -6758,6 +6802,28 @@
    "neu_seit": "2026-11-27T12:28",
    "stufe": "25-50",
    "versand_offen": true
+  },
+  {
+   "titel": "Wiha Essential Schrauberbit-Set, 31-teilig",
+   "kategorie": "Sonstiges",
+   "abteilung": "Werkzeug & Baumarkt",
+   "unterkategorie": "Werkzeug",
+   "shop": "Amazon (Verkauf durch avantrado.shop, Versand durch Amazon)",
+   "link": "https://amazon.de/dp/B0CMR1PJQX",
+   "preis_jetzt": 9.99,
+   "preis_vorher": 14.11,
+   "rabatt_prozent": 29,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PCGH (09.12.2026): Keepa-90-Tage-Durchschnitt 14,11 €; andere Shops ab 15,70 €",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Bit-Set für Akkuschrauber, rund 29 % unter dem 90-Tage-Schnitt und deutlich unter anderen Shops.",
+   "quelle": "PCGH, 09.12.2026; Amazon-Seite war nicht abrufbar (HTTP 503)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": null
   },
   {
    "titel": "Kronenburg Faltpavillon 3x3 m, wasserdicht, UV-Schutz 50+",
@@ -14788,6 +14854,50 @@
    "neu_seit": "2026-11-27T11:59",
    "stufe": "15-25",
    "versand_offen": true
+  },
+  {
+   "titel": "Wiha ProBuddy Evo Bit- und Steckschlüssel-Set, 40-teilig",
+   "kategorie": "Sonstiges",
+   "abteilung": "Werkzeug & Baumarkt",
+   "unterkategorie": "Werkzeug",
+   "shop": "Amazon (Verkauf durch avantrado.shop, Versand durch Amazon)",
+   "link": "https://amazon.de/dp/B0FVM9TVT6",
+   "preis_jetzt": 39.99,
+   "preis_vorher": 47.58,
+   "rabatt_prozent": 16,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PCGH (Dezember 2026): Keepa-90-Tage-Durchschnitt 47,58 €; günstigster anderer Shop laut Geizhals 42,92 €",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Kompaktes Ratschen- und Bit-Set, rund 16 % unter dem 90-Tage-Schnitt und unter anderen Shops.",
+   "quelle": "PCGH, Wiha-Artikel Dezember 2026; Amazon-Seite war nicht abrufbar (HTTP 503)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:46",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "Wiha Pocket Mini-Wasserwaage, 10 cm, magnetisch",
+   "kategorie": "Sonstiges",
+   "abteilung": "Werkzeug & Baumarkt",
+   "unterkategorie": "Werkzeug",
+   "shop": "Amazon (Verkauf durch avantrado.shop, Versand durch Amazon)",
+   "link": "https://amazon.de/dp/B0GT4P7378",
+   "preis_jetzt": 16.99,
+   "preis_vorher": 20.22,
+   "rabatt_prozent": 16,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PCGH (09.12.2026): Keepa-90-Tage-Durchschnitt 20,22 €; andere Shops ab 20,99 € inkl. Versand",
+   "gilt_bis": "20.12.2026",
+   "kurz": "Rund 16 % unter dem 90-Tage-Schnitt und unter allen anderen Shops.",
+   "quelle": "PCGH, 09.12.2026; Amazon-Seite war nicht abrufbar (HTTP 503)",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T22:58",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:46",
+   "stufe": "15-25",
+   "versand_offen": null
   },
   {
    "titel": "Ghost of Yōtei (PS5)",
@@ -25312,17 +25422,17 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2971,
+ "bisher_gezeigt": 2968,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 314
+   "anzahl": 316
   },
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 314
+   "anzahl": 317
   },
   {
    "kurz": "ueber-50",
@@ -25452,12 +25562,12 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 44,
+   "anzahl": 45,
    "unter": [
     {
      "name": "Küchengeräte",
      "kurz": "kuechengeraete",
-     "anzahl": 16
+     "anzahl": 17
     },
     {
      "name": "Haushaltsgeräte",
@@ -25479,12 +25589,12 @@
   {
    "name": "Werkzeug & Baumarkt",
    "kurz": "werkzeug",
-   "anzahl": 15,
+   "anzahl": 19,
    "unter": [
     {
      "name": "Werkzeug",
      "kurz": "werkzeug",
-     "anzahl": 12
+     "anzahl": 16
     },
     {
      "name": "Garten",
