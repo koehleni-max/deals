@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-17T03:00",
- "fingerabdruck": "e15578e15201a32d",
+ "stand": "2026-12-18T03:00",
+ "fingerabdruck": "c705a9700f56274e",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -12920,6 +12920,28 @@
    "versand_offen": null
   },
   {
+   "titel": "SanDisk GamePlay microSD Express 512 GB (für Nintendo Switch 2)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "Gaming-Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_sandisk-microsdtm-express-karte-speicherkarte-schwarz-3002492.html",
+   "preis_jetzt": 99.99,
+   "preis_vorher": 122.0,
+   "rabatt_prozent": 18,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - PC Games Hardware (09.12.): alle anderen Händler mindestens ca. 122 €; Geizhals-Tiefstpreis am 06.12. 124,99 €. Der Tiefstpreis seit Nov. 2025 lag bei 69 €.",
+   "gilt_bis": "22.12.2026 (online bis 08:59 Uhr)",
+   "kurz": "Einzige 512-GB-microSD-Express-Karte unter 100 €, versandkostenfrei, Lieferung 19.–21.12.; Speicherart microSD Express (Pflicht für Spiele auf Switch 2).",
+   "quelle": "PC Games Hardware (Switch-2-Speicherkarte, 09.12.2026), MediaMarkt Gaming-&-VR-Angebote",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-18T03:00",
+   "bild": "bilder/d6da82c434.webp",
+   "neu_seit": "2026-11-27T08:39",
+   "stufe": "15-25",
+   "versand_offen": true
+  },
+  {
    "titel": "Jersey-Poloshirt, RAGMAN",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -13556,28 +13578,6 @@
    "neu_seit": "2026-12-04T18:00",
    "stufe": "15-25",
    "versand_offen": null
-  },
-  {
-   "titel": "SanDisk GamePlay microSD Express 512 GB",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_sandisk-microsdtm-express-karte-speicherkarte-schwarz-3002492.html",
-   "preis_jetzt": 99.99,
-   "preis_vorher": 121.13,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; mydealz nennt als nächstes idealo-Angebot 121,13 €, ältere MediaMarkt-Stände 124,99 bis 129,99 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Schnelle Express-Speicherkarte (bis 880 MB/s) unter 100 €, versandkostenfrei.",
-   "quelle": "mydealz",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-18T03:00",
-   "bild": "bilder/d6da82c434.webp",
-   "neu_seit": "2026-11-27T08:39",
-   "stufe": "15-25",
-   "versand_offen": true
   },
   {
    "titel": "Einhell PXC Starter-Kit 18 V 2,5 Ah Akku mit Ladegerät",
@@ -20781,29 +20781,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "Hogwarts Legacy (PS5)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0BBTNHTBY",
-   "preis_jetzt": 16.99,
-   "preis_vorher": 20.99,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich: Amazon 20,99 € (undatierter Bericht); discounto 29,99 € (29.07.2026) als einzelner Datenpunkt; mydealz nennt 19,94 € als Vorpreis",
-   "gilt_bis": "unbekannt",
-   "kurz": "Open-World-Spiel für PS5 günstiger als bei den übrigen Vergleichsangeboten.",
-   "quelle": "mydealz-Übersicht Black-Friday-PS5-Deals (Stand 27.11.2026, 08:49 Uhr)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-06T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T08:59",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Arne Dahl – Neid, gebraucht, gut (Karlsruhe)",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -25310,9 +25287,32 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Star Wars: Galactic Racer (PS5)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "PlayStation",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_star-wars-galactic-racer-playstation-5-3049968.html",
+   "preis_jetzt": 45.98,
+   "preis_vorher": 56.99,
+   "rabatt_prozent": 19,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Preisverlauf geprüft; Vergleichspreis laut mydealz 56,99 € (nur Suchauszug)",
+   "gilt_bis": "unbekannt",
+   "kurz": "Neuer Rennspiel-Titel günstiger; mit Versand (2,99 €) 45,98 €.",
+   "quelle": "https://www.mydealz.de/deals/star-wars-galactic-racer-playstation-5-xbox-series-x-fur-4299eur-amazon-prime-media-markt-a",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-01T16:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:16",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2972,
+ "bisher_gezeigt": 2971,
  "stufen": [
   {
    "kurz": "15-25",
@@ -25334,7 +25334,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 353,
+   "anzahl": 352,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -25344,7 +25344,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 236
+     "anzahl": 235
     },
     {
      "name": "TV & Heimkino",
@@ -25420,12 +25420,12 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 21,
+   "anzahl": 22,
    "unter": [
     {
      "name": "Gaming-Zubehör",
      "kurz": "gaming-zubehoer",
-     "anzahl": 1
+     "anzahl": 2
     },
     {
      "name": "PlayStation",
