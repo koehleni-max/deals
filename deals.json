@@ -1,10 +1,54 @@
 {
  "stand": "2026-12-20T03:00",
- "fingerabdruck": "06e5d7dc3bb6715a",
+ "fingerabdruck": "6232ff92f41fcb44",
  "mindest": 15,
  "black_week": false,
  "oben": [],
  "alle": [
+  {
+   "titel": "Jugend BahnCard 25 für 0 Euro (6 bis 18 Jahre)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Abos & Gutscheine",
+   "shop": "Deutsche Bahn",
+   "link": "https://bahn.de/angebot/bahncard/bahncard25/jugendbahncard25",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 7.9,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - bahn.de nennt 0 statt 7,90 EUR",
+   "gilt_bis": "11.12.2027",
+   "kurz": "Ein Jahr 25 % auf Flex- und Sparpreise, endet automatisch ohne Abo.",
+   "quelle": "https://www.monetenfuchs.de/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T12:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T08:50",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "yfood gratis testen (Geld zurück)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratisproben & Freebies",
+   "shop": "yfood",
+   "link": "https://yfood-gratis-testen.de/",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 3.99,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Erstattungsaktion",
+   "gilt_bis": "24.12.2026",
+   "kurz": "Erst kaufen, dann Beleg und Produktfoto hochladen; höchstens 3,99 EUR, ab 18 Jahren.",
+   "quelle": "https://www.kostenlos.de/yfood-gratis-testen",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T11:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:00",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
   {
    "titel": "Gran Turismo 7: zwei Rennwagen in Sonderlackierung für Stream-Zuschauer",
    "kategorie": "Sonstiges",
@@ -19840,29 +19884,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "Wagner Pizzeria Style Pizza gratis testen (bis 4,95 € zurück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "Wagner (Kauf im Handel, Erstattung)",
-   "link": "https://wagner-cashback.com/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Geld-zurück-Aktion, Ladenpreis je nach Markt",
-   "gilt_bis": "14.01.2027",
-   "kurz": "Eine Pizza wird nach Bon-Upload erstattet, einmal pro Haushalt; Wochenkontingent begrenzt und beim Abruf mit 0 angezeigt.",
-   "quelle": "DealDoktor, Aktionsseite",
-   "aktion": "",
-   "preis_geprueft": "2026-12-14T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "ausverkauft"
-  },
-  {
    "titel": "be quiet! Light Mount TKL Silent Linear Tastatur, ISO-DE",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -25772,9 +25793,32 @@
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "ausverkauft"
+  },
+  {
+   "titel": "2 Umzugskartons und 1 Bananenkarton (Durmersheim)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Zu verschenken",
+   "shop": "Kleinanzeigen",
+   "link": "https://kleinanzeigen.de/s-anzeige/umzugskartons/3576758151-192-8165",
+   "preis_jetzt": 0.0,
+   "preis_vorher": null,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Verschenk-Anzeige ohne Handelspreis",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Kartons zur Abholung.",
+   "quelle": "Kleinanzeigen, Zu verschenken Durmersheim",
+   "aktion": "",
+   "preis_geprueft": "2026-12-03T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T13:08",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 3078,
+ "bisher_gezeigt": 3079,
  "stufen": [
   {
    "kurz": "15-25",
@@ -25789,7 +25833,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 107
+   "anzahl": 109
   }
  ],
  "abteilungen": [
@@ -25838,7 +25882,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 45,
+   "anzahl": 47,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -25848,7 +25892,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 3
+     "anzahl": 4
     },
     {
      "name": "Zu verschenken",
@@ -25858,7 +25902,7 @@
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 1
+     "anzahl": 2
     }
    ]
   },
