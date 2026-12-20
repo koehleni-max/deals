@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-19T03:00",
- "fingerabdruck": "ec9e367b0821afec",
+ "stand": "2026-12-20T03:00",
+ "fingerabdruck": "06e5d7dc3bb6715a",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3808,28 +3808,6 @@
    "preis_geprueft": "2026-12-20T03:00",
    "bild": "bilder/95f420db25.webp",
    "neu_seit": "2026-11-27T09:59",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Happy SIM Allnet Flat 50 GB (O2-Netz, 24 Monate)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "Happy SIM",
-   "link": "https://happy-sim.de/",
-   "preis_jetzt": 8.99,
-   "preis_vorher": 14.99,
-   "rabatt_prozent": 40,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf gefunden; der Shop nennt 34,99 € als bisherigen Preis. Der Vergleich mit dem freenet-Angebot für 50 GB (14,99 €) stützt den Rabatt",
-   "gilt_bis": "unbekannt",
-   "kurz": "50 GB 5G-Flat für 8,99 € im Monat, deutlich unter dem Marktniveau für diesen Datenumfang.",
-   "quelle": "Happy-SIM-Startseite (Black-Week-Tarifübersicht)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-20T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T10:21",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -25796,7 +25774,7 @@
    "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 3080,
+ "bisher_gezeigt": 3078,
  "stufen": [
   {
    "kurz": "15-25",
@@ -25806,7 +25784,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 334
+   "anzahl": 333
   },
   {
    "kurz": "ueber-50",
@@ -25887,12 +25865,12 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 5,
+   "anzahl": 4,
    "unter": [
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 4
+     "anzahl": 3
     },
     {
      "name": "Internet & DSL",
