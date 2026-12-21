@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-20T03:00",
- "fingerabdruck": "e187ca5d4ce77eaa",
+ "stand": "2026-12-21T03:00",
+ "fingerabdruck": "1e0cf9ec55df3437",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -16616,28 +16616,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Acer Nitro XV272U W2, 27 Zoll WQHD-IPS-Monitor, 240 Hz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0DM6CD8NG",
-   "preis_jetzt": 189.9,
-   "preis_vorher": 222.99,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Shopvergleich laut snipz/idealo vom 05.12. (Kaufland 222,99 €); Preis heute nicht nachgeprüft",
-   "gilt_bis": "unbekannt",
-   "kurz": "WQHD mit 240 Hz (über DisplayPort) für unter 170 €, Stand 05.12.",
-   "quelle": "https://snipz.de/2026/acer-nitro-xv272u-w2-gaming-monitor/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-21T03:00",
-   "bild": "bilder/50c26b1739.webp",
-   "neu_seit": "2026-12-06T18:02",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "FRITZ!WLAN Stick 6700 (Wi-Fi 7)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -16793,6 +16771,29 @@
   }
  ],
  "abgelaufen": [
+  {
+   "titel": "Acer Nitro XV272U W2, 27 Zoll WQHD-IPS-Monitor, 240 Hz",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "Amazon",
+   "link": "https://amazon.de/dp/B0DM6CD8NG",
+   "preis_jetzt": 189.9,
+   "preis_vorher": 222.99,
+   "rabatt_prozent": 15,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Shopvergleich laut snipz/idealo vom 05.12. (Kaufland 222,99 €); Preis heute nicht nachgeprüft",
+   "gilt_bis": "unbekannt",
+   "kurz": "WQHD mit 240 Hz (über DisplayPort) für unter 170 €, Stand 05.12.",
+   "quelle": "https://snipz.de/2026/acer-nitro-xv272u-w2-gaming-monitor/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-21T03:00",
+   "bild": "bilder/50c26b1739.webp",
+   "neu_seit": "2026-12-06T18:02",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Angebot beendet"
+  },
   {
    "titel": "Cosori Dual Basket Doppelkammer-Heißluftfritteuse 8,5 l (Testsieger Stiftung Warentest)",
    "kategorie": "Sonstiges",
@@ -17549,29 +17550,6 @@
    "bild": "",
    "neu_seit": "2026-12-16T11:31",
    "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "CHERRY XTRFY K33 Compact Wireless Tastatur, weiß, DE-Layout",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0GT9PFBJ3",
-   "preis_jetzt": 37.99,
-   "preis_vorher": 64.13,
-   "rabatt_prozent": 41,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Shopvergleich laut snipz/idealo vom 14.12. (bueromarkt-ag 64,13 €, Vergleich bezieht sich auf Schwarz)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Kabellose 75-%-Tastatur mit Spritzwasserschutz sehr günstig.",
-   "quelle": "https://snipz.de/2026/cherry-xtrfy-k33-compact-wireless-weiss/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-20T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-17T18:04",
-   "stufe": "25-50",
    "versand_offen": null,
    "grund": "Preis gestiegen"
   },
@@ -25281,29 +25259,6 @@
    "grund": "Aktion beendet"
   },
   {
-   "titel": "Samsung Carbon Magnet Case EF-KF971 für Galaxy Z Fold8, Violett",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Smartphones & Tablets",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0H2D6QS8Z",
-   "preis_jetzt": 33.3,
-   "preis_vorher": 48.78,
-   "rabatt_prozent": 32,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Keepa laut mydealz: 90-Tage-Schnitt 48,78 €, 37 € am 03.12. Tiefstwert; Idealo nächster Shop 48,97 bis 49,99 €; Amazon-Seite selbst nicht abrufbar",
-   "gilt_bis": "unbekannt",
-   "kurz": "Originalhülle mit Magnet rund ein Viertel unter dem üblichen Preis.",
-   "quelle": "https://www.mydealz.de/deals/samsung-carbon-magnet-case-ef-kf971-fur-galaxy-z-fold8-violet-prime-2888404",
-   "aktion": "",
-   "preis_geprueft": "2026-12-06T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-03T18:01",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "Fractal Design Ion 3 Gold 750 W, ATX-Netzteil, schwarz",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -25992,14 +25947,37 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "ausverkauft"
+  },
+  {
+   "titel": "Cube Stereo ONE44 C:68X SLX 2024 (29 Zoll, Diamant, Größe L)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Sport & Fahrrad",
+   "unterkategorie": "Fahrrad",
+   "shop": "Fahrrad XXL",
+   "link": "https://pedali.de/produkt/cube-stereo-one44-c:68x-slx-29-zoll-diamant-cgk7v",
+   "preis_jetzt": 2739.98,
+   "preis_vorher": 4919.19,
+   "rabatt_prozent": 45,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - pedali.de Produktseite: Tiefstpreis 6 Monate 2.699,99 € (heute), Preis vor dem Rückgang 4.919,19 € (undatiert)",
+   "gilt_bis": "unbekannt",
+   "kurz": "E-MTB mit 45 % Preisrückgang, laut pedali auf dem 6-Monats-Tiefstpreis.",
+   "quelle": "pedali.de Black-Friday-Seite (Startseite-Liste) und Produktseite",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-05T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T10:07",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 3147,
+ "bisher_gezeigt": 3143,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 290
+   "anzahl": 289
   },
   {
    "kurz": "25-50",
@@ -26016,7 +25994,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 282,
+   "anzahl": 281,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -26026,7 +26004,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 138
+     "anzahl": 137
     },
     {
      "name": "TV & Heimkino",
