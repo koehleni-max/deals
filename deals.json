@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-22T03:00",
- "fingerabdruck": "fd3000258e05b0dc",
+ "stand": "2026-12-23T03:00",
+ "fingerabdruck": "3fe08afaed98fb66",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14130,6 +14130,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Panasonic TB-40S45C 40-Zoll-Full-HD-Fernseher (TiVo OS)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "TV & Heimkino",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0H8SFKC2Y",
+   "preis_jetzt": 229.0,
+   "preis_vorher": 279.0,
+   "rabatt_prozent": 18,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - prad.de (Geizhals-Verlauf, Stand 19.12.2026): Listung am 10.08.2026 bei 339 €, 16.–29.11. erstmals 229 €, danach rund 280 €, seit 17.12. wieder 229 €. Mittlerer Preis der deutschen Händler 279 €, nächster Händler TechnikDirekt 289,99 € (Amazon 21 % darunter). Der Preis sprang schon zweimal zurü",
+   "gilt_bis": "unbekannt",
+   "kurz": "40-Zoll-Full-HD-Fernseher mit Triple-Tuner, HDR10 und WLAN für 229 €; bei deutschen Händlern bisher nie günstiger.",
+   "quelle": "prad.de / monsterdealz / Snipz.de",
+   "aktion": "",
+   "preis_geprueft": "2026-12-20T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-19T18:04",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "Jersey-Poloshirt, RAGMAN",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -19314,29 +19336,6 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Panasonic TB-40S45C 40-Zoll-Full-HD-Fernseher",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "TV & Heimkino",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0H8SFKC2Y",
-   "preis_jetzt": 229.0,
-   "preis_vorher": 279.0,
-   "rabatt_prozent": 18,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - idealo (18.12.): 18 %; laut Prad.de zuvor rund 280 €, Ende November auch schon 229 €",
-   "gilt_bis": "20.12.2026",
-   "kurz": "Kleiner Smart-TV fürs Zweitzimmer, versandkostenfrei; der nächste Händler verlangt 289,99 €.",
-   "quelle": "idealo, Prad.de, snipz.de",
-   "aktion": "",
-   "preis_geprueft": "2026-12-20T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-19T18:04",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   },
   {
    "titel": "Urban Classics Cropped Down Jacket (TB4472)",
@@ -25662,6 +25661,29 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Fitbit Charge 6 Fitness-Tracker, Obsidian",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Smartphones & Tablets",
+   "shop": "MediaMarkt",
+   "link": "https://www.mediamarkt.de/de/product/_fitbit-charge-6-fitness-tracker-aluminium-kunststoff-s-l-obsidian-2896337.html",
+   "preis_jetzt": 79.0,
+   "preis_vorher": 97.96,
+   "rabatt_prozent": 19,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; heise-Preisvergleich am 01.12.: Galaxus 97,96 €, Büromarkt 101,51 €; Joybuy ist dort mit 69,99 € noch günstiger gelistet (Shopseite nicht geprüft)",
+   "gilt_bis": "07.12.2026",
+   "kurz": "Fitness-Tracker versandkostenfrei und deutlich unter dem Preis der meisten anderen Händler.",
+   "quelle": "https://www.mediamarkt.de/de/promo-list/nat_dpl_cyber_week_smartphones_wearables",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-07T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-01T10:03",
+   "stufe": "15-25",
+   "versand_offen": true,
+   "grund": "Aktion beendet"
   }
  ],
  "bisher_gezeigt": 3195,
@@ -25669,7 +25691,7 @@
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 279
+   "anzahl": 280
   },
   {
    "kurz": "25-50",
@@ -25686,7 +25708,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 280,
+   "anzahl": 281,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -25701,7 +25723,7 @@
     {
      "name": "TV & Heimkino",
      "kurz": "tv-heimkino",
-     "anzahl": 19
+     "anzahl": 20
     },
     {
      "name": "Audio & Kopfhörer",
