@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-23T03:00",
- "fingerabdruck": "82b5243a5560d015",
+ "fingerabdruck": "6d909ee1ab9e270a",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -3350,28 +3350,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Katharina Peters: Bornholmer Falle (eBook)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Bücher & Filme",
-   "shop": "Hugendubel",
-   "link": "https://hugendubel.de/de/ebook_epub/katharina_peters-bornholmer_falle-39915495-produkt-details.html",
-   "preis_jetzt": 4.99,
-   "preis_vorher": 9.99,
-   "rabatt_prozent": 50,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlaufsdienst; Preissenkung des Verlags laut Shop",
-   "gilt_bis": "23.12.2026",
-   "kurz": "Ostsee-Krimi als eBook zum halben Preis.",
-   "quelle": "https://www.hugendubel.de/de/category/85302/reduzierte_ebooks_krimis_thriller.html",
-   "aktion": "",
-   "preis_geprueft": "2026-12-21T03:00",
-   "bild": "bilder/8696bbe5aa.webp",
-   "neu_seit": "2026-11-27T12:58",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Tom Tailor Basic Piqué-Poloshirt",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -4292,28 +4270,6 @@
    "preis_geprueft": "2026-12-23T03:00",
    "bild": "",
    "neu_seit": "2026-12-07T18:02",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Marvel's Wolverine (PS5)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "PlayStation",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0H3PSTZXX",
-   "preis_jetzt": 29.99,
-   "preis_vorher": 53.73,
-   "rabatt_prozent": 44,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - camelcamelcamel: Durchschnitt 53,73 €, Höchstpreis 79,99 €, 29,99 € ist der Tiefstwert seit dem 14.12.",
-   "gilt_bis": "23.12.2026 oder solange Vorrat",
-   "kurz": "Verkauf und Versand durch Amazon, Neuware als Disc, fast 45 % unter dem Durchschnittspreis. Bei Amazon liegt die Versandfreigrenze zu beachten (Prime oder Mindestbestellwert).",
-   "quelle": "mydealz (Thread \"Marvel's Wolverine PS5 Amazon Prime\"), camelcamelcamel, perldeals",
-   "aktion": "",
-   "preis_geprueft": "2026-12-23T03:00",
-   "bild": "bilder/d512b384b2.webp",
-   "neu_seit": "2026-12-18T08:04",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -16486,6 +16442,29 @@
  ],
  "abgelaufen": [
   {
+   "titel": "Marvel's Wolverine (PS5)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "PlayStation",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0H3PSTZXX",
+   "preis_jetzt": 29.99,
+   "preis_vorher": 53.73,
+   "rabatt_prozent": 44,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - camelcamelcamel: Durchschnitt 53,73 €, Höchstpreis 79,99 €, 29,99 € ist der Tiefstwert seit dem 14.12.",
+   "gilt_bis": "23.12.2026 oder solange Vorrat",
+   "kurz": "Verkauf und Versand durch Amazon, Neuware als Disc, fast 45 % unter dem Durchschnittspreis. Bei Amazon liegt die Versandfreigrenze zu beachten (Prime oder Mindestbestellwert).",
+   "quelle": "mydealz (Thread \"Marvel's Wolverine PS5 Amazon Prime\"), camelcamelcamel, perldeals",
+   "aktion": "",
+   "preis_geprueft": "2026-12-23T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-18T08:04",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "SanDisk GamePlay microSD Express 512 GB (für Nintendo Switch 2)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -17473,6 +17452,29 @@
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "ausverkauft"
+  },
+  {
+   "titel": "Katharina Peters: Bornholmer Falle (eBook)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Bücher & Filme",
+   "shop": "Hugendubel",
+   "link": "https://hugendubel.de/de/ebook_epub/katharina_peters-bornholmer_falle-39915495-produkt-details.html",
+   "preis_jetzt": 4.99,
+   "preis_vorher": 9.99,
+   "rabatt_prozent": 50,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlaufsdienst; Preissenkung des Verlags laut Shop",
+   "gilt_bis": "23.12.2026",
+   "kurz": "Ostsee-Krimi als eBook zum halben Preis.",
+   "quelle": "https://www.hugendubel.de/de/category/85302/reduzierte_ebooks_krimis_thriller.html",
+   "aktion": "",
+   "preis_geprueft": "2026-12-21T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:58",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
   },
   {
    "titel": "Einweg-Kleiderbügel (Rastatt)",
@@ -25638,52 +25640,6 @@
    "stufe": "25-50",
    "versand_offen": null,
    "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "HP OmniBook 3 OLED 14-hz0358ngx (14 Zoll, Snapdragon X, 8 GB RAM, 512 GB SSD, Windows 11)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_hp-dx8d4ea-14-zoll-qualcomm-snapdragon-200-series-x1-26-100-8-gb-512-gb-qualcomm-adrenotm-onboard-graphics-windows-11-home-3054495.html",
-   "preis_jetzt": 499.0,
-   "preis_vorher": 619.0,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - preisgenau mit Stand 29.10.: 619 bis 649 € (nur Momentaufnahme, keine volle Kurve); am 30.11. gab es ein Marktplatz-Angebot für 474,05 €",
-   "gilt_bis": "07.12.2026 08:59, solange Vorrat",
-   "kurz": "Leichtes OLED-Notebook mit ARM-Prozessor (nicht jede Windows-Software läuft optimal), versandkostenfrei.",
-   "quelle": "https://www.preisgenau.de/5912743125-product",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-01T07:08",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "Fitbit Charge 6 Fitness-Tracker, Obsidian",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Smartphones & Tablets",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_fitbit-charge-6-fitness-tracker-aluminium-kunststoff-s-l-obsidian-2896337.html",
-   "preis_jetzt": 79.0,
-   "preis_vorher": 97.96,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; heise-Preisvergleich am 01.12.: Galaxus 97,96 €, Büromarkt 101,51 €; Joybuy ist dort mit 69,99 € noch günstiger gelistet (Shopseite nicht geprüft)",
-   "gilt_bis": "07.12.2026",
-   "kurz": "Fitness-Tracker versandkostenfrei und deutlich unter dem Preis der meisten anderen Händler.",
-   "quelle": "https://www.mediamarkt.de/de/promo-list/nat_dpl_cyber_week_smartphones_wearables",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-01T10:03",
-   "stufe": "15-25",
-   "versand_offen": true,
-   "grund": "Aktion beendet"
   }
  ],
  "bisher_gezeigt": 3195,
@@ -25696,12 +25652,12 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 316
+   "anzahl": 315
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 153
+   "anzahl": 152
   }
  ],
  "abteilungen": [
@@ -25799,7 +25755,7 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 51,
+   "anzahl": 50,
    "unter": [
     {
      "name": "Gaming-Zubehör",
@@ -25809,7 +25765,7 @@
     {
      "name": "PlayStation",
      "kurz": "playstation",
-     "anzahl": 32
+     "anzahl": 31
     },
     {
      "name": "Xbox",
@@ -25963,7 +25919,7 @@
   {
    "name": "Freizeit & Spielzeug",
    "kurz": "freizeit",
-   "anzahl": 79,
+   "anzahl": 78,
    "unter": [
     {
      "name": "Spielzeug",
@@ -25978,7 +25934,7 @@
     {
      "name": "Bücher & Filme",
      "kurz": "buecher-filme",
-     "anzahl": 20
+     "anzahl": 19
     }
    ]
   },
