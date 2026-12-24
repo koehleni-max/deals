@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-23T03:00",
- "fingerabdruck": "e0735de88e1bc00f",
+ "stand": "2026-12-24T03:00",
+ "fingerabdruck": "a36a82d0bf672b4c",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -15076,28 +15076,6 @@
    "versand_offen": null
   },
   {
-   "titel": "LG UltraGear 27G61ZA-B, 27 Zoll WQHD IPS, 200 Hz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon",
-   "link": "https://amazon.de/dp/B0GSWP7QQ2",
-   "preis_jetzt": 156.99,
-   "preis_vorher": 189.99,
-   "rabatt_prozent": 17,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Prad.de nennt 189,99 € bei Amazon am 27.11.; camelcamelcamel zeigt nur einen alten Wert (167,99 € im Juni)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Höhenverstellbarer WQHD-Monitor deutlich günstiger als Ende November.",
-   "quelle": "https://snipz.de/2026/lg-ultragear-27g61za-wqhd-200hz/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-17T03:00",
-   "bild": "bilder/7d806912b9.webp",
-   "neu_seit": "2026-12-16T11:31",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Sennheiser Momentum True Wireless 4 (Black Graphite)",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -25246,12 +25224,12 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3203,
+ "bisher_gezeigt": 3202,
  "stufen": [
   {
    "kurz": "15-25",
    "name": "15–25 %",
-   "anzahl": 267
+   "anzahl": 266
   },
   {
    "kurz": "25-50",
@@ -25268,7 +25246,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 277,
+   "anzahl": 276,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -25278,7 +25256,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 133
+     "anzahl": 132
     },
     {
      "name": "TV & Heimkino",
