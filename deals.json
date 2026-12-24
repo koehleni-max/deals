@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-24T03:00",
- "fingerabdruck": "0643ab27c7afeb4f",
+ "fingerabdruck": "c518bbc15d01403f",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -397,28 +397,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-24T03:00",
    "bild": "bilder/913a6dbd45.webp",
-   "neu_seit": "2026-11-27T12:00",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "yfood gratis testen (Geld zurück)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratisproben & Freebies",
-   "shop": "yfood",
-   "link": "https://yfood-gratis-testen.de/",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 3.99,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Erstattungsaktion",
-   "gilt_bis": "24.12.2026",
-   "kurz": "Erst kaufen, dann Beleg und Produktfoto hochladen; höchstens 3,99 EUR, ab 18 Jahren.",
-   "quelle": "https://www.kostenlos.de/yfood-gratis-testen",
-   "aktion": "",
-   "preis_geprueft": "2026-12-24T03:00",
-   "bild": "bilder/6800cf9f93.webp",
    "neu_seit": "2026-11-27T12:00",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -16046,6 +16024,29 @@
  ],
  "abgelaufen": [
   {
+   "titel": "yfood gratis testen (Geld zurück)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratisproben & Freebies",
+   "shop": "yfood",
+   "link": "https://yfood-gratis-testen.de/",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 3.99,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Erstattungsaktion",
+   "gilt_bis": "24.12.2026",
+   "kurz": "Erst kaufen, dann Beleg und Produktfoto hochladen; höchstens 3,99 EUR, ab 18 Jahren.",
+   "quelle": "https://www.kostenlos.de/yfood-gratis-testen",
+   "aktion": "",
+   "preis_geprueft": "2026-12-24T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:00",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Gran Turismo 7 (PS5)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -25221,32 +25222,9 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "HP OmniBook X Flip 14-kb0752ngx (14 Zoll OLED Touch, Core Ultra 5 325, 16 GB, 512 GB SSD)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "HP Store",
-   "link": "https://hp.com/de-de/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0752ngx-d8ch7ea-abd",
-   "preis_jetzt": 999.01,
-   "preis_vorher": 1399.0,
-   "rabatt_prozent": 29,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - mydealz nennt 1.399 € als niedrigsten idealo-Preis der letzten drei Monate (nur aus dem Suchauszug). Die HP-Seite ließ sich nicht öffnen, und im Suchindex standen auch 1.599 €, daher Preis vor dem Kauf prüfen.",
-   "gilt_bis": "07.12.2026",
-   "kurz": "2-in-1-Notebook mit OLED-Touchdisplay, laut Deal-Angabe 400 € unter dem bisherigen idealo-Tief.",
-   "quelle": "mydealz (HP Black Friday)",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-07T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T13:02",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3202,
+ "bisher_gezeigt": 3203,
  "stufen": [
   {
    "kurz": "15-25",
@@ -25261,7 +25239,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 149
+   "anzahl": 148
   }
  ],
  "abteilungen": [
@@ -25310,7 +25288,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 79,
+   "anzahl": 78,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -25320,7 +25298,7 @@
     {
      "name": "Gratisproben & Freebies",
      "kurz": "gratisproben-freebies",
-     "anzahl": 11
+     "anzahl": 10
     },
     {
      "name": "Zu verschenken",
