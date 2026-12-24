@@ -1,10 +1,32 @@
 {
  "stand": "2026-12-24T03:00",
- "fingerabdruck": "a36a82d0bf672b4c",
+ "fingerabdruck": "534529401107cea9",
  "mindest": 15,
  "black_week": false,
  "oben": [],
  "alle": [
+  {
+   "titel": "Spotify Premium Individual 3 Monate gratis (Neukunden)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Abos & Gutscheine",
+   "shop": "Spotify",
+   "link": "https://spotify.com/de/premium",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 38.97,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Spotify-Seite nennt 3 Monate gratis und danach 12,99 €/Monat (3 × 12,99 € = 38,97 €); kein Preisverlauf geprüft",
+   "gilt_bis": "31.12.2026",
+   "kurz": "Nur für Neukunden ohne bisheriges Premium, jederzeit kündbar; nach 3 Monaten läuft ein bezahltes Abo, wenn man nicht kündigt.",
+   "quelle": "mydealz (Spotify Premium 3 Monate)",
+   "aktion": "",
+   "preis_geprueft": "2026-12-01T14:30",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:30",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
   {
    "titel": "Jugend BahnCard 25 für 0 Euro (6 bis 18 Jahre)",
    "kategorie": "Sonstiges",
@@ -25224,7 +25246,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 3202,
+ "bisher_gezeigt": 3203,
  "stufen": [
   {
    "kurz": "15-25",
@@ -25239,7 +25261,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 148
+   "anzahl": 149
   }
  ],
  "abteilungen": [
@@ -25288,7 +25310,7 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 78,
+   "anzahl": 79,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
@@ -25308,7 +25330,7 @@
     {
      "name": "Gratis-Abos & Gutscheine",
      "kurz": "gratis-abos-gutscheine",
-     "anzahl": 2
+     "anzahl": 3
     }
    ]
   },
