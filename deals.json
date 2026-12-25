@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-25T03:00",
- "fingerabdruck": "f145157427ae6dc5",
+ "fingerabdruck": "983e64526caa69c4",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2488,28 +2488,6 @@
    "preis_geprueft": "2026-12-21T03:00",
    "bild": "bilder/6d8e57bacf.webp",
    "neu_seit": "2026-11-27T09:57",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "World of Warships – Ishizuchi-Paket (Steam)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Steam",
-   "link": "https://store.steampowered.com/app/2888603?cc=de&l=german",
-   "preis_jetzt": 0.0,
-   "preis_vorher": 21.78,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur der Streichpreis im Shop",
-   "gilt_bis": "25.12.2026",
-   "kurz": "Kostenloses Zusatzpaket für das Free-to-play-Spiel World of Warships.",
-   "quelle": "https://steamdb.info/upcoming/free/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-21T03:00",
-   "bild": "bilder/d26a56ac4d.webp",
-   "neu_seit": "2026-12-20T18:00",
    "stufe": "ueber-50",
    "versand_offen": null
   },
@@ -18993,6 +18971,29 @@
    "grund": "Aktion beendet"
   },
   {
+   "titel": "World of Warships – Ishizuchi-Paket (Steam)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Spiele & Apps",
+   "shop": "Steam",
+   "link": "https://store.steampowered.com/app/2888603?cc=de&l=german",
+   "preis_jetzt": 0.0,
+   "preis_vorher": 21.78,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur der Streichpreis im Shop",
+   "gilt_bis": "25.12.2026",
+   "kurz": "Kostenloses Zusatzpaket für das Free-to-play-Spiel World of Warships.",
+   "quelle": "https://steamdb.info/upcoming/free/",
+   "aktion": "",
+   "preis_geprueft": "2026-12-21T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-20T18:00",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
    "titel": "Pixi-Buch „Janne, Opa und das Haus der Überraschungen“ kostenlos",
    "kategorie": "Sonstiges",
    "abteilung": "Gratis & zu verschenken",
@@ -25661,29 +25662,6 @@
    "stufe": "15-25",
    "versand_offen": true,
    "grund": "ausverkauft"
-  },
-  {
-   "titel": "Dreame L50s Pro Ultra Saugroboter, weiß",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_dreame-l50s-pro-ultra-white-saugroboter-3037585.html",
-   "preis_jetzt": 499.0,
-   "preis_vorher": 629.0,
-   "rabatt_prozent": 21,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleichspreis 629 € laut mydealz (schwarze Variante); ältere billiger.de-Angabe ab 579 €, aktuell verlangen mehrere Händler 499 €",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "30.000-Pa-Roboter mit Reinigungsstation für unter 500 €, versandkostenfrei.",
-   "quelle": "mydealz, Geizhals",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-08T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "15-25",
-   "versand_offen": true,
-   "grund": "ausverkauft"
   }
  ],
  "bisher_gezeigt": 3238,
@@ -25701,7 +25679,7 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 186
+   "anzahl": 185
   }
  ],
  "abteilungen": [
@@ -25750,12 +25728,12 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 116,
+   "anzahl": 115,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
      "kurz": "gratis-spiele-apps",
-     "anzahl": 21
+     "anzahl": 20
     },
     {
      "name": "Gratisproben & Freebies",
