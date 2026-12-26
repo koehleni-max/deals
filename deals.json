@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-25T03:00",
- "fingerabdruck": "5c73151f716e51c5",
+ "stand": "2026-12-26T03:00",
+ "fingerabdruck": "268f95f5fdd3aa36",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -6404,6 +6404,28 @@
    "preis_geprueft": "2026-12-21T03:00",
    "bild": "",
    "neu_seit": "2026-12-20T08:08",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
+   "titel": "cardiostrong Baltic Rower Pro Wasser-Rudergerät",
+   "kategorie": "Sonstiges",
+   "abteilung": "Sport & Fahrrad",
+   "unterkategorie": "Fitness & Gym",
+   "shop": "Fitshop",
+   "link": "https://fitshop.de/cardiostrong-baltic-rower-pro-rudergeraet-cst-brpro",
+   "preis_jetzt": 799.0,
+   "preis_vorher": 1299.0,
+   "rabatt_prozent": 38,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - die Fitshop-Aktionsseite nennt als 30-Tage-Bestpreis 1.299,00 € (UVP 1.499,00 €). Die Produktseite (live abgerufen) zeigte 799,00 € für Neuware, 4,91 von 5 Sternen bei 282 Bewertungen.",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Wasser-Rudergerät mit 6 Widerstandsstufen, mehr als ein Drittel unter dem 30-Tage-Bestpreis. Das Gerät ist ohne Abo nutzbar, die Kinomap-App ist nur optional.",
+   "quelle": "https://www.fitshop.de/promotion/new-year-sale",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-11-30T07:31",
+   "bild": "",
+   "neu_seit": "2026-11-27T13:45",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -26246,7 +26268,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 325
+   "anzahl": 326
   },
   {
    "kurz": "ueber-50",
@@ -26442,7 +26464,7 @@
   {
    "name": "Sport & Fahrrad",
    "kurz": "sport",
-   "anzahl": 61,
+   "anzahl": 62,
    "unter": [
     {
      "name": "Fahrrad",
@@ -26452,7 +26474,7 @@
     {
      "name": "Fitness & Gym",
      "kurz": "fitness-gym",
-     "anzahl": 7
+     "anzahl": 8
     },
     {
      "name": "Outdoor",
