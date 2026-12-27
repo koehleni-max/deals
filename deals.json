@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-27T03:00",
- "fingerabdruck": "5ba155e23dd68972",
+ "fingerabdruck": "4ee80d8a23c1f355",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -1563,28 +1563,6 @@
    "aktion": "",
    "preis_geprueft": "2026-12-27T03:00",
    "bild": "bilder/c6e8808bad.webp",
-   "neu_seit": "2026-12-24T08:07",
-   "stufe": "ueber-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Box Head: Roguelike Premium (Android) gratis",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gratis & zu verschenken",
-   "unterkategorie": "Gratis-Spiele & Apps",
-   "shop": "Google Play",
-   "link": "https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium&hl=de&gl=DE",
-   "preis_jetzt": 0.0,
-   "preis_vorher": null,
-   "rabatt_prozent": 100,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Play-Seite zeigt 100 % Rabatt bis 27.12., Originalpreis dort nicht lesbar",
-   "gilt_bis": "27.12.2026 16:59 Uhr",
-   "kurz": "Premiumversion mit Startvorteilen, vorübergehend gratis; Käufe im Spiel möglich.",
-   "quelle": "GoogleWatchBlog (Play-Store-Aktionen)",
-   "aktion": "",
-   "preis_geprueft": "2026-12-27T03:00",
-   "bild": "bilder/b6c0aaa4d0.webp",
    "neu_seit": "2026-12-24T08:07",
    "stufe": "ueber-50",
    "versand_offen": null
@@ -10368,28 +10346,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Rowenta X-Force Flex 16.60 (RH9C36) Akku-Stielsauger, 780 W",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Haushaltsgeräte",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_rowenta-rh9c36-x-force-flex-1660-stielsauger-akkubetrieb-780-watt-3035620.html",
-   "preis_jetzt": 389.0,
-   "preis_vorher": 535.0,
-   "rabatt_prozent": 27,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - der Verlauf bei Geizhals/idealo war nicht abrufbar. Als Vergleich nennt monsterdealz (Geizhals-Abgleich vom 17.12.2026) den nächsten Shop bei 535 €, guenstiger.de listet 499,99 € bis 719,99 €. Laut mydealz-Kommentar war das Gerät Ende November kurz für 289 € zu haben, 429 € ist also kein Tief",
-   "gilt_bis": "27.12.2026, 9 Uhr",
-   "kurz": "Der Akku-Stielsauger mit 780 W kostet bei MediaMarkt 429 € und damit deutlich weniger als bei anderen Shops, die etwa 500–535 € verlangen. Versand kostenlos, Lieferung 23.–24.12.",
-   "quelle": "monsterdealz.de (Groupe-SEB-Aktion bei MediaMarkt) und mydealz",
-   "aktion": "",
-   "preis_geprueft": "2026-12-27T03:00",
-   "bild": "bilder/e14ffd2367.webp",
-   "neu_seit": "2026-12-22T08:09",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "Bowers & Wilkins Px7 S3 Over-Ear-Kopfhörer mit ANC, Vintage Maroon",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -17211,6 +17167,52 @@
   }
  ],
  "abgelaufen": [
+  {
+   "titel": "Rowenta X-Force Flex 16.60 (RH9C36) Akku-Stielsauger, 780 W",
+   "kategorie": "Sonstiges",
+   "abteilung": "Haushalt & Küche",
+   "unterkategorie": "Haushaltsgeräte",
+   "shop": "MediaMarkt",
+   "link": "https://www.mediamarkt.de/de/product/_rowenta-rh9c36-x-force-flex-1660-stielsauger-akkubetrieb-780-watt-3035620.html",
+   "preis_jetzt": 389.0,
+   "preis_vorher": 535.0,
+   "rabatt_prozent": 27,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - der Verlauf bei Geizhals/idealo war nicht abrufbar. Als Vergleich nennt monsterdealz (Geizhals-Abgleich vom 17.12.2026) den nächsten Shop bei 535 €, guenstiger.de listet 499,99 € bis 719,99 €. Laut mydealz-Kommentar war das Gerät Ende November kurz für 289 € zu haben, 429 € ist also kein Tief",
+   "gilt_bis": "27.12.2026, 9 Uhr",
+   "kurz": "Der Akku-Stielsauger mit 780 W kostet bei MediaMarkt 429 € und damit deutlich weniger als bei anderen Shops, die etwa 500–535 € verlangen. Versand kostenlos, Lieferung 23.–24.12.",
+   "quelle": "monsterdealz.de (Groupe-SEB-Aktion bei MediaMarkt) und mydealz",
+   "aktion": "",
+   "preis_geprueft": "2026-12-27T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-22T08:09",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
+  {
+   "titel": "Box Head: Roguelike Premium (Android) gratis",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gratis & zu verschenken",
+   "unterkategorie": "Gratis-Spiele & Apps",
+   "shop": "Google Play",
+   "link": "https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium&hl=de&gl=DE",
+   "preis_jetzt": 0.0,
+   "preis_vorher": null,
+   "rabatt_prozent": 100,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Play-Seite zeigt 100 % Rabatt bis 27.12., Originalpreis dort nicht lesbar",
+   "gilt_bis": "27.12.2026 16:59 Uhr",
+   "kurz": "Premiumversion mit Startvorteilen, vorübergehend gratis; Käufe im Spiel möglich.",
+   "quelle": "GoogleWatchBlog (Play-Store-Aktionen)",
+   "aktion": "",
+   "preis_geprueft": "2026-12-27T03:00",
+   "bild": "",
+   "neu_seit": "2026-12-24T08:07",
+   "stufe": "ueber-50",
+   "versand_offen": null,
+   "grund": "Aktion beendet"
+  },
   {
    "titel": "Sneaker AIR FORCE 1 '07, Nike",
    "kategorie": "Sonstiges",
@@ -26364,55 +26366,9 @@
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "ausverkauft"
-  },
-  {
-   "titel": "fischer DuoPower Universaldübel 6 x 50, 100 Stück",
-   "kategorie": "Sonstiges",
-   "abteilung": "Werkzeug & Baumarkt",
-   "unterkategorie": "Werkzeug",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B06XFXDZGT",
-   "preis_jetzt": 10.99,
-   "preis_vorher": 13.0,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Verlauf eingesehen; Preisvergleich laut mein-deal ab 13 € inkl. Versand; Shopseite nicht geöffnet",
-   "gilt_bis": "unbekannt",
-   "kurz": "Langer Markendübel rund ein Drittel günstiger, Preis nur per Spar-Abo mit Prime.",
-   "quelle": "https://www.mein-deal.com/fischer-duopower-6-x-50/",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-10T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T11:59",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "Kurt Vonnegut – Schlachthof 5, rororo Taschenbuch (Malsch)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Freizeit & Spielzeug",
-   "unterkategorie": "Bücher & Filme",
-   "shop": "Kleinanzeigen (privat)",
-   "link": "https://kleinanzeigen.de/s-anzeige/kurt-vonnegut-schlachthof-5-rororo-taschenbuch-/3578975520-76-8930",
-   "preis_jetzt": 1.0,
-   "preis_vorher": 8.5,
-   "rabatt_prozent": 88,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Gebrauchtware; booklooker am 27.11.: günstigstes als sicher lieferbar markiertes Angebot 8,50 € inkl. Versand",
-   "gilt_bis": "solange Vorrat",
-   "kurz": "Klassiker mit normalen Gebrauchsspuren für 1 €, Versand ab 0,99 €.",
-   "quelle": "Kleinanzeigen Rastatt und Umgebung, Bücher für 1 €",
-   "aktion": "",
-   "preis_geprueft": "2026-12-10T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T12:41",
-   "stufe": "ueber-50",
-   "versand_offen": true,
-   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 3196,
+ "bisher_gezeigt": 3197,
  "stufen": [
   {
    "kurz": "15-25",
@@ -26422,12 +26378,12 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 335
+   "anzahl": 334
   },
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 196
+   "anzahl": 195
   }
  ],
  "abteilungen": [
@@ -26476,12 +26432,12 @@
   {
    "name": "Gratis & zu verschenken",
    "kurz": "gratis",
-   "anzahl": 108,
+   "anzahl": 107,
    "unter": [
     {
      "name": "Gratis-Spiele & Apps",
      "kurz": "gratis-spiele-apps",
-     "anzahl": 19
+     "anzahl": 18
     },
     {
      "name": "Gratisproben & Freebies",
@@ -26557,7 +26513,7 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 45,
+   "anzahl": 44,
    "unter": [
     {
      "name": "Küchengeräte",
@@ -26567,7 +26523,7 @@
     {
      "name": "Haushaltsgeräte",
      "kurz": "haushaltsgeraete",
-     "anzahl": 9
+     "anzahl": 8
     },
     {
      "name": "Wohnen",
