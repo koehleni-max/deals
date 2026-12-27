@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-26T03:00",
- "fingerabdruck": "1a32c5d3648b1730",
+ "stand": "2026-12-27T03:00",
+ "fingerabdruck": "8cd342637d824d1d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -5660,28 +5660,6 @@
    "versand_offen": null
   },
   {
-   "titel": "Vodafone Kabel-Internet 250 Mbit/s",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "Vodafone",
-   "link": "https://www.vodafone.de/privat/internet.html",
-   "preis_jetzt": 729.75,
-   "preis_vorher": 1249.75,
-   "rabatt_prozent": 42,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem Preis ab Monat 13",
-   "gilt_bis": "unbekannt",
-   "kurz": "19,99 € im ersten Jahr, dann 49,99 €, 24 Monate, 250 Mbit/s Datenflat, Vodafone-Kabelnetz; 160 € Online-Cashback nach 6 Monaten eingerechnet.",
-   "quelle": "https://www.vodafone.de/privat/internet.html",
-   "aktion": "",
-   "preis_geprueft": "2026-12-26T03:00",
-   "bild": "bilder/1e73398438.webp",
-   "neu_seit": "2026-12-20T08:08",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
    "titel": "The Heat Company Sohlenwärmer, 5er-Pack",
    "kategorie": "Sonstiges",
    "abteilung": "Sport & Fahrrad",
@@ -7946,28 +7924,6 @@
    "neu_seit": "2026-12-26T08:07",
    "stufe": "25-50",
    "versand_offen": true
-  },
-  {
-   "titel": "PŸUR Internet 1000 Mbit/s",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "PŸUR",
-   "link": "https://www.pyur.com/privat/internet",
-   "preis_jetzt": 819.75,
-   "preis_vorher": 1219.75,
-   "rabatt_prozent": 33,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Vergleich mit dem regulären Preis desselben Tarifs",
-   "gilt_bis": "unbekannt",
-   "kurz": "9,99 € in den ersten 10 Monaten, dann regulärer Preis, 24 Monate, 1000 Mbit/s Datenflat, PŸUR-Kabel-/Glasfasernetz, 19,99 € Anschluss.",
-   "quelle": "https://www.pyur.com/privat/internet",
-   "aktion": "",
-   "preis_geprueft": "2026-12-21T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-20T08:08",
-   "stufe": "25-50",
-   "versand_offen": null
   },
   {
    "titel": "Flanellhemd Comfort Fit, PAUL & SHARK",
@@ -17486,29 +17442,6 @@
    "grund": "Aktion beendet"
   },
   {
-   "titel": "Google Pixel 11 256 GB für 159 € + freenet Allnet Flat 20 GB (Vodafone) bei MediaMarkt Tarifwelt",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Handy mit Vertrag",
-   "shop": "MediaMarkt Tarifwelt",
-   "link": "https://tarife.mediamarkt.de/smartphones/google/pixel-11",
-   "preis_jetzt": 684.7,
-   "preis_vorher": 802.71,
-   "rabatt_prozent": 15,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja – Der Preisvergleich nennt für das Pixel 11 ca. 665 €. Der Tarif ist mit Bonus 27 % günstiger, ohne Bonus nur etwa 15 %. Der Cashback wird per Code auf vorteile.mediamarkt.de mit der 2. Rechnung innerhalb von 12 Wochen eingelöst.",
-   "gilt_bis": "26.12.2026",
-   "kurz": "19,99 € pro Monat (ab Monat 25: 24,99 €), 24 Monate Laufzeit, 20 GB 5G, Vodafone-Netz, 100 € Cashback; die 50 € Wechselbonus bei Rufnummernmitnahme sind nicht eingerechnet.",
-   "quelle": "dealdoktor.de, schnaeppchenfuchs.com, heise tarifrechner",
-   "aktion": "",
-   "preis_geprueft": "2026-12-26T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-23T18:08",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
    "titel": "Mini-Paw-Patrol-Figuren aus Ü-Eiern (Karlsruhe 76131)",
    "kategorie": "Sonstiges",
    "abteilung": "Gratis & zu verschenken",
@@ -26454,9 +26387,32 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Kurt Vonnegut – Schlachthof 5, rororo Taschenbuch (Malsch)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Bücher & Filme",
+   "shop": "Kleinanzeigen (privat)",
+   "link": "https://kleinanzeigen.de/s-anzeige/kurt-vonnegut-schlachthof-5-rororo-taschenbuch-/3578975520-76-8930",
+   "preis_jetzt": 1.0,
+   "preis_vorher": 8.5,
+   "rabatt_prozent": 88,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - Gebrauchtware; booklooker am 27.11.: günstigstes als sicher lieferbar markiertes Angebot 8,50 € inkl. Versand",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Klassiker mit normalen Gebrauchsspuren für 1 €, Versand ab 0,99 €.",
+   "quelle": "Kleinanzeigen Rastatt und Umgebung, Bücher für 1 €",
+   "aktion": "",
+   "preis_geprueft": "2026-12-10T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:41",
+   "stufe": "ueber-50",
+   "versand_offen": true,
+   "grund": "ausverkauft"
   }
  ],
- "bisher_gezeigt": 3306,
+ "bisher_gezeigt": 3302,
  "stufen": [
   {
    "kurz": "15-25",
@@ -26466,7 +26422,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 337
+   "anzahl": 335
   },
   {
    "kurz": "ueber-50",
@@ -26547,7 +26503,7 @@
   {
    "name": "Handy-Verträge & Tarife",
    "kurz": "tarife",
-   "anzahl": 30,
+   "anzahl": 28,
    "unter": [
     {
      "name": "Handy mit Vertrag",
@@ -26562,7 +26518,7 @@
     {
      "name": "Internet & DSL",
      "kurz": "internet-dsl",
-     "anzahl": 13
+     "anzahl": 11
     }
    ]
   },
