@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-28T03:00",
- "fingerabdruck": "686a2b8106ef5e53",
+ "fingerabdruck": "a9e6f81886580991",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -2998,6 +2998,28 @@
    "versand_offen": null
   },
   {
+   "titel": "Dead Space (PC, Steam)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "PC-Spiele",
+   "shop": "Steam",
+   "link": "https://store.steampowered.com/app/1693980",
+   "preis_jetzt": 5.99,
+   "preis_vorher": 59.99,
+   "rabatt_prozent": 90,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - SteamDB: Normalpreis 59,99 €; der aktuelle Preis entspricht dem Tiefstwert (seit 18.06.2026)",
+   "gilt_bis": "04.01.2027",
+   "kurz": "Das Horror-Remake zum bisherigen Steam-Bestpreis.",
+   "quelle": "mydealz Sammelthread Steam-Spiele, im Shop per Steam-Store-API geprüft",
+   "aktion": "",
+   "preis_geprueft": "2026-12-03T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T06:29",
+   "stufe": "ueber-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Against the Storm (PC, Steam)",
    "kategorie": "Sonstiges",
    "abteilung": "Gaming",
@@ -3062,6 +3084,28 @@
    "neu_seit": "2026-11-27T12:41",
    "stufe": "ueber-50",
    "versand_offen": true
+  },
+  {
+   "titel": "Titanfall 2 (PC, Steam)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "PC-Spiele",
+   "shop": "Steam",
+   "link": "https://store.steampowered.com/app/1237970",
+   "preis_jetzt": 4.49,
+   "preis_vorher": 29.99,
+   "rabatt_prozent": 85,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - SteamDB: Normalpreis 29,99 €; der Tiefstwert lag bei -90 % (19.01.2023), der aktuelle Preis liegt darüber",
+   "gilt_bis": "04.01.2027",
+   "kurz": "Der Shooter ist 85 % reduziert.",
+   "quelle": "mydealz Sammelthread Steam-Spiele, im Shop per Steam-Store-API geprüft",
+   "aktion": "",
+   "preis_geprueft": "2026-12-03T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T06:29",
+   "stufe": "ueber-50",
+   "versand_offen": null
   },
   {
    "titel": "Ravensburger Stoopido, sehr gut, Vollständigkeit nicht angegeben (Karlsruhe)",
@@ -14174,28 +14218,6 @@
    "versand_offen": null
   },
   {
-   "titel": "MSI MAG 342CQRDE E2 34\" UWQHD Curved-Monitor, 180 Hz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
-   "preis_jetzt": 199.0,
-   "preis_vorher": 249.9,
-   "rabatt_prozent": 20,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - nur Shopvergleich laut dealgott (09.12.); MediaMarkt selbst hatte den Monitor laut monsterdealz schon einmal für 199 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "Großer Ultrawide-Monitor mit 180 Hz, günstiger als bei anderen Händlern.",
-   "quelle": "https://www.dealgott.de/2026/msi-mag-342cqrde-e2/",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-28T03:00",
-   "bild": "bilder/c905c90d07.webp",
-   "neu_seit": "2026-11-27T12:16",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
    "titel": "Teufel Massive Over-Ear-Kopfhörer",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -14830,6 +14852,28 @@
    "preis_geprueft": "2026-12-26T03:00",
    "bild": "bilder/e69e7395db.webp",
    "neu_seit": "2026-11-27T10:43",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
+   "titel": "MSI MAG 342CQRDE E2 34\" UWQHD Curved Gaming-Monitor (180 Hz, VA)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Gaming",
+   "unterkategorie": "Gaming-Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
+   "preis_jetzt": 199.0,
+   "preis_vorher": 245.0,
+   "rabatt_prozent": 19,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - DealDoktor nennt 245 € als aktuellen Idealo-Bestpreis, Snipz 249,90 €. Die MediaMarkt-Seite zeigt 199 € statt UVP 279 €, versandkostenfrei. Der Preis gilt auch bei Saturn",
+   "gilt_bis": "31.12.2026",
+   "kurz": "Der 34-Zoll-Ultrawide mit 180 Hz und höhenverstellbarem Fuß liegt rund 19 % unter dem Idealo-Bestpreis. Die Hz-Zahl stammt von der MediaMarkt-Produktseite.",
+   "quelle": "DealDoktor Gaming, auf der MediaMarkt-Produktseite geprüft",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-28T03:00",
+   "bild": "bilder/c905c90d07.webp",
+   "neu_seit": "2026-11-27T12:16",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -26434,7 +26478,7 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 3075,
+ "bisher_gezeigt": 3044,
  "stufen": [
   {
    "kurz": "15-25",
@@ -26449,14 +26493,14 @@
   {
    "kurz": "ueber-50",
    "name": "über 50 %",
-   "anzahl": 218
+   "anzahl": 220
   }
  ],
  "abteilungen": [
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 253,
+   "anzahl": 252,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -26466,7 +26510,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 109
+     "anzahl": 108
     },
     {
      "name": "TV & Heimkino",
@@ -26547,12 +26591,12 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 66,
+   "anzahl": 69,
    "unter": [
     {
      "name": "Gaming-Zubehör",
      "kurz": "gaming-zubehoer",
-     "anzahl": 1
+     "anzahl": 2
     },
     {
      "name": "PlayStation",
@@ -26572,7 +26616,7 @@
     {
      "name": "PC-Spiele",
      "kurz": "pc-spiele",
-     "anzahl": 22
+     "anzahl": 24
     }
    ]
   },
