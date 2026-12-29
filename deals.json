@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-28T03:00",
- "fingerabdruck": "bbf4d1fc36030147",
+ "stand": "2026-12-29T03:00",
+ "fingerabdruck": "c227cea1721b6cbf",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -26852,7 +26852,7 @@
    "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 3091,
+ "bisher_gezeigt": 3048,
  "stufen": [
   {
    "kurz": "15-25",
