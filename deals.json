@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-30T03:00",
- "fingerabdruck": "360a987bab35bd42",
+ "fingerabdruck": "5ba84c7ce96b63a1",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8426,7 +8426,7 @@
    "quelle": "https://www.heise.de/tarifrechner/deals/sim24-100-gb-999-euro",
    "aktion": "Black Friday",
    "preis_geprueft": "2026-12-29T03:00",
-   "bild": "",
+   "bild": "bilder/731c11a786.webp",
    "neu_seit": "2026-11-27T09:57",
    "stufe": "25-50",
    "versand_offen": null
