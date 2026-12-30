@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-30T03:00",
- "fingerabdruck": "152d404e0b5e1f7d",
+ "fingerabdruck": "360a987bab35bd42",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -8410,6 +8410,28 @@
    "versand_offen": null
   },
   {
+   "titel": "sim24 Allnet Flat 100 GB (1&1-Netz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Handy-Verträge & Tarife",
+   "unterkategorie": "SIM-only-Tarife",
+   "shop": "sim24",
+   "link": "https://sim24.de/",
+   "preis_jetzt": 239.76,
+   "preis_vorher": 359.76,
+   "rabatt_prozent": 33,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - heise/teltarif: beim Black Friday kosteten bei sim24 schon 80 GB 14,99 € im Monat; Vergleichswert ist dieser Preis über 24 Monate",
+   "gilt_bis": "05.01.2027",
+   "kurz": "9,99 € im Monat, 24 Monate, 100 GB 5G (50 Mbit/s) im 1&1-Netz, ohne Anschlusspreis bei 24 Monaten.",
+   "quelle": "https://www.heise.de/tarifrechner/deals/sim24-100-gb-999-euro",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-29T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T09:57",
+   "stufe": "25-50",
+   "versand_offen": null
+  },
+  {
    "titel": "Bad Boys II (4K UHD Blu-ray)",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -12234,28 +12256,6 @@
    "preis_geprueft": "2026-12-30T03:00",
    "bild": "bilder/485e743cad.webp",
    "neu_seit": "2026-12-26T18:08",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Vodafone GigaZuhause 300 Glasfaser (300 Mbit/s)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "Internet & DSL",
-   "shop": "Vodafone",
-   "link": "https://www.vodafone.de/privat/internet/glasfaser.html",
-   "preis_jetzt": 939.75,
-   "preis_vorher": 1259.74,
-   "rabatt_prozent": 25,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Tarife haben keinen Preisverlauf. Vergleich ist derselbe Tarif ohne die 9 Aktionsmonate (49,99 € x 24 + 49,99 € Anschluss + 9,99 € Router-Versand). Der Anschlusspreis entfällt laut Vodafone bis 30.03.2027. Die Preise für den 300er stammen aus dem Vodafone-Ratgeberartikel, nicht von der Tarifs",
-   "gilt_bis": "30.03.2027",
-   "kurz": "Monate 1-9 je 19,99 €, danach 49,99 €, 24 Monate Laufzeit, 300 Mbit/s Download / 150 Mbit/s Upload (Glasfaser, nur wo verfügbar), Anschluss 0 €, Router-Versand 9,99 € eingerechnet.",
-   "quelle": "vodafone.de (Ratgeberartikel Glasfaser-Tarife)",
-   "aktion": "",
-   "preis_geprueft": "2026-12-30T03:00",
-   "bild": "bilder/833964bd8b.webp",
-   "neu_seit": "2026-12-27T08:09",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -18383,29 +18383,6 @@
    "preis_geprueft": "2026-12-29T03:00",
    "bild": "",
    "neu_seit": "2026-12-27T18:08",
-   "stufe": "ueber-50",
-   "versand_offen": null,
-   "grund": "Aktion beendet"
-  },
-  {
-   "titel": "sim24 Allnet Flat 50+50 GB (100 GB, 5G)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Handy-Verträge & Tarife",
-   "unterkategorie": "SIM-only-Tarife",
-   "shop": "sim24",
-   "link": "https://sim24.de/",
-   "preis_jetzt": 239.76,
-   "preis_vorher": 719.76,
-   "rabatt_prozent": 67,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - Tarife haben keinen Preisverlauf. Vergleich ist der Normalpreis laut sim24 (29,99 € x 24). Im Markt gibt es 100 GB auch bei o2-Anbietern für 9,99 € im Monat. Der Preis ist also marktüblich günstig, aber der Rabatt zum Normalpreis ist echt.",
-   "gilt_bis": "29.12.2026 11:00 Uhr",
-   "kurz": "9,99 € im Monat, 24 Monate Laufzeit, 100 GB 5G (bis 50 Mbit/s), 1&1-Netz. Hinweis: Datenautomatik bucht bei aufgebrauchtem Volumen 300 MB für 2 € nach, sie lässt sich abwählen.",
-   "quelle": "sim24, simdealz.de, mydealz.de/gruppe/dsl",
-   "aktion": "Black Friday",
-   "preis_geprueft": "2026-12-29T03:00",
-   "bild": "",
-   "neu_seit": "2026-11-27T09:57",
    "stufe": "ueber-50",
    "versand_offen": null,
    "grund": "Aktion beendet"
@@ -26850,9 +26827,32 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Reebok Herren Outdoor-Weste (Schwarz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Herren",
+   "shop": "SportSpar",
+   "link": "https://sportspar.de/reebok-gilet-herren-outdoor-weste-ria00047-black",
+   "preis_jetzt": 29.99,
+   "preis_vorher": 36.0,
+   "rabatt_prozent": 17,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - kein Verlauf abrufbar; Shopvergleich laut DealDoktor 36 €, Preis 19,99 € im Shop geprüft",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Gefütterte Weste für 19,99 € plus 4,95 € Versand, Größen S bis 2XL.",
+   "quelle": "https://www.dealdoktor.de/reebok-herren-weste/",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-15T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "15-25",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2868,
+ "bisher_gezeigt": 2743,
  "stufen": [
   {
    "kurz": "15-25",
@@ -26953,12 +26953,12 @@
     {
      "name": "SIM-only-Tarife",
      "kurz": "sim-only-tarife",
-     "anzahl": 15
+     "anzahl": 16
     },
     {
      "name": "Internet & DSL",
      "kurz": "internet-dsl",
-     "anzahl": 6
+     "anzahl": 5
     }
    ]
   },
