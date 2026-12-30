@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-29T03:00",
- "fingerabdruck": "24ccc51639653715",
+ "stand": "2026-12-30T03:00",
+ "fingerabdruck": "152d404e0b5e1f7d",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -18986,29 +18986,6 @@
    "grund": "ausverkauft"
   },
   {
-   "titel": "Denon PerL True-Wireless-In-Ear-Kopfhörer mit ANC, Schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Audio & Kopfhörer",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0C61H6RYC",
-   "preis_jetzt": 49.97,
-   "preis_vorher": 79.13,
-   "rabatt_prozent": 37,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - TrackPin (Amazon-Verlauf über 1.240 Tage): üblicher Preis 79,13 €, 49,97 € ist der tiefste Preis seit Beobachtungsbeginn (20.12.); netzwelt listet 49,97 € gegen 79 €",
-   "gilt_bis": "unbekannt",
-   "kurz": "ANC-Ohrhörer mit personalisiertem Klang und bis zu 24 Std. Laufzeit; der Tracker-Stand ist vom 20.12., der aktuelle Preis sollte vor dem Kauf geprüft werden.",
-   "quelle": "https://www.netzwelt.de/schnaeppchen/196273-kopfhoerer-angebote.html",
-   "aktion": "",
-   "preis_geprueft": "2026-12-28T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-26T18:08",
-   "stufe": "25-50",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "LEGO Animal Crossing 77054 Gerds Wohnwagen & Gärtnerei",
    "kategorie": "Sonstiges",
    "abteilung": "Freizeit & Spielzeug",
@@ -26850,9 +26827,32 @@
    "stufe": "25-50",
    "versand_offen": true,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "FILA Zack Retro Hoodie Herren, charcoal",
+   "kategorie": "Sonstiges",
+   "abteilung": "Mode",
+   "unterkategorie": "Herren",
+   "shop": "SportSpar",
+   "link": "https://sportspar.de/fila-zack-retro-hoodie-herren-kapuzen-sweatshirt-lmspm008-charcoal",
+   "preis_jetzt": 16.0,
+   "preis_vorher": 21.99,
+   "rabatt_prozent": 27,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Preisvergleich 21,99 € laut mydealz",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Weniger als halber Vergleichspreis, S bis 2XL; zzgl. 4,95 € Versand laut mydealz, frei ab 60 €.",
+   "quelle": "https://www.mydealz.de/deals/black-week-sale-zb-converse-sneaker-fur-999eur-fila-hoodie-fur-999eur-puma-boxershorts-6er-",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-15T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T11:59",
+   "stufe": "25-50",
+   "versand_offen": true,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 2988,
+ "bisher_gezeigt": 2868,
  "stufen": [
   {
    "kurz": "15-25",
