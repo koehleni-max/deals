@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-31T03:00",
- "fingerabdruck": "2af29e6c46dbd6ae",
+ "fingerabdruck": "cb064ebf90589d1f",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -14306,6 +14306,28 @@
    "versand_offen": null
   },
   {
+   "titel": "MSI MAG 342CQRDE E2, 34\" UWQHD Curved Gaming-Monitor (180 Hz)",
+   "kategorie": "Sonstiges",
+   "abteilung": "Elektronik & Technik",
+   "unterkategorie": "Computer & Zubehör",
+   "shop": "MediaMarkt",
+   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
+   "preis_jetzt": 199.0,
+   "preis_vorher": 249.9,
+   "rabatt_prozent": 20,
+   "preisverlauf_geprueft": true,
+   "beleg_preisverlauf": "ja - netzwelt nennt rund 249 € als üblichen Preis der letzten 3 Monate",
+   "gilt_bis": "unbekannt",
+   "kurz": "34-Zoll-Ultrawide mit 180 Hz unter 200 € inklusive Lieferung.",
+   "quelle": "mydealz.de",
+   "aktion": "Cyber Monday",
+   "preis_geprueft": "2026-12-31T03:00",
+   "bild": "bilder/c905c90d07.webp",
+   "neu_seit": "2026-11-27T12:16",
+   "stufe": "15-25",
+   "versand_offen": null
+  },
+  {
    "titel": "Nike Air Max LTD 3 Herren, Triple Black",
    "kategorie": "Sonstiges",
    "abteilung": "Mode",
@@ -15292,28 +15314,6 @@
    "preis_geprueft": "2026-12-31T03:00",
    "bild": "bilder/2af58960ff.webp",
    "neu_seit": "2026-11-27T11:59",
-   "stufe": "15-25",
-   "versand_offen": null
-  },
-  {
-   "titel": "MSI MAG 342CQRDE E2 34\" UWQHD Curved Gaming-Monitor (180 Hz, VA)",
-   "kategorie": "Sonstiges",
-   "abteilung": "Gaming",
-   "unterkategorie": "Gaming-Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://mediamarkt.de/de/product/_msi-mag-342cqrde-e2-34-zoll-uwqhd-gaming-monitor-1-ms-reaktionszeit-180-hz-2957971.html",
-   "preis_jetzt": 199.0,
-   "preis_vorher": 245.0,
-   "rabatt_prozent": 19,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - DealDoktor nennt 245 € als aktuellen Idealo-Bestpreis, Snipz 249,90 €. Die MediaMarkt-Seite zeigt 199 € statt UVP 279 €, versandkostenfrei. Der Preis gilt auch bei Saturn",
-   "gilt_bis": "31.12.2026",
-   "kurz": "Der 34-Zoll-Ultrawide mit 180 Hz und höhenverstellbarem Fuß liegt rund 19 % unter dem Idealo-Bestpreis. Die Hz-Zahl stammt von der MediaMarkt-Produktseite.",
-   "quelle": "DealDoktor Gaming, auf der MediaMarkt-Produktseite geprüft",
-   "aktion": "Cyber Monday",
-   "preis_geprueft": "2026-12-31T03:00",
-   "bild": "bilder/c905c90d07.webp",
-   "neu_seit": "2026-11-27T12:16",
    "stufe": "15-25",
    "versand_offen": null
   },
@@ -20060,29 +20060,6 @@
    "grund": "Preis gestiegen"
   },
   {
-   "titel": "Turtle Beach Kone II, kabelgebundene Gaming-Maus, schwarz",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "Amazon.de",
-   "link": "https://amazon.de/dp/B0D9MC8JYD",
-   "preis_jetzt": 34.99,
-   "preis_vorher": 45.05,
-   "rabatt_prozent": 22,
-   "preisverlauf_geprueft": true,
-   "beleg_preisverlauf": "ja - Geizhals: -22 % in 30 Tagen, gleicher Preis bei MediaMarkt, Saturn und expert (Amazon-Seite nicht abrufbar)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Gut ausgestattete Maus mit optischen Tastern deutlich günstiger als zuvor.",
-   "quelle": "https://geizhals.de/turtle-beach-kone-ii-tbm-1003-05-a3285618.html",
-   "aktion": "",
-   "preis_geprueft": "2026-12-27T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-05T18:08",
-   "stufe": "15-25",
-   "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
    "titel": "UGREEN Zapix 45 W GaN-Ladegerät, 5 Ports",
    "kategorie": "Sonstiges",
    "abteilung": "Elektronik & Technik",
@@ -23369,29 +23346,6 @@
    "neu_seit": "2026-12-12T08:04",
    "stufe": "15-25",
    "versand_offen": null,
-   "grund": "Preis gestiegen"
-  },
-  {
-   "titel": "D-Link DGS-105GL/E 5-Port-Gigabit-Switch",
-   "kategorie": "Sonstiges",
-   "abteilung": "Elektronik & Technik",
-   "unterkategorie": "Computer & Zubehör",
-   "shop": "MediaMarkt",
-   "link": "https://www.mediamarkt.de/de/product/_d-link-dgs-105gle-desktop-switch-5-2777423.html",
-   "preis_jetzt": 10.0,
-   "preis_vorher": 18.47,
-   "rabatt_prozent": 46,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein Preisverlauf geprüft; Vergleichspreis anderer Shops laut dealgott (08.12.)",
-   "gilt_bis": "unbekannt",
-   "kurz": "Einfacher Gigabit-Switch für 10 € plus 2,99 € Versand.",
-   "quelle": "https://www.dealgott.de/2026/d-link-dgs-105gl-switch/",
-   "aktion": "",
-   "preis_geprueft": "2026-12-21T03:00",
-   "bild": "",
-   "neu_seit": "2026-12-12T08:04",
-   "stufe": "25-50",
-   "versand_offen": true,
    "grund": "Preis gestiegen"
   },
   {
@@ -27004,9 +26958,55 @@
    "stufe": "15-25",
    "versand_offen": null,
    "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Steiff Honey Teddybär",
+   "kategorie": "Sonstiges",
+   "abteilung": "Freizeit & Spielzeug",
+   "unterkategorie": "Spielzeug",
+   "shop": "Amazon.de",
+   "link": "https://amazon.de/dp/B0747MZXVX",
+   "preis_jetzt": 17.79,
+   "preis_vorher": 22.0,
+   "rabatt_prozent": 19,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Preisvergleich ca. 22 € laut DealDoktor; Amazon-Seite nicht abrufbar",
+   "gilt_bis": "unbekannt",
+   "kurz": "Rund 7 € unter Preisvergleich; Versandkosten möglich.",
+   "quelle": "DealDoktor",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-17T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:49",
+   "stufe": "15-25",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
+  },
+  {
+   "titel": "Philips Airfryer 2000 Series NA229/00, 4,2 l",
+   "kategorie": "Sonstiges",
+   "abteilung": "Haushalt & Küche",
+   "unterkategorie": "Küchengeräte",
+   "shop": "Lidl",
+   "link": "https://lidl.de/p/philips-heissluftfritteuse-2000-series-na229-00-ca-4-2-l/p100407011",
+   "preis_jetzt": 47.99,
+   "preis_vorher": 69.9,
+   "rabatt_prozent": 31,
+   "preisverlauf_geprueft": false,
+   "beleg_preisverlauf": "nein - nur Shopvergleich: Kaufland 69,90 € (27.11.), Philips-Shop laut Geizhals 89 €",
+   "gilt_bis": "solange Vorrat",
+   "kurz": "Marken-Heißluftfritteuse für 47,99 € plus 5,95 € Versand.",
+   "quelle": "https://geizhals.de/philips-na229-00-airfryer-2000-series-a3232168.html",
+   "aktion": "Black Friday",
+   "preis_geprueft": "2026-12-17T03:00",
+   "bild": "",
+   "neu_seit": "2026-11-27T12:40",
+   "stufe": "25-50",
+   "versand_offen": null,
+   "grund": "Preis gestiegen"
   }
  ],
- "bisher_gezeigt": 1843,
+ "bisher_gezeigt": 1610,
  "stufen": [
   {
    "kurz": "15-25",
@@ -27028,7 +27028,7 @@
   {
    "name": "Elektronik & Technik",
    "kurz": "elektronik",
-   "anzahl": 230,
+   "anzahl": 231,
    "unter": [
     {
      "name": "Smartphones & Tablets",
@@ -27038,7 +27038,7 @@
     {
      "name": "Computer & Zubehör",
      "kurz": "computer-zubehoer",
-     "anzahl": 96
+     "anzahl": 97
     },
     {
      "name": "TV & Heimkino",
@@ -27119,13 +27119,8 @@
   {
    "name": "Gaming",
    "kurz": "gaming",
-   "anzahl": 106,
+   "anzahl": 105,
    "unter": [
-    {
-     "name": "Gaming-Zubehör",
-     "kurz": "gaming-zubehoer",
-     "anzahl": 1
-    },
     {
      "name": "PlayStation",
      "kurz": "playstation",
