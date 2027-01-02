@@ -1,6 +1,6 @@
 {
- "stand": "2027-01-01T03:00",
- "fingerabdruck": "da4f7e230198708a",
+ "stand": "2027-01-02T03:00",
+ "fingerabdruck": "e9446f65774c5cd3",
  "mindest": 15,
  "black_week": false,
  "oben": [],
@@ -7900,28 +7900,6 @@
    "preis_geprueft": "2027-01-02T03:00",
    "bild": "bilder/d1cb7c1729.webp",
    "neu_seit": "2027-01-01T08:01",
-   "stufe": "25-50",
-   "versand_offen": null
-  },
-  {
-   "titel": "Sea to Summit Detour Edelstahl-Kochset, 5-teilig mit 3-l-Topf",
-   "kategorie": "Sonstiges",
-   "abteilung": "Haushalt & Küche",
-   "unterkategorie": "Küchengeräte",
-   "shop": "Globetrotter",
-   "link": "https://www.globetrotter.de/sea-to-summit-campinggeschirr-detour-stainless-steel-one-pot-cook-set-w-3l-pot-2p-5-assorted-1275187",
-   "preis_jetzt": 75.98,
-   "preis_vorher": 126.54,
-   "rabatt_prozent": 40,
-   "preisverlauf_geprueft": false,
-   "beleg_preisverlauf": "nein - kein externer Verlauf; nächster Shop laut idealo 126,54 €, Globetrotter gibt 75,98 € als 30-Tage-Tief an",
-   "gilt_bis": "unbekannt",
-   "kurz": "Faltbares Camping-Kochset weit unter dem nächsten Angebot, 75,98 € plus 4,95 € Versand.",
-   "quelle": "https://snipz.de/2027/sea-to-summit-detour-kochset/",
-   "aktion": "",
-   "preis_geprueft": "2027-01-02T03:00",
-   "bild": "bilder/58b8eaf4fe.webp",
-   "neu_seit": "2027-01-01T18:02",
    "stufe": "25-50",
    "versand_offen": null
   },
@@ -26984,7 +26962,7 @@
    "grund": "Aktion beendet"
   }
  ],
- "bisher_gezeigt": 1650,
+ "bisher_gezeigt": 1601,
  "stufen": [
   {
    "kurz": "15-25",
@@ -26994,7 +26972,7 @@
   {
    "kurz": "25-50",
    "name": "25–50 %",
-   "anzahl": 278
+   "anzahl": 277
   },
   {
    "kurz": "ueber-50",
@@ -27129,12 +27107,12 @@
   {
    "name": "Haushalt & Küche",
    "kurz": "haushalt",
-   "anzahl": 41,
+   "anzahl": 40,
    "unter": [
     {
      "name": "Küchengeräte",
      "kurz": "kuechengeraete",
-     "anzahl": 15
+     "anzahl": 14
     },
     {
      "name": "Haushaltsgeräte",
